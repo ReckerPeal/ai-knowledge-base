@@ -1,0 +1,32 @@
+{
+  "id": "20261129-github-154fbef781",
+  "title": "p-e-w/heretic",
+  "source": "github_trending",
+  "source_url": "https://github.com/p-e-w/heretic",
+  "summary": "p-e-w/heretic 是一个基于 Python 的开源项目，主打无需训练即可修改语言模型行为，包括移除审查、抑制低质输出、减少谄媚倾向等。该项目在 GitHub 上热度极高，已获 43698 星标和 5732 次复刻，日增约 199 星，属于 GitHub 热点 Python 类别。",
+  "content": "该仓库提出了一种训练无关的语言模型修改方法，旨在让用户在不重新训练模型的情况下调整其输出风格与倾向。核心功能包括：移除内容审查、抑制“slop”（低质量/冗余生成）、减少谄媚性回答等。项目以 Python 实现，凭借其实用性和话题性迅速走红，星标数接近 4.4 万，复刻数超过 5700，日增星标约 200，显示出社区的高度关注。其技术路线可能涉及激活干预、提示工程或推理时修改等免训练手段，适合研究者与开发者探索模型行为定制。",
+  "tags": [
+    "语言模型",
+    "免训练修改",
+    "模型行为定制",
+    "Python",
+    "开源工具",
+    "GitHub 热点"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-11-29T05:26:49+08:00",
+  "language": "Python",
+  "score": 8.5,
+  "metadata": {
+    "author": "p-e-w",
+    "stars": 43698,
+    "forks": 5732,
+    "daily_stars": 199,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Python"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "20261129-github-238464cf36",
+  "title": "nats-io/nats-server",
+  "source": "github_trending",
+  "source_url": "https://github.com/nats-io/nats-server",
+  "summary": "nats-io/nats-server 是 NATS.io 云与边缘原生消息系统的高性能服务器实现，使用 Go 语言编写，在 GitHub 上拥有约 2.1 万星标，属于 Go 语言热点项目。",
+  "content": "该仓库是 NATS 消息系统的核心服务器组件，定位为面向云环境和边缘计算的原生消息中间件。NATS 以轻量、低延迟和高吞吐著称，nats-server 作为其服务端实现，承担消息路由、发布订阅、请求响应等核心功能。项目采用 Go 语言开发，具备良好的并发性能和跨平台部署能力。从社区数据看，仓库累计获得约 21205 个星标和 2071 个 fork，近期日增星标约 21 个，说明项目仍保持一定的社区关注度。其典型应用场景包括微服务通信、IoT 边缘消息传递、云原生架构中的事件驱动通信等。",
+  "tags": [
+    "NATS",
+    "消息中间件",
+    "Go",
+    "云原生",
+    "边缘计算",
+    "发布订阅",
+    "高性能服务器"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-11-29T05:26:57+08:00",
+  "language": "Go",
+  "score": 8.5,
+  "metadata": {
+    "author": "nats-io",
+    "stars": 21205,
+    "forks": 2071,
+    "daily_stars": 21,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

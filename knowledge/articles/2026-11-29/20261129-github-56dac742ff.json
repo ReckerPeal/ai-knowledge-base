@@ -1,0 +1,30 @@
+{
+  "id": "20261129-github-56dac742ff",
+  "title": "The Definitive Fine-Tuning Guide for 3D Generation Models",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/3d-lora-finetuning",
+  "summary": "该内容为 Hugging Face 博客发布的关于 3D 生成模型微调的权威指南，系统介绍了使用 LoRA 等技术对 3D 生成模型进行微调的方法与流程。",
+  "content": "该博客标题为《3D 生成模型微调权威指南》，来自 Hugging Face 官方博客，属于公司技术博客类别。文章聚焦于 3D 生成模型的微调实践，核心围绕 LoRA（低秩适配）等参数高效微调技术在 3D 生成领域的应用展开。内容预计涵盖：3D 生成模型的基础架构与微调原理、LoRA 在 3D 模型上的适配方式、数据集准备与训练流程、超参数选择与评估方法，以及实际案例与最佳实践。该指南面向希望定制化 3D 生成模型的开发者与研究者，提供从理论到落地的完整参考。由于来源为摘要信息，具体技术细节与代码示例需查阅原文。",
+  "tags": [
+    "3D生成",
+    "模型微调",
+    "LoRA",
+    "Hugging Face",
+    "参数高效微调",
+    "生成模型"
+  ],
+  "status": "draft",
+  "published_at": "2026-11-12T00:00:00+00:00",
+  "collected_at": "2026-11-29T05:27:07+08:00",
+  "language": "zh",
+  "score": 8.0,
+  "metadata": {
+    "feed_name": "Hugging Face Blog",
+    "category": "公司博客",
+    "stars": null,
+    "daily_stars": null,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "20261129-github-af1852b4c4",
+  "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/moe-expert-streaming",
+  "summary": "该博客文章探讨了如何使用 Transformers 库在仅 32GB 内存的条件下运行 180B 参数的混合专家（MoE）模型推理，重点介绍了专家流式加载等极限优化技术。",
+  "content": "文章来自 Hugging Face 博客，标题为《180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers》。内容聚焦于大模型推理优化，特别是针对混合专家（MoE）架构的 1800 亿参数模型，在有限内存（32GB）下实现推理的技术挑战与解决方案。核心可能涉及专家流式加载（expert streaming）、内存管理、分片加载等技巧，以突破硬件限制。该文属于技术实践分享，面向对大规模模型部署感兴趣的开发者。",
+  "tags": [
+    "MoE",
+    "推理优化",
+    "Transformers",
+    "内存管理",
+    "大模型"
+  ],
+  "status": "draft",
+  "published_at": "2026-11-18T00:00:00+00:00",
+  "collected_at": "2026-11-29T05:27:07+08:00",
+  "language": "en",
+  "score": 8.0,
+  "metadata": {
+    "feed_name": "Hugging Face Blog",
+    "category": "公司博客",
+    "stars": null,
+    "daily_stars": null,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null
+  }
+}

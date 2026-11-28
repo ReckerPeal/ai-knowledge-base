@@ -1,0 +1,36 @@
+{
+  "id": "20261129-github-0fa0232fce",
+  "title": "awslabs/cli-agent-orchestrator",
+  "source": "github_trending",
+  "source_url": "https://github.com/awslabs/cli-agent-orchestrator",
+  "summary": "awslabs/cli-agent-orchestrator 是 AWS Labs 推出的多智能体编排工具，用于协调 Claude Code、Kiro、Codex 等 AI 编程 CLI，让它们在相互隔离的 tmux 会话中协同工作。项目以 Python 实现，在 GitHub 上已获得约 1734 星标和 357 次 fork，日增约 16 星，属于近期受关注的 Python 热点项目。",
+  "content": "该仓库的核心定位是“AI 编程 CLI 的多智能体编排层”。它并不直接提供模型能力，而是把多个已有的 AI 编码命令行工具（如 Claude Code、Kiro、Codex 等）作为可调度的智能体，统一纳入编排流程。关键技术设计是使用 tmux 会话实现隔离：每个智能体运行在独立的 tmux 会话中，从而避免终端状态、上下文和输出相互干扰，同时便于并行执行与人工介入观察。项目由 awslabs 组织维护，语言为 Python，当前约 1734 stars、357 forks，日增约 16 stars，说明社区关注度处于上升阶段。适用场景包括：多模型/多工具协作完成复杂编码任务、让不同 AI CLI 分工（如规划、实现、审查）、以及需要并行运行多个编码代理的自动化工作流。潜在价值在于降低多智能体协作的接入成本，并借助 tmux 提供轻量、可观测的隔离机制；风险与限制在于其依赖外部 CLI 工具的可用性与版本兼容性，且 tmux 方案对非类 Unix 环境支持有限。",
+  "tags": [
+    "多智能体编排",
+    "AI 编程工具",
+    "CLI",
+    "tmux",
+    "Python",
+    "AWS Labs",
+    "Claude Code",
+    "Codex",
+    "开发者工具",
+    "GitHub 热点"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-11-29T05:26:49+08:00",
+  "language": "Python",
+  "score": 8.0,
+  "metadata": {
+    "author": "awslabs",
+    "stars": 1734,
+    "forks": 357,
+    "daily_stars": 16,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Python"
+  }
+}

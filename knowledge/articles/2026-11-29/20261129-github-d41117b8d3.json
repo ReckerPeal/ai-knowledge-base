@@ -1,0 +1,40 @@
+{
+  "id": "20261129-github-d41117b8d3",
+  "title": "t8y2/dbx",
+  "source": "github_trending",
+  "source_url": "https://github.com/t8y2/dbx",
+  "summary": "t8y2/dbx 是一款基于 Rust 构建的 25MB 轻量级跨平台数据库客户端，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、DuckDB、SQL Server、达梦等 100+ 数据库，提供桌面端、Docker、CLI 三种形态，并内置 AI 助手与 MCP Server。项目在 GitHub 上已获得约 3.18 万星标，日增约 77 星，热度较高。",
+  "content": "该仓库定位为“轻量级 + 多数据库 + AI 增强”的统一数据库管理工具。核心特点包括：1）体积仅约 25MB，采用 Rust 编写，具备跨平台能力；2）数据库覆盖广，涵盖关系型（MySQL、PostgreSQL、SQL Server、SQLite、达梦）、NoSQL（Redis、MongoDB）以及分析型（DuckDB）等 100+ 数据源；3）交付形态灵活，同时提供桌面客户端、Docker 部署和命令行工具，适配个人开发与团队运维场景；4）集成 AI 助手与 MCP Server，可在数据库操作中引入智能辅助与模型上下文协议能力，体现 AI 与数据库工具融合的趋势。从社区数据看，项目星标数约 3.18 万、Fork 约 2891，日增星标约 77，属于 GitHub 热点中的高关注 Rust 项目，具备较强的实用性与生态扩展潜力。",
+  "tags": [
+    "Rust",
+    "数据库客户端",
+    "跨平台",
+    "AI 助手",
+    "MCP",
+    "CLI",
+    "Docker",
+    "MySQL",
+    "PostgreSQL",
+    "SQLite",
+    "Redis",
+    "MongoDB",
+    "DuckDB",
+    "达梦"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-11-29T05:26:54+08:00",
+  "language": "Rust",
+  "score": 8.8,
+  "metadata": {
+    "author": "t8y2",
+    "stars": 31767,
+    "forks": 2891,
+    "daily_stars": 77,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Rust"
+  }
+}

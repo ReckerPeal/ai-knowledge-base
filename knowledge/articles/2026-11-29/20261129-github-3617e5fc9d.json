@@ -1,0 +1,35 @@
+{
+  "id": "20261129-github-3617e5fc9d",
+  "title": "juspay/hyperswitch",
+  "source": "github_trending",
+  "source_url": "https://github.com/juspay/hyperswitch",
+  "summary": "Juspay 开源的 Hyperswitch 是一个可组合的支付平台，使用 Rust 编写，支持 PCI 合规、SaaS 与自托管部署，可连接多家支付、代付、反欺诈、保险库与令牌化服务商，并通过智能路由提升授权率、挽回收入、降低支付处理成本并简化对账运营。",
+  "content": "Hyperswitch 由 Juspay 开源，定位为开源、可组合的支付平台，采用 Rust 语言开发。其核心能力包括：支持 PCI 合规，提供 SaaS 和自托管两种部署选项；可作为统一接入层连接多个支付、代付（payout）、反欺诈、保险库（vault）和令牌化（tokenization）服务商；通过智能路由提升授权成功率并实现收入挽回；借助成本可观测性降低支付处理成本；通过对账能力减少支付运营工作量。该仓库在 GitHub 上热度较高，拥有约 4.6 万星标和 6700 余次 fork，近期日增星标约 18，属于 GitHub 热点中的 Rust 项目。",
+  "tags": [
+    "支付平台",
+    "Rust",
+    "开源",
+    "PCI合规",
+    "智能路由",
+    "反欺诈",
+    "对账",
+    "SaaS",
+    "自托管"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-11-29T05:26:54+08:00",
+  "language": "Rust",
+  "score": 8.8,
+  "metadata": {
+    "author": "juspay",
+    "stars": 45939,
+    "forks": 6707,
+    "daily_stars": 18,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Rust"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "20261129-github-1876b9abaa",
+  "title": "SWE-agent/mini-swe-agent",
+  "source": "github_trending",
+  "source_url": "https://github.com/SWE-agent/mini-swe-agent",
+  "summary": "SWE-agent 团队推出的 mini-swe-agent 是一个仅约 100 行代码的极简 AI 智能体，能够自动解决 GitHub Issue 或在命令行中提供辅助。它摒弃了庞大配置和巨型 monorepo，却在 SWE-bench verified 基准上取得超过 74% 的得分，体现了极简设计与高性能的平衡。",
+  "content": "该项目由 SWE-agent 组织开发，使用 Python 编写，在 GitHub 上已获得约 1.0 万星标和 1375 次 fork，日增星约 22，属于 GitHub 热点 Python 分类。其核心卖点是用约 100 行代码实现一个可解决 GitHub Issue 的命令行 AI 智能体，强调“彻底简单”：无需复杂配置、无需大型 monorepo，同时保持强劲的基准表现——在 SWE-bench verified 上得分超过 74%。这表明极简架构并不必然牺牲能力，反而可能通过减少工程复杂度提升可维护性与可复现性。项目适合希望快速理解 AI 智能体工作原理、在本地命令行中集成自动化问题修复能力的开发者，也适合作为教学与二次开发的轻量基座。",
+  "tags": [
+    "AI Agent",
+    "SWE-bench",
+    "GitHub Issue 自动化",
+    "极简架构",
+    "Python",
+    "命令行工具",
+    "开源项目"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-11-29T05:26:49+08:00",
+  "language": "Python",
+  "score": 8.5,
+  "metadata": {
+    "author": "SWE-agent",
+    "stars": 10160,
+    "forks": 1375,
+    "daily_stars": 22,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Python"
+  }
+}

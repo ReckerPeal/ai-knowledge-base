@@ -1,0 +1,35 @@
+{
+  "id": "20261129-github-c555fb6e23",
+  "title": "datazip-inc/olake-go",
+  "source": "github_trending",
+  "source_url": "https://github.com/datazip-inc/olake-go",
+  "summary": "OLake Go 是一个开源数据复制工具，支持从 Postgres、MySQL、MongoDB、Oracle、MSSQL、DB2、Kafka 和 S3 等数据源，将数据复制到 Apache Iceberg 和 Parquet 格式，原名为 datazip-inc/olake，表维护功能位于 datazip-inc/olake-fusion 仓库。",
+  "content": "OLake Go 由 datazip-inc 开发，使用 Go 语言编写，当前在 GitHub 上获得约 2390 颗星和 357 个 fork，日增星约 17 颗。该项目定位为开源数据复制解决方案，核心能力是将多种数据库（Postgres、MySQL、MongoDB、Oracle、MSSQL、DB2）、消息队列（Kafka）和对象存储（S3）中的数据同步到 Apache Iceberg 和 Parquet 格式，适用于构建数据湖和现代分析架构。项目此前名为 datazip-inc/olake，表维护相关功能已拆分至 datazip-inc/olake-fusion 仓库。",
+  "tags": [
+    "Go",
+    "数据复制",
+    "Apache Iceberg",
+    "Parquet",
+    "数据湖",
+    "开源",
+    "Kafka",
+    "S3",
+    "数据库同步"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-11-29T05:26:57+08:00",
+  "language": "Go",
+  "score": 8.2,
+  "metadata": {
+    "author": "datazip-inc",
+    "stars": 2390,
+    "forks": 357,
+    "daily_stars": 17,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

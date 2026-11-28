@@ -1,0 +1,33 @@
+{
+  "id": "20261129-github-124a9c7ca6",
+  "title": "FlashML-org/FreeVideo",
+  "source": "github_trending",
+  "source_url": "https://github.com/FlashML-org/FreeVideo",
+  "summary": "FlashML-org/FreeVideo 是一个基于 Python 的开源视频生成项目，旨在让普通用户在自有电脑上运行 MiniMax H3 模型，最低仅需 8GB 显存和 16GB 内存，并能根据硬件自动适配加速路径。",
+  "content": "FreeVideo 由 FlashML-org 发布，核心目标是降低视频生成模型的硬件门槛。它支持在消费级硬件上运行 MiniMax H3，最低配置为 8GB VRAM 和 16GB RAM，并可根据用户硬件自动选择最优加速方案。项目使用 Python 实现，当前在 GitHub 上获得约 5233 星标和 738 次 fork，日增星约 96，属于近期热点项目。该工具适合希望在本地进行视频生成、且硬件资源有限的开发者与创作者。",
+  "tags": [
+    "视频生成",
+    "MiniMax H3",
+    "低显存",
+    "Python",
+    "开源",
+    "本地推理",
+    "硬件适配"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-11-29T05:26:49+08:00",
+  "language": "Python",
+  "score": 8.2,
+  "metadata": {
+    "author": "FlashML-org",
+    "stars": 5233,
+    "forks": 738,
+    "daily_stars": 96,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Python"
+  }
+}
