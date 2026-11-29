@@ -1,0 +1,32 @@
+{
+  "id": "20261130-github-7f230ade70",
+  "title": "pola-rs/polars",
+  "source": "github_trending",
+  "source_url": "https://github.com/pola-rs/polars",
+  "summary": "pola-rs/polars 是一个用 Rust 编写的高性能 DataFrame 查询引擎，在 GitHub 上拥有超过 4 万星标，近期日增约 21 星，属于 Rust 语言的热点项目。",
+  "content": "pola-rs/polars 是一个基于 Rust 实现的极速 DataFrame 查询引擎，主打高性能数据处理与分析。该项目在 GitHub 上累计获得 40586 个星标和 3279 次 fork，日增星标约 21 个，显示出持续的关注度。其核心优势在于利用 Rust 的内存安全与零成本抽象特性，提供远超传统 Python DataFrame 库（如 pandas）的查询执行速度，适用于大规模数据分析和 ETL 场景。项目语言为 Rust，同时提供 Python 等多语言绑定，便于数据科学社区使用。作为 GitHub 热点中的 Rust 项目，polars 在数据工程和高性能计算领域具有较高的技术价值和社区活跃度。",
+  "tags": [
+    "Rust",
+    "DataFrame",
+    "查询引擎",
+    "高性能计算",
+    "数据分析",
+    "开源项目"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-11-30T05:29:29+08:00",
+  "language": "Rust",
+  "score": 9.0,
+  "metadata": {
+    "author": "pola-rs",
+    "stars": 40586,
+    "forks": 3279,
+    "daily_stars": 21,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Rust"
+  }
+}

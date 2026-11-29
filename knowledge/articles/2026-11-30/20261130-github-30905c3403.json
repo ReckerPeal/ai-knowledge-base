@@ -1,0 +1,36 @@
+{
+  "id": "20261130-github-30905c3403",
+  "title": "wshobson/agents",
+  "source": "github_trending",
+  "source_url": "https://github.com/wshobson/agents",
+  "summary": "wshobson/agents 是一个面向多种 AI 编程工具（Claude Code、Codex CLI、Cursor、OpenCode、Antigravity CLI、GitHub Copilot、Pi）的插件、智能体、技能与命令集合。其核心思路是：用 Markdown 编写一次内容，再通过生成器适配到各工具，并附带验证与评估机制。仓库以 Python 实现，在 GitHub 上获得约 4.3 万星标，属于高关注度的 AI 开发工具生态项目。",
+  "content": "该仓库解决的是 AI 编程助手生态碎片化问题：不同工具（Claude Code、Cursor、Copilot 等）的插件/命令格式各异，维护多份配置成本高。项目采用“一次编写、多端生成”的架构——源内容以 Markdown 表达，生成器将其转换为各目标工具所需的格式，并内置验证与评估（evals）流程以保证生成结果正确可用。从工程角度看，它兼具提示词工程、代码生成与多工具适配的特点，适合需要跨多个 AI 编程环境统一工作流的开发者。4.3 万星标和 4568 次 fork 表明社区认可度高，日增约 49 星，热度稳定。语言为 Python，便于扩展生成器与评估逻辑。潜在关注点包括：各工具 API/格式变更带来的维护负担、生成器覆盖的完整性，以及评估体系的实际有效性。",
+  "tags": [
+    "AI 编程助手",
+    "多工具适配",
+    "Markdown 生成器",
+    "Claude Code",
+    "Cursor",
+    "GitHub Copilot",
+    "提示词工程",
+    "Python",
+    "开发者工具",
+    "评估框架"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-11-30T05:29:24+08:00",
+  "language": "Python",
+  "score": 8.5,
+  "metadata": {
+    "author": "wshobson",
+    "stars": 43060,
+    "forks": 4568,
+    "daily_stars": 49,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Python"
+  }
+}

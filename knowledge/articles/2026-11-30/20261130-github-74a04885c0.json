@@ -1,0 +1,32 @@
+{
+  "id": "20261130-github-74a04885c0",
+  "title": "docker/compose",
+  "source": "github_trending",
+  "source_url": "https://github.com/docker/compose",
+  "summary": "docker/compose 是 Docker 官方维护的开源工具，用于定义和运行多容器 Docker 应用。它使用 YAML 文件描述服务、网络和卷，通过一条命令即可编排启动完整应用栈，是容器化开发与部署的核心基础设施项目。",
+  "content": "docker/compose 由 Docker 官方团队开发，使用 Go 语言实现，在 GitHub 上拥有约 3.9 万星标和 6000 余次 fork，周新增星标约 478，属于长期活跃的成熟项目。其核心价值在于以声明式配置简化多容器应用的编排：用户通过 compose.yaml 定义服务、依赖关系、网络与存储卷，再借助 docker compose up/down 等命令完成一键启动、停止与重建。该项目与 Docker Engine 深度集成，支持环境变量、配置覆盖、健康检查、构建上下文等特性，广泛用于本地开发、CI/CD 流水线和单机部署场景。作为容器生态的基础设施级工具，它降低了多容器应用的运维复杂度，是学习容器编排和微服务部署的重要入口。",
+  "tags": [
+    "Docker",
+    "容器编排",
+    "Go",
+    "DevOps",
+    "开源工具",
+    "微服务"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-11-30T05:29:41+08:00",
+  "language": "Go",
+  "score": 9.2,
+  "metadata": {
+    "author": "docker",
+    "stars": 39083,
+    "forks": 6096,
+    "daily_stars": null,
+    "weekly_stars": 478,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

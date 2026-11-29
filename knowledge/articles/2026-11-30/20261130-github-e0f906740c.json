@@ -1,0 +1,32 @@
+{
+  "id": "20261130-github-e0f906740c",
+  "title": "soxoj/maigret",
+  "source": "github_trending",
+  "source_url": "https://github.com/soxoj/maigret",
+  "summary": "Maigret 是一个用 Python 编写的开源情报（OSINT）工具，可通过用户名在 6000 多个网站和平台上收集个人公开信息，生成结构化档案。该仓库在 GitHub 上拥有超过 4.1 万星标，周增约 293 星，属于高热度 Python 项目。",
+  "content": "Maigret 的核心功能是输入一个用户名，自动在 6000 多个网站（包括社交媒体、论坛、电商、代码托管等）上检测该用户名是否被注册或使用，并汇总相关公开信息形成档案。它适用于安全研究、数字取证、背景调查等场景。项目采用 Python 开发，安装和使用相对便捷，支持命令行操作，并可输出多种格式的报告。凭借庞大的站点覆盖和活跃的社区维护，Maigret 已成为 OSINT 领域较具代表性的工具之一。",
+  "tags": [
+    "OSINT",
+    "Python",
+    "用户名搜索",
+    "开源情报",
+    "数字取证",
+    "安全工具"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-11-30T05:29:35+08:00",
+  "language": "Python",
+  "score": 9.0,
+  "metadata": {
+    "author": "soxoj",
+    "stars": 41431,
+    "forks": 3373,
+    "daily_stars": null,
+    "weekly_stars": 293,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Python"
+  }
+}

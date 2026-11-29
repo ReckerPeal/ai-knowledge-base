@@ -1,0 +1,30 @@
+{
+  "id": "20261130-github-af1852b4c4",
+  "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/moe-expert-streaming",
+  "summary": "该文章介绍如何利用 Transformers 库在仅 32GB 内存的硬件上运行 180B 参数的混合专家（MoE）模型推理，通过专家流式加载等技术突破内存限制，将 MoE 推理推向极限。",
+  "content": "文章聚焦于大模型推理的资源优化问题。针对 180B 参数规模的 MoE 模型，作者展示了在 32GB RAM 的普通设备上完成推理的可行方案。核心思路是采用专家流式（expert streaming）机制：由于 MoE 模型每次前向传播仅激活部分专家，可将专家权重按需从磁盘加载到内存，而非全部常驻内存，从而大幅降低内存占用。文章基于 Hugging Face Transformers 生态实现，可能涉及自定义加载器、分片存储与预取策略，以平衡加载延迟与推理吞吐。该工作降低了超大 MoE 模型的部署门槛，对资源受限场景下的模型服务具有实践参考价值。",
+  "tags": [
+    "MoE",
+    "大模型推理",
+    "内存优化",
+    "Transformers",
+    "专家流式加载",
+    "模型部署"
+  ],
+  "status": "draft",
+  "published_at": "2026-11-18T00:00:00+00:00",
+  "collected_at": "2026-11-30T05:29:41+08:00",
+  "language": "en",
+  "score": 8.5,
+  "metadata": {
+    "feed_name": "Hugging Face Blog",
+    "category": "公司博客",
+    "stars": null,
+    "daily_stars": null,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null
+  }
+}

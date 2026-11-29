@@ -1,0 +1,32 @@
+{
+  "id": "20261130-github-1ceb56a3b3",
+  "title": "vercel-labs/agent-browser",
+  "source": "github_trending",
+  "source_url": "https://github.com/vercel-labs/agent-browser",
+  "summary": "vercel-labs/agent-browser 是一个面向 AI 智能体的浏览器自动化命令行工具，使用 Rust 编写，在 GitHub 上拥有约 5.4 万星标，近期周增约 1290 星，属于 Rust 语言热点项目。",
+  "content": "该项目定位为 AI 智能体提供浏览器自动化能力的 CLI 工具，核心价值在于让 AI Agent 能够通过命令行接口控制浏览器，完成网页导航、交互、数据提取等任务。技术栈采用 Rust，具备高性能和内存安全优势，适合构建稳定可靠的自动化基础设施。从社区数据看，项目累计星标 54626、复刻 3807，周新增星标 1290，热度较高，表明其在 AI Agent 与浏览器自动化交叉领域受到广泛关注。项目由 vercel-labs 维护，具备一定的生态背书。适用场景包括：AI 智能体网页操作、自动化测试、网页数据采集、RPA 流程等。由于摘要信息有限，具体 API 设计、支持的浏览器类型、与主流 Agent 框架的集成方式等细节需进一步查阅仓库文档。",
+  "tags": [
+    "浏览器自动化",
+    "AI Agent",
+    "Rust",
+    "CLI",
+    "vercel-labs",
+    "GitHub 热点"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-11-30T05:29:39+08:00",
+  "language": "Rust",
+  "score": 8.5,
+  "metadata": {
+    "author": "vercel-labs",
+    "stars": 54626,
+    "forks": 3807,
+    "daily_stars": null,
+    "weekly_stars": 1290,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Rust"
+  }
+}

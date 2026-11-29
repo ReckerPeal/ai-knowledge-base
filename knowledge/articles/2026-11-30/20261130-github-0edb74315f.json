@@ -1,0 +1,35 @@
+{
+  "id": "20261130-github-0edb74315f",
+  "title": "solidjs/solid",
+  "source": "github_trending",
+  "source_url": "https://github.com/solidjs/solid",
+  "summary": "SolidJS 是一个声明式、高效且灵活的 JavaScript 前端 UI 库，采用细粒度响应式更新机制，在编译时优化 DOM 操作，性能接近原生，同时保持 React 风格的 JSX 开发体验。",
+  "content": "SolidJS（solidjs/solid）是一个用于构建用户界面的声明式、高效且灵活的 JavaScript 库，主要使用 TypeScript 开发。其核心特点是基于细粒度响应式系统（Signals）实现精确的 DOM 更新，无需虚拟 DOM，从而在运行时获得接近原生的性能。开发者可以使用熟悉的 JSX 语法编写组件，同时享受编译时优化带来的低开销。该仓库在 GitHub 上拥有约 3.7 万星标和 1200 余次 fork，日增星标约 26，属于 GitHub 热点 TypeScript 分类下的活跃项目。SolidJS 适合追求高性能、轻量级且开发体验友好的现代前端应用场景，尤其适用于对渲染性能敏感的单页应用和交互密集型界面。",
+  "tags": [
+    "SolidJS",
+    "JavaScript",
+    "TypeScript",
+    "前端框架",
+    "响应式编程",
+    "UI 库",
+    "细粒度更新",
+    "Signals",
+    "GitHub 热点"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-11-30T05:29:27+08:00",
+  "language": "TypeScript",
+  "score": 8.5,
+  "metadata": {
+    "author": "solidjs",
+    "stars": 37024,
+    "forks": 1222,
+    "daily_stars": 26,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · TypeScript"
+  }
+}

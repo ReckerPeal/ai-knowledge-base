@@ -1,0 +1,32 @@
+{
+  "id": "20261130-github-5e3363298a",
+  "title": "apache/airflow",
+  "source": "github_trending",
+  "source_url": "https://github.com/apache/airflow",
+  "summary": "Apache Airflow 是一个用 Python 编写的开源平台，支持以编程方式编写、调度和监控工作流，在 GitHub 上拥有约 4.8 万星标，是数据工程领域的主流工作流编排工具。",
+  "content": "Apache Airflow 由 Apache 软件基金会维护，核心能力是让开发者用 Python 代码定义工作流（DAG），并对其进行调度、监控和运维。仓库当前约 47,747 星标、18,428 分支，日增约 17 星，社区活跃度高、生态成熟。其典型应用场景包括数据管道编排、ETL/ELT 任务调度、机器学习流水线管理等。作为 Python 生态中事实标准级的工作流编排平台，Airflow 具备丰富的 Operator 与 Provider 集成、可扩展的调度器和 Web UI，适合中大型数据团队构建可观测、可维护的批处理工作流。",
+  "tags": [
+    "Apache Airflow",
+    "工作流编排",
+    "Python",
+    "任务调度",
+    "数据工程",
+    "开源"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-11-30T05:29:24+08:00",
+  "language": "Python",
+  "score": 9.2,
+  "metadata": {
+    "author": "apache",
+    "stars": 47747,
+    "forks": 18428,
+    "daily_stars": 17,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Python"
+  }
+}

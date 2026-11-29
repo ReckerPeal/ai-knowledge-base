@@ -1,0 +1,32 @@
+{
+  "id": "20261130-github-726825b5c8",
+  "title": "kubescape/kubescape",
+  "source": "github_trending",
+  "source_url": "https://github.com/kubescape/kubescape",
+  "summary": "Kubescape 是一个开源的 Kubernetes 安全平台，覆盖 IDE、CI/CD 流水线和集群环境，提供风险分析、安全合规检查与错误配置扫描能力，帮助 Kubernetes 用户和管理员节省时间与资源。",
+  "content": "Kubescape 由 kubescape 组织维护，使用 Go 语言开发，在 GitHub 上获得约 12006 个 Star 和 1140 个 Fork，近期周新增 Star 约 36 个，属于 GitHub 热点 Go 项目。其核心定位是面向 Kubernetes 全生命周期的开源安全平台：在开发阶段可集成到 IDE 中提前发现配置问题，在交付阶段嵌入 CI/CD 流水线实现安全门禁，在运行阶段对集群进行持续扫描。功能上涵盖风险分析、安全与合规评估、错误配置扫描等，能够帮助用户和管理员以较低成本建立 Kubernetes 安全基线，减少人工审计投入。该项目适合云原生安全工程师、平台运维团队以及需要满足合规要求的 Kubernetes 使用方。",
+  "tags": [
+    "Kubernetes",
+    "云原生安全",
+    "合规扫描",
+    "CI/CD",
+    "Go",
+    "开源工具"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-11-30T05:29:41+08:00",
+  "language": "Go",
+  "score": 8.5,
+  "metadata": {
+    "author": "kubescape",
+    "stars": 12006,
+    "forks": 1140,
+    "daily_stars": null,
+    "weekly_stars": 36,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "20261130-github-369731e9ec",
+  "title": "aquasecurity/trivy",
+  "source": "github_trending",
+  "source_url": "https://github.com/aquasecurity/trivy",
+  "summary": "Trivy 是 Aqua Security 开源的多功能安全扫描器，可检测容器、Kubernetes、代码仓库和云环境中的漏洞、错误配置、敏感信息，并生成 SBOM。项目使用 Go 语言开发，在 GitHub 上拥有近 4 万星标，周增约 259 星，是云原生安全领域的热门工具。",
+  "content": "Trivy 定位为“一站式”安全扫描工具，覆盖从开发到运行时的多个环节。其核心能力包括：1) 漏洞扫描：检测操作系统包和语言依赖中的已知 CVE；2) 错误配置检测：针对 Kubernetes、Terraform、Dockerfile 等 IaC 文件；3) 敏感信息扫描：发现代码和配置中泄露的密钥、令牌；4) SBOM 生成：支持 SPDX 和 CycloneDX 格式，便于软件供应链管理；5) 云环境扫描：覆盖 AWS 等云服务的安全检查。项目采用 Go 编写，单二进制部署、易于集成 CI/CD，是 DevSecOps 流水线中的常用组件。当前星标约 39,885，fork 约 970，周新增星标 259，社区活跃度较高，适合需要容器与云原生安全左移的团队采用。",
+  "tags": [
+    "安全扫描",
+    "漏洞检测",
+    "SBOM",
+    "容器安全",
+    "Kubernetes",
+    "DevSecOps",
+    "云原生",
+    "Go"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-11-30T05:29:41+08:00",
+  "language": "Go",
+  "score": 9.2,
+  "metadata": {
+    "author": "aquasecurity",
+    "stars": 39885,
+    "forks": 970,
+    "daily_stars": null,
+    "weekly_stars": 259,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

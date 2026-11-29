@@ -1,0 +1,31 @@
+{
+  "id": "20261130-github-c07b1f74d8",
+  "title": "pytorch/torchtitan",
+  "source": "github_trending",
+  "source_url": "https://github.com/pytorch/torchtitan",
+  "summary": "torchtitan 是 PyTorch 官方推出的原生平台，专注于生成式 AI 模型（尤其是大语言模型）的训练，提供分布式训练、并行策略等核心能力，旨在简化大规模模型训练流程。",
+  "content": "torchtitan 由 PyTorch 团队维护，是一个基于 PyTorch 的原生训练平台，面向生成式 AI 模型（如 LLM）的大规模训练。它集成了数据并行、张量并行、流水线并行等分布式训练技术，并支持 FSDP、混合精度训练等特性，帮助开发者高效利用 GPU 集群。项目以 Python 为主要语言，当前在 GitHub 上获得约 6000 星标和 1100 分支，社区关注度较高，适合需要训练大模型的研究者和工程师参考使用。",
+  "tags": [
+    "PyTorch",
+    "生成式AI",
+    "大模型训练",
+    "分布式训练",
+    "深度学习框架"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-11-30T05:29:24+08:00",
+  "language": "Python",
+  "score": 8.5,
+  "metadata": {
+    "author": "pytorch",
+    "stars": 6006,
+    "forks": 1111,
+    "daily_stars": 3,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Python"
+  }
+}
