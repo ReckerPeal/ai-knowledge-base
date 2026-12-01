@@ -1,0 +1,35 @@
+{
+  "id": "20261201-github-6a36938791",
+  "title": "Tencent/LoopForge",
+  "source": "github_trending",
+  "source_url": "https://github.com/Tencent/LoopForge",
+  "summary": "腾讯开源的 LoopForge 是一个自托管的编码智能体交付工作流编排工具，支持 CodeBuddy、Codex 和 Claude Code，通过脚本与人工审批关卡实现流程控制，并提供面向编码助手的本地工作流。项目使用 Go 语言开发，在 GitHub 上已获得约 6349 星标，近期热度较高。",
+  "content": "LoopForge 聚焦于“编码智能体交付”这一场景，核心价值在于把多个 AI 编码助手（CodeBuddy、Codex、Claude Code）纳入统一的自托管工作流中。它通过脚本编排任务步骤，并引入人工审批关卡（human approval gates），让自动化流程在关键节点接受人工确认，从而兼顾效率与可控性。项目还包含面向编码助手的本地工作流，适合在本地环境中运行和调试。技术栈为 Go，具备较好的部署与集成便利性。从社区数据看，项目累计约 6349 星、883 分支，日增约 127 星、周增约 647 星，说明近期关注度上升明显，属于 GitHub Go 语言热点项目。整体定位偏向工程化与流程治理，适合需要将 AI 编码代理接入实际交付流程的团队评估使用。",
+  "tags": [
+    "Go",
+    "AI 编码助手",
+    "工作流编排",
+    "自托管",
+    "人工审批",
+    "腾讯开源",
+    "CodeBuddy",
+    "Codex",
+    "Claude Code"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-01T12:18:46+08:00",
+  "language": "Go",
+  "score": 8.2,
+  "metadata": {
+    "author": "Tencent",
+    "stars": 6349,
+    "forks": 883,
+    "daily_stars": 127,
+    "weekly_stars": 647,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

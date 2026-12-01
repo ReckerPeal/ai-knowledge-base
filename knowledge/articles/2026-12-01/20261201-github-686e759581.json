@@ -1,0 +1,31 @@
+{
+  "id": "20261201-github-686e759581",
+  "title": "ruffle-rs/ruffle",
+  "source": "github_trending",
+  "source_url": "https://github.com/ruffle-rs/ruffle",
+  "summary": "Ruffle 是一个用 Rust 编写的开源 Flash Player 模拟器，旨在安全地运行 SWF 文件，支持桌面和 Web 平台，已获得超过 1.9 万星标。",
+  "content": "Ruffle 项目使用 Rust 语言实现 Flash Player 的模拟，以解决 Adobe Flash 停止支持后的兼容性与安全问题。它支持在桌面和浏览器中运行 SWF 内容，通过 Rust 的内存安全特性避免传统 Flash 插件的漏洞。项目在 GitHub 上拥有 19007 个星标和 1214 个复刻，日增约 17 星，显示出持续的关注度。其核心价值在于为遗留 Flash 内容提供现代化、安全的运行环境，适合游戏保存、教育及历史档案等场景。",
+  "tags": [
+    "Rust",
+    "Flash模拟器",
+    "开源",
+    "WebAssembly",
+    "游戏保存"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-01T12:18:45+08:00",
+  "language": "Rust",
+  "score": 8.5,
+  "metadata": {
+    "author": "ruffle-rs",
+    "stars": 19007,
+    "forks": 1214,
+    "daily_stars": 17,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Rust"
+  }
+}

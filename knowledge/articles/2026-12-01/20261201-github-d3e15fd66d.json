@@ -1,0 +1,33 @@
+{
+  "id": "20261201-github-d3e15fd66d",
+  "title": "multica-ai/multica",
+  "source": "github_trending",
+  "source_url": "https://github.com/multica-ai/multica",
+  "summary": "multica-ai/multica 是一个共享任务看板，让人与 AI 编码代理作为队友协同工作，采用源码可用（source-available）模式并支持自托管，使用 Go 语言开发，在 GitHub 上获得约 5.8 万星标。",
+  "content": "该仓库定位为人机协作的任务管理平台：人类成员与 AI 编码代理在同一看板上认领、执行和跟踪任务，形成“队友”式协作关系。项目采用 source-available 许可，允许用户自行部署（self-hostable），适合对数据主权和私有化有要求的团队。技术栈为 Go，当前星标约 58,552、复刻约 7,703，日增星约 147，属于 GitHub Go 语言热点项目。其核心价值在于将 AI 代理纳入常规研发工作流，而非仅作为辅助工具，代表了 AI 原生协作工具的一个方向。",
+  "tags": [
+    "AI 编码代理",
+    "任务看板",
+    "人机协作",
+    "Go",
+    "自托管",
+    "源码可用",
+    "开发者工具"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-01T12:18:46+08:00",
+  "language": "Go",
+  "score": 8.2,
+  "metadata": {
+    "author": "multica-ai",
+    "stars": 58552,
+    "forks": 7703,
+    "daily_stars": 147,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

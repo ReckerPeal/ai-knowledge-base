@@ -1,0 +1,34 @@
+{
+  "id": "20261201-github-0d415288aa",
+  "title": "meta/astryx",
+  "source": "github_trending",
+  "source_url": "https://github.com/meta/astryx",
+  "summary": "Meta 开源的设计系统 Astryx，主打完全可定制与面向 AI Agent 就绪，使用 TypeScript 编写，在 GitHub 上已获得约 3.4 万星标，周增约 1655 星，属于近期 TypeScript 热点项目。",
+  "content": "Astryx 是 Meta 推出的开源设计系统，核心定位有两点：一是“完全可定制”，意味着组件、主题、设计令牌等层面允许团队按自身品牌与产品需求深度改造，而非仅做表层样式覆盖；二是“agent ready”，即面向 AI Agent 场景设计，便于智能体理解、调用与生成符合规范的界面。项目采用 TypeScript 实现，与前端主流技术栈契合。从社区表现看，仓库累计约 34144 星、2660 次 fork，周新增约 1655 星，说明发布后关注度较高，且被 GitHub 热点榜单收录为 TypeScript 类目项目。由于摘要未提供具体组件清单、文档地址与许可证信息，实际接入前建议进一步查看仓库 README、示例与发布说明，评估其可定制边界、Agent 集成方式及与现有设计体系的兼容成本。",
+  "tags": [
+    "设计系统",
+    "TypeScript",
+    "Meta",
+    "开源",
+    "AI Agent",
+    "前端",
+    "可定制",
+    "GitHub 热点"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-01T12:18:49+08:00",
+  "language": "TypeScript",
+  "score": 8.5,
+  "metadata": {
+    "author": "meta",
+    "stars": 34144,
+    "forks": 2660,
+    "daily_stars": null,
+    "weekly_stars": 1655,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · TypeScript"
+  }
+}

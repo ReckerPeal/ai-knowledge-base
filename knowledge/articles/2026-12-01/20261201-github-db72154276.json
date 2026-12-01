@@ -1,0 +1,32 @@
+{
+  "id": "20261201-github-db72154276",
+  "title": "cli/cli",
+  "source": "github_trending",
+  "source_url": "https://github.com/cli/cli",
+  "summary": "GitHub 官方命令行工具 cli/cli 的仓库分析，该工具使用 Go 语言开发，提供在终端中操作 GitHub 的能力，拥有约 4.7 万星标，是 GitHub 生态中的重要基础设施项目。",
+  "content": "cli/cli 是 GitHub 官方推出的命令行工具（GitHub CLI），旨在让开发者无需离开终端即可完成 GitHub 相关操作，如创建/克隆仓库、管理 Issue 与 Pull Request、查看 Actions 状态等。项目采用 Go 语言编写，具备跨平台、单二进制分发、启动快等特点。仓库当前获得约 47,364 个星标和 9,515 个 fork，周新增星标约 208，表明项目仍保持较高关注度。作为 GitHub 官方维护的项目，其代码质量、文档完善度和社区活跃度均有保障，适合作为 Go 语言 CLI 应用开发的参考案例，也适合集成到自动化脚本与开发工作流中。",
+  "tags": [
+    "GitHub CLI",
+    "命令行工具",
+    "Go",
+    "开发者工具",
+    "开源",
+    "GitHub 官方"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-01T12:18:54+08:00",
+  "language": "Go",
+  "score": 9.0,
+  "metadata": {
+    "author": "cli",
+    "stars": 47364,
+    "forks": 9515,
+    "daily_stars": null,
+    "weekly_stars": 208,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

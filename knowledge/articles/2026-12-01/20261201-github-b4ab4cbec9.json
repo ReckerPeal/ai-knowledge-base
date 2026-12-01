@@ -1,0 +1,32 @@
+{
+  "id": "20261201-github-b4ab4cbec9",
+  "title": "louis-e/arnis",
+  "source": "github_trending",
+  "source_url": "https://github.com/louis-e/arnis",
+  "summary": "louis-e/arnis 是一个用 Rust 编写的开源项目，能够将现实世界中的任意地点以高细节程度生成到 Minecraft 游戏中，实现真实地理数据与沙盒游戏的创意结合。",
+  "content": "该项目基于 Rust 语言开发，核心功能是将现实世界的地理位置转换为 Minecraft 中的高精度建筑与地形。它可能通过调用开放地理数据（如 OpenStreetMap）来重建建筑、道路、自然景观等元素，并保持较高的细节水平。项目在 GitHub 上拥有约 1.9 万星标和 1600 个复刻，日增星标约 20，属于 Rust 分类下的热点项目。其技术亮点包括高效的数据处理与三维生成能力，适合地图爱好者、Minecraft 玩家以及地理信息可视化研究者使用。",
+  "tags": [
+    "Rust",
+    "Minecraft",
+    "地理数据",
+    "开源",
+    "3D生成",
+    "OpenStreetMap"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-01T12:18:45+08:00",
+  "language": "Rust",
+  "score": 8.5,
+  "metadata": {
+    "author": "louis-e",
+    "stars": 18931,
+    "forks": 1600,
+    "daily_stars": 20,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Rust"
+  }
+}

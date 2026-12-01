@@ -1,0 +1,33 @@
+{
+  "id": "20261201-github-cc34ce0bb9",
+  "title": "runkids/skillshare",
+  "source": "github_trending",
+  "source_url": "https://github.com/runkids/skillshare",
+  "summary": "runkids/skillshare 是一个用 Go 编写的开源工具，旨在通过一条命令将技能、智能体、MCP 和插件同步到所有 AI CLI 工具，从而简化团队共享流程。该仓库在 GitHub 上获得约 3500 颗星，周增约 185 星，属于近期热门的 Go 项目。",
+  "content": "该仓库的核心价值在于解决多 AI CLI 工具生态下的配置同步与团队协作问题。当前 AI 命令行工具（如各类 CLI 智能体）各自维护技能、插件和 MCP 配置，导致重复配置和团队共享困难。skillshare 提供统一同步机制，用户只需执行一条命令即可将技能、智能体、MCP 和插件分发到所有支持的 AI CLI 工具，降低维护成本并促进团队标准化。项目使用 Go 语言实现，具备跨平台和单二进制分发的潜力。从社区数据看，3500 星、336 fork、周增 185 星，表明项目处于活跃增长期，受到开发者关注。适合关注 AI 工具链集成、开发者效率和多工具配置管理的团队使用。",
+  "tags": [
+    "Go",
+    "AI CLI",
+    "开发者工具",
+    "团队协作",
+    "配置同步",
+    "MCP",
+    "插件管理"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-01T12:18:54+08:00",
+  "language": "Go",
+  "score": 8.0,
+  "metadata": {
+    "author": "runkids",
+    "stars": 3500,
+    "forks": 336,
+    "daily_stars": null,
+    "weekly_stars": 185,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "20261201-github-e89ebe40a4",
+  "title": "Autumn-27/ScopeSentry",
+  "source": "github_trending",
+  "source_url": "https://github.com/Autumn-27/ScopeSentry",
+  "summary": "ScopeSentry 是一个用 Go 语言开发的网络空间测绘与资产安全扫描平台，集子域名枚举、端口扫描、敏感信息发现、漏洞扫描和分布式节点管理于一体，当前在 GitHub 上拥有约 2761 颗星标，属于热门的 Go 语言安全工具项目。",
+  "content": "ScopeSentry 由开发者 Autumn-27 开源，定位为网络空间测绘与攻击面管理工具。其核心功能覆盖资产发现全流程：子域名枚举用于扩展目标域名资产，端口扫描用于识别开放服务，敏感信息发现用于检测泄露的凭据或配置，漏洞扫描用于评估已知安全风险，分布式节点机制则支持大规模扫描任务的并行调度与扩展。项目采用 Go 语言实现，具备较好的并发性能和跨平台部署能力。从社区数据看，该项目已获得约 2761 颗星标和 757 次复刻，日增星标约 16 颗，表明其在安全工具社区中保持一定关注度。该工具适用于渗透测试前期信息收集、企业外部攻击面梳理以及安全运维中的资产普查等场景。",
+  "tags": [
+    "网络安全",
+    "网络空间测绘",
+    "子域名枚举",
+    "端口扫描",
+    "漏洞扫描",
+    "分布式扫描",
+    "Go",
+    "攻击面管理"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-01T12:18:46+08:00",
+  "language": "Go",
+  "score": 8.0,
+  "metadata": {
+    "author": "Autumn-27",
+    "stars": 2761,
+    "forks": 757,
+    "daily_stars": 16,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

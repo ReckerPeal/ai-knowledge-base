@@ -1,0 +1,32 @@
+{
+  "id": "20261201-github-6604790571",
+  "title": "gogs/gogs",
+  "source": "github_trending",
+  "source_url": "https://github.com/gogs/gogs",
+  "summary": "Gogs 是一个用 Go 语言编写的轻量级自托管 Git 服务，以部署简单、资源占用低著称，旨在让用户轻松搭建私有 Git 平台。",
+  "content": "Gogs（Go Git Service）是一个开源的自托管 Git 服务，使用 Go 语言开发。其核心目标是提供一种“无痛”的方式来托管自己的 Git 仓库，强调极简部署和低资源消耗。该项目在 GitHub 上拥有超过 4.8 万星标和 5000 余次 fork，社区活跃度较高。Gogs 支持仓库管理、用户与组织、Webhook、工单、合并请求等基础协作功能，适合个人开发者或小团队快速搭建私有代码托管环境。相比 GitLab 等重型方案，Gogs 对硬件要求极低，甚至可以在树莓派等设备上运行。其技术栈以 Go 为主，可编译为单一二进制文件，部署和维护成本很低。",
+  "tags": [
+    "Go",
+    "Git 托管",
+    "自托管",
+    "开源",
+    "轻量级",
+    "代码托管"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-01T12:18:54+08:00",
+  "language": "Go",
+  "score": 8.5,
+  "metadata": {
+    "author": "gogs",
+    "stars": 48019,
+    "forks": 5076,
+    "daily_stars": null,
+    "weekly_stars": 37,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

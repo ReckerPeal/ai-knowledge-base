@@ -1,0 +1,33 @@
+{
+  "id": "20261201-github-c6524b3bb6",
+  "title": "elementalsouls/Claude-BugHunter",
+  "source": "github_trending",
+  "source_url": "https://github.com/elementalsouls/Claude-BugHunter",
+  "summary": "Claude-BugHunter 是一个面向 Claude Code 的漏洞挖掘与外部红队技能包，包含 85 个技能、16 个斜杠命令、覆盖 24 类核心漏洞的 681 条已披露报告模式，以及企业身份与基础设施攻击矩阵。",
+  "content": "该仓库由 elementalsouls 发布，使用 Python 实现，在 GitHub 上热度极高（约 3.04 万星、3092 次 fork，日增约 1516 星、周增约 1.07 万星）。其核心定位是为 Claude Code 提供可复用的安全测试能力扩展：85 个技能模块覆盖漏洞挖掘与外部红队作业流程；16 个斜杠命令用于快速调用常见任务；681 条来自公开披露报告的漏洞模式按 24 个核心漏洞类别整理，可作为检测与验证的知识库；此外还提供企业身份体系与基础设施的攻击矩阵，便于在授权范围内开展身份与基础设施层面的安全评估。整体适合安全研究人员、红队成员和漏洞赏金猎人在合规授权前提下提升工作效率。",
+  "tags": [
+    "Claude Code",
+    "漏洞挖掘",
+    "红队",
+    "安全工具",
+    "漏洞赏金",
+    "Python",
+    "攻击矩阵"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-01T12:18:42+08:00",
+  "language": "Python",
+  "score": 8.5,
+  "metadata": {
+    "author": "elementalsouls",
+    "stars": 30418,
+    "forks": 3092,
+    "daily_stars": 1516,
+    "weekly_stars": 10723,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Python"
+  }
+}

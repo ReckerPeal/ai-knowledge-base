@@ -1,0 +1,33 @@
+{
+  "id": "20261201-github-1876b9abaa",
+  "title": "SWE-agent/mini-swe-agent",
+  "source": "github_trending",
+  "source_url": "https://github.com/SWE-agent/mini-swe-agent",
+  "summary": "SWE-agent 团队推出的极简 AI 编程代理 mini-swe-agent，仅约 100 行代码即可解决 GitHub issue 或辅助命令行操作，在 SWE-bench verified 上得分超过 74%，以极低配置成本实现高基准表现。",
+  "content": "该仓库主打“极简主义”的 AI Agent 设计理念：不依赖庞大配置文件与巨型 monorepo，核心实现约 100 行代码，却能完成 GitHub issue 自动修复与命令行辅助任务，并在 SWE-bench verified 基准上取得 >74% 的成绩。项目由 SWE-agent 组织维护，采用 Python 编写，当前获得约 1.02 万 stars、1387 forks，日增约 33 stars，属于 GitHub 热点 Python 分类。其价值在于证明了 AI 编程代理无需复杂工程堆叠也能达到高基准分数，适合作为学习 Agent 原理、快速二次开发与轻量部署的参考实现。",
+  "tags": [
+    "AI Agent",
+    "SWE-bench",
+    "Python",
+    "GitHub Issue 自动修复",
+    "命令行工具",
+    "极简实现",
+    "开源项目"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-01T12:18:42+08:00",
+  "language": "Python",
+  "score": 8.5,
+  "metadata": {
+    "author": "SWE-agent",
+    "stars": 10213,
+    "forks": 1387,
+    "daily_stars": 33,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Python"
+  }
+}
