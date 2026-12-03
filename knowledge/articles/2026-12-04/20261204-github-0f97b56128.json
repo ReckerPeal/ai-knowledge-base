@@ -1,0 +1,32 @@
+{
+  "id": "20261204-github-0f97b56128",
+  "title": "google-labs-code/design.md",
+  "source": "github_trending",
+  "source_url": "https://github.com/google-labs-code/design.md",
+  "summary": "Google Labs 推出的 DESIGN.md 格式规范，用于向编码智能体描述视觉识别系统，使 AI 代理能够持久、结构化地理解设计系统。",
+  "content": "该仓库定义了一种名为 DESIGN.md 的格式规范，旨在解决编码智能体（coding agents）在理解设计系统时缺乏持久上下文的问题。通过结构化的 Markdown 文档，开发者可以将品牌视觉识别、设计令牌、组件规范等信息以统一格式传递给 AI 代理，使其在生成代码时能够一致地遵循设计系统。项目使用 TypeScript 实现，在 GitHub 上获得约 2.9 万星标，周增约 200 星，属于 Google Labs 实验性项目，反映了 AI 辅助开发中设计系统与代码生成融合的趋势。",
+  "tags": [
+    "设计系统",
+    "AI 编码代理",
+    "格式规范",
+    "TypeScript",
+    "Google Labs",
+    "前端开发"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-04T00:08:53+08:00",
+  "language": "TypeScript",
+  "score": 8.5,
+  "metadata": {
+    "author": "google-labs-code",
+    "stars": 29380,
+    "forks": 2379,
+    "daily_stars": null,
+    "weekly_stars": 202,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · TypeScript"
+  }
+}

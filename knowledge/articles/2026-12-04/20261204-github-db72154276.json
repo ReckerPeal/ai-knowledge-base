@@ -1,0 +1,33 @@
+{
+  "id": "20261204-github-db72154276",
+  "title": "cli/cli",
+  "source": "github_trending",
+  "source_url": "https://github.com/cli/cli",
+  "summary": "GitHub 官方命令行工具 cli/cli 是一个用 Go 语言开发的开源项目，旨在让开发者在终端中高效完成 GitHub 操作，如管理仓库、议题、拉取请求等。该项目拥有约 4.7 万星标和 9.5 千分支，周增星约 246，是 GitHub 生态中备受关注的热点项目。",
+  "content": "cli/cli 是 GitHub 官方推出的命令行界面（CLI）工具，使用 Go 语言编写。它允许开发者在终端中直接执行 GitHub 相关操作，包括创建和管理仓库、处理议题（issues）、拉取请求（pull requests）、查看通知、配置工作流等，从而减少在浏览器和终端之间切换的成本。该项目在 GitHub 上拥有 47,461 个星标和 9,513 个分支，近期每周新增约 246 个星标，显示出持续的热度。作为 GitHub 官方维护的工具，它具备良好的稳定性、文档和社区支持，适用于个人开发者、团队协作以及自动化脚本场景。其开源特性也鼓励社区贡献和定制化扩展。",
+  "tags": [
+    "GitHub",
+    "命令行工具",
+    "Go",
+    "开发者工具",
+    "开源",
+    "CLI",
+    "GitHub官方"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-04T00:08:58+08:00",
+  "language": "Go",
+  "score": 9.0,
+  "metadata": {
+    "author": "cli",
+    "stars": 47461,
+    "forks": 9513,
+    "daily_stars": null,
+    "weekly_stars": 246,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

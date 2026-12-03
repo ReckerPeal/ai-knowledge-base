@@ -1,0 +1,32 @@
+{
+  "id": "20261204-github-52b03674c3",
+  "title": "colbymchenry/codegraph",
+  "source": "github_trending",
+  "source_url": "https://github.com/colbymchenry/codegraph",
+  "summary": "codegraph 是一个预索引代码知识图谱工具，可在代码变更时自动同步，支持 Claude Code、Codex、Gemini、Cursor 等多种 AI 编程代理，旨在减少 token 消耗和工具调用次数，且完全本地运行。",
+  "content": "该项目由 colbymchenry 开发，使用 TypeScript 编写，在 GitHub 上已获得约 7.9 万星标。其核心能力是构建并维护代码知识图谱：预先对代码库进行索引，并在代码发生变化时自动同步更新，从而为 AI 编程助手提供结构化的代码上下文。它兼容 Claude Code、Codex、Gemini、Cursor、OpenCode、AntiGravity、Kiro、CoPilot 和 Hermes Agent 等主流 AI 编程工具。主要优势包括：减少 token 消耗、降低工具调用次数、100% 本地运行以保障代码隐私。适合希望提升 AI 辅助编程效率、降低 API 成本并关注数据安全的开发团队和个人使用。",
+  "tags": [
+    "代码知识图谱",
+    "AI 编程助手",
+    "TypeScript",
+    "本地运行",
+    "开发工具",
+    "代码索引"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-04T00:08:44+08:00",
+  "language": "TypeScript",
+  "score": 8.5,
+  "metadata": {
+    "author": "colbymchenry",
+    "stars": 79488,
+    "forks": 5316,
+    "daily_stars": 81,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · TypeScript"
+  }
+}

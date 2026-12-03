@@ -1,0 +1,32 @@
+{
+  "id": "20261204-github-7366ec388a",
+  "title": "rtk-ai/rtk",
+  "source": "github_trending",
+  "source_url": "https://github.com/rtk-ai/rtk",
+  "summary": "rtk-ai/rtk 是一个用 Rust 编写的 CLI 代理工具，旨在通过拦截并优化常见开发命令的输出，将 LLM 的 token 消耗降低 60-90%。它采用单二进制、零依赖设计，便于部署和集成。",
+  "content": "该仓库提供了一种轻量级解决方案，用于减少与 LLM 交互时的 token 开销。其核心思路是作为命令行代理，对开发者常用的命令（如 git、ls、grep 等）的输出进行智能压缩或过滤，从而在保持信息有效性的同时显著降低传输给 LLM 的 token 数量。项目使用 Rust 实现，编译为单一可执行文件，无需额外依赖，适合在各类开发环境中快速安装使用。当前在 GitHub 上已获得超过 8.8 万星标，日增约 146 星，显示出较高的社区关注度。",
+  "tags": [
+    "Rust",
+    "CLI",
+    "LLM",
+    "Token优化",
+    "开发工具",
+    "代理"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-04T00:08:46+08:00",
+  "language": "Rust",
+  "score": 8.5,
+  "metadata": {
+    "author": "rtk-ai",
+    "stars": 88666,
+    "forks": 5722,
+    "daily_stars": 146,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Rust"
+  }
+}

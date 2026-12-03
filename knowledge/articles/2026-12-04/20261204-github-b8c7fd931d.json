@@ -1,0 +1,33 @@
+{
+  "id": "20261204-github-b8c7fd931d",
+  "title": "malisper/pgrust",
+  "source": "github_trending",
+  "source_url": "https://github.com/malisper/pgrust",
+  "summary": "该项目是用 Rust 重写的 PostgreSQL 数据库实现，宣称性能已超越 PostgreSQL 和 ClickHouse，在 GitHub 上获得 6383 星标，日增约 24 星，属于 Rust 生态中的热点项目。",
+  "content": "pgrust 由 malisper 开发，核心目标是用 Rust 语言重新实现 PostgreSQL 数据库系统。根据仓库摘要，该项目在性能上已超过原生 PostgreSQL 以及分析型数据库 ClickHouse，这一宣称若得到验证，将对数据库领域产生重要影响。项目当前获得 6383 个星标和 262 个 fork，日增星标约 24，显示出较高的社区关注度。技术栈为 Rust，利用其内存安全和高性能特性来构建数据库内核。由于摘要信息有限，具体的架构设计、功能覆盖范围、基准测试细节以及生产可用性尚不明确，需要进一步查看仓库文档和代码来评估。",
+  "tags": [
+    "Rust",
+    "PostgreSQL",
+    "数据库",
+    "ClickHouse",
+    "性能优化",
+    "重写",
+    "GitHub 热点"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-04T00:08:46+08:00",
+  "language": "Rust",
+  "score": 8.5,
+  "metadata": {
+    "author": "malisper",
+    "stars": 6383,
+    "forks": 262,
+    "daily_stars": 24,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Rust"
+  }
+}

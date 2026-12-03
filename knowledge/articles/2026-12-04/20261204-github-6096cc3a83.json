@@ -1,0 +1,33 @@
+{
+  "id": "20261204-github-6096cc3a83",
+  "title": "HKUDS/CLI-Anything",
+  "source": "github_trending",
+  "source_url": "https://github.com/HKUDS/CLI-Anything",
+  "summary": "HKUDS 团队推出的 CLI-Anything 项目，旨在让所有软件都具备 Agent 原生能力，通过 CLI-Hub 提供统一入口，当前在 GitHub 上获得超过 7 万星标，日增约 588 星，热度极高。",
+  "content": "该项目由香港大学数据科学实验室（HKUDS）开发，核心理念是“Making ALL Software Agent-Native”，即让各类软件能够被 AI Agent 直接调用和操作。项目配套 CLI-Hub（https://clianything.cc/）作为集中式平台，可能提供命令行接口的注册、发现与调用能力。从仓库信息看，项目使用 Python 语言实现，已获得 70,357 个星标和 6,603 个复刻，日增星标约 588，表明社区关注度极高，属于 GitHub 热点项目。其潜在应用场景包括：为 AI Agent 提供标准化的软件操作接口、降低 Agent 集成各类工具的门槛、推动 Agent 生态的互操作性。由于摘要信息有限，具体技术架构和实现细节需进一步查阅仓库文档。",
+  "tags": [
+    "AI Agent",
+    "CLI",
+    "工具集成",
+    "Python",
+    "开源项目",
+    "HKUDS",
+    "Agent-Native"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-04T00:08:41+08:00",
+  "language": "Python",
+  "score": 8.5,
+  "metadata": {
+    "author": "HKUDS",
+    "stars": 70357,
+    "forks": 6603,
+    "daily_stars": 588,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Python"
+  }
+}

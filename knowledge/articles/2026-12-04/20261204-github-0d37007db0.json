@@ -1,0 +1,35 @@
+{
+  "id": "20261204-github-0d37007db0",
+  "title": "chrisryugj/kordoc",
+  "source": "github_trending",
+  "source_url": "https://github.com/chrisryugj/kordoc",
+  "summary": "kordoc 是一个面向韩国公文场景的 TypeScript 工具库，支持将 HWP、HWPX、PDF、Office 文档及扫描图像转换为 Markdown，并可将 Markdown 反向生成 HWPX 公文，同时提供表单填充、新旧版本对照和格式保留编辑能力，以库、CLI 和 MCP 服务器三种形态交付，便于 AI 读写韩国公文。",
+  "content": "该仓库由 chrisryugj 开发，使用 TypeScript 实现，当前获得约 3222 星标和 559 次 fork，日增约 8 星。核心价值在于打通韩国公文格式（HWP/HWPX）与 AI 友好的 Markdown 之间的双向转换链路：一方面把 HWP、HWPX、PDF、Office 文档和扫描图片解析为 Markdown，另一方面把 Markdown 还原为符合规范的 HWPX 公文，并支持表单自动填充、新旧文档对照以及保留原始格式的编辑操作。项目同时提供库、命令行工具和 MCP 服务器三种使用方式，适合集成到文档处理流水线或 AI 代理工作流中。",
+  "tags": [
+    "TypeScript",
+    "韩国公文",
+    "HWP",
+    "HWPX",
+    "Markdown",
+    "文档转换",
+    "MCP",
+    "CLI",
+    "AI 文档处理"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-04T00:08:44+08:00",
+  "language": "TypeScript",
+  "score": 8.2,
+  "metadata": {
+    "author": "chrisryugj",
+    "stars": 3222,
+    "forks": 559,
+    "daily_stars": 8,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · TypeScript"
+  }
+}

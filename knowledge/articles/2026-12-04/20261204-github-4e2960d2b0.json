@@ -1,0 +1,35 @@
+{
+  "id": "20261204-github-4e2960d2b0",
+  "title": "a2ui-project/a2ui",
+  "source": "github_trending",
+  "source_url": "https://github.com/a2ui-project/a2ui",
+  "summary": "a2ui 是一个开源生成式 UI 框架，核心思路是让 AI 智能体以流式方式输出布局数据，再由应用使用 React、Angular、Lit、Flutter、SwiftUI 和 Jetpack Compose 等原生组件进行渲染，实现跨前端技术栈的动态界面生成。",
+  "content": "该项目以 TypeScript 为主要语言，定位为生成式 UI（Generative UI）基础设施。其关键设计在于将「布局数据」与「渲染实现」解耦：智能体只负责流式产出结构化的布局描述，各平台客户端则用原生组件消费并渲染这些数据，从而在保持原生体验的同时获得 AI 动态生成界面的能力。\n\n从生态覆盖看，a2ui 同时支持 Web 端（React、Angular、Lit）与移动/桌面端（Flutter、SwiftUI、Jetpack Compose），覆盖面较广，适合需要多端一致生成式界面的团队。仓库热度较高，约 1.93 万 Star、1535 Fork，周新增约 592 Star，说明社区关注度持续上升。\n\n潜在价值在于为 Agent 应用提供标准化的 UI 输出协议与渲染层，降低「AI 生成界面」的工程落地成本；风险与待验证点包括流式布局数据的安全校验、各平台渲染一致性、以及框架成熟度与生产可用性。",
+  "tags": [
+    "生成式UI",
+    "AI Agent",
+    "TypeScript",
+    "跨平台",
+    "React",
+    "Flutter",
+    "SwiftUI",
+    "Jetpack Compose",
+    "开源框架"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-04T00:08:53+08:00",
+  "language": "TypeScript",
+  "score": 8.5,
+  "metadata": {
+    "author": "a2ui-project",
+    "stars": 19265,
+    "forks": 1535,
+    "daily_stars": null,
+    "weekly_stars": 592,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · TypeScript"
+  }
+}

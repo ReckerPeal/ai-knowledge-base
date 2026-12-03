@@ -1,0 +1,33 @@
+{
+  "id": "20261204-github-341b0d6fbc",
+  "title": "vllm-project/vllm-ascend",
+  "source": "github_trending",
+  "source_url": "https://github.com/vllm-project/vllm-ascend",
+  "summary": "vllm-ascend 是 vLLM 社区维护的华为昇腾硬件插件，旨在让 vLLM 推理框架在昇腾 NPU 上高效运行，当前获得约 3200 星标，社区活跃度较高。",
+  "content": "该仓库是 vLLM 项目的官方社区硬件插件，专门为华为昇腾（Ascend）系列 AI 加速器提供后端支持。vLLM 是当前主流的高吞吐量 LLM 推理与服务框架，而 vllm-ascend 通过实现 vLLM 的硬件抽象接口，使模型能够在昇腾 NPU 上完成推理计算，从而扩展 vLLM 的硬件生态。项目采用 Python 语言开发，遵循 vLLM 的插件机制，便于用户在不修改核心代码的情况下切换硬件后端。从社区数据看，仓库拥有 3199 个星标和 2925 个 fork，日增约 14 星，表明其受到开发者的持续关注，尤其适合需要在国产 AI 芯片上部署大模型推理的团队。该插件降低了昇腾平台使用 vLLM 的门槛，有助于推动国产硬件在 LLM 推理场景中的落地。",
+  "tags": [
+    "vLLM",
+    "华为昇腾",
+    "硬件插件",
+    "LLM推理",
+    "Python",
+    "NPU",
+    "模型部署"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-04T00:08:41+08:00",
+  "language": "Python",
+  "score": 8.0,
+  "metadata": {
+    "author": "vllm-project",
+    "stars": 3199,
+    "forks": 2925,
+    "daily_stars": 14,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Python"
+  }
+}

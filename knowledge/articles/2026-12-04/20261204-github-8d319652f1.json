@@ -1,0 +1,33 @@
+{
+  "id": "20261204-github-8d319652f1",
+  "title": "microsoft/markitdown",
+  "source": "github_trending",
+  "source_url": "https://github.com/microsoft/markitdown",
+  "summary": "微软开源的 Python 工具 MarkItDown，用于将各类文件和 Office 文档转换为 Markdown 格式，在 GitHub 上获得近 20 万星标，日增约 216 星，热度极高。",
+  "content": "该仓库由微软维护，核心功能是将文件及 Office 文档（如 Word、Excel、PowerPoint 等）转换为 Markdown，便于文本提取、内容索引和大语言模型（LLM）处理。项目使用 Python 编写，当前星标数约 199,636，复刻数约 15,209，日增星标约 216，表明社区关注度持续走高。其价值在于为文档预处理、RAG 管道、知识库构建等场景提供轻量级转换能力，降低非结构化文档到结构化文本的门槛。作为微软官方项目，具备较好的维护性和生态兼容性，适合开发者集成到数据处理流程中。",
+  "tags": [
+    "Python",
+    "Markdown",
+    "文档转换",
+    "Office",
+    "微软",
+    "开源工具",
+    "LLM预处理"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-04T00:08:41+08:00",
+  "language": "Python",
+  "score": 9.2,
+  "metadata": {
+    "author": "microsoft",
+    "stars": 199636,
+    "forks": 15209,
+    "daily_stars": 216,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Python"
+  }
+}

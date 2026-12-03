@@ -1,0 +1,33 @@
+{
+  "id": "20261204-github-39c29dcfad",
+  "title": "microsoft/PyRIT",
+  "source": "github_trending",
+  "source_url": "https://github.com/microsoft/PyRIT",
+  "summary": "微软开源的 AI 红队测试工具包 PyRIT，用于对生成式 AI 系统进行自动化安全测试，支持自动化扫描、自适应多轮攻击和 Web UI。",
+  "content": "PyRIT（Python Risk Identification Toolkit）是微软推出的开源 AI 红队测试框架，旨在帮助安全团队和开发者系统性地评估生成式 AI 系统的安全风险。该工具提供自动化扫描能力，可批量检测模型漏洞；支持自适应多轮攻击，模拟真实对抗场景；并配备 Web UI 便于交互式测试。项目使用 Python 编写，在 GitHub 上已获得约 5258 星标和 1174 次 fork，周新增星标约 178，属于近期 GitHub 热点 Python 项目。其定位为 AI 安全测试基础设施，适用于大模型应用的安全评估与红队演练。",
+  "tags": [
+    "AI安全",
+    "红队测试",
+    "生成式AI",
+    "Python",
+    "微软开源",
+    "安全评估",
+    "自动化测试"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-04T00:08:51+08:00",
+  "language": "Python",
+  "score": 8.5,
+  "metadata": {
+    "author": "microsoft",
+    "stars": 5258,
+    "forks": 1174,
+    "daily_stars": null,
+    "weekly_stars": 178,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Python"
+  }
+}

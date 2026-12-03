@@ -1,0 +1,33 @@
+{
+  "id": "20261204-github-d339c484e3",
+  "title": "tobi/qmd",
+  "source": "github_trending",
+  "source_url": "https://github.com/tobi/qmd",
+  "summary": "tobi/qmd 是一个用 TypeScript 编写的迷你 CLI 搜索引擎，面向个人文档、知识库、会议笔记等本地内容，强调在完全本地化运行的同时跟踪当前 SOTA（最先进）检索方法。项目在 GitHub 上热度很高，已获得约 3.18 万星标和 2008 次 fork，周新增星标约 214，属于 TypeScript 类热点项目。",
+  "content": "该仓库定位为轻量级命令行搜索工具，核心卖点是“本地优先”：用户无需将文档上传到云端，即可对本地文档、知识库和会议记录等非结构化文本进行检索。摘要提到其“跟踪当前 SOTA 方法”，意味着项目可能持续集成或复现前沿的检索技术（如向量检索、混合检索、重排序等），但以 CLI 形态提供，降低使用门槛。技术栈为 TypeScript，适合 Node.js 生态用户快速安装和集成。从社区数据看，3.18 万星标和 2008 次 fork 表明项目已具备较高关注度，周增 214 星说明近期仍有稳定增长，但日增数据缺失，难以判断短期爆发力。整体而言，该项目适合注重隐私、希望本地化搜索个人知识资产的开发者与知识工作者，潜在风险在于“迷你”定位可能限制大规模语料处理能力，且 SOTA 跟踪需要持续维护。",
+  "tags": [
+    "TypeScript",
+    "CLI",
+    "本地搜索",
+    "知识库",
+    "搜索引擎",
+    "隐私优先",
+    "开发者工具"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-04T00:08:53+08:00",
+  "language": "TypeScript",
+  "score": 8.2,
+  "metadata": {
+    "author": "tobi",
+    "stars": 31820,
+    "forks": 2008,
+    "daily_stars": null,
+    "weekly_stars": 214,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · TypeScript"
+  }
+}

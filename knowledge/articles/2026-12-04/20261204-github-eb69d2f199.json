@@ -1,0 +1,33 @@
+{
+  "id": "20261204-github-eb69d2f199",
+  "title": "davila7/claude-code-templates",
+  "source": "github_trending",
+  "source_url": "https://github.com/davila7/claude-code-templates",
+  "summary": "davila7/claude-code-templates 是一个面向 Claude Code 的开源组件注册中心与命令行工具，汇集 agents、commands、skills、hooks、MCPs、settings 和 mods 等可复用配置，帮助开发者快速发现、安装和管理 Claude Code 扩展组件。",
+  "content": "该仓库以 Python 实现，提供 CLI 与注册中心双重能力：一方面集中托管 Claude Code 生态中的各类组件（智能体、命令、技能、钩子、MCP 服务、设置与模组），另一方面通过命令行工具让用户便捷地检索、拉取和集成这些组件到本地工作流。项目在 GitHub 上热度较高，累计约 3.47 万星标、4239 次 fork，近一周新增约 525 星，属于 Claude Code 周边工具链中较受关注的基础设施型项目。其价值在于降低 Claude Code 扩展的复用门槛，推动社区组件标准化与共享。",
+  "tags": [
+    "Claude Code",
+    "CLI",
+    "开源注册中心",
+    "AI 编程工具",
+    "Python",
+    "MCP",
+    "开发者工具"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-04T00:08:51+08:00",
+  "language": "Python",
+  "score": 8.2,
+  "metadata": {
+    "author": "davila7",
+    "stars": 34747,
+    "forks": 4239,
+    "daily_stars": null,
+    "weekly_stars": 525,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Python"
+  }
+}

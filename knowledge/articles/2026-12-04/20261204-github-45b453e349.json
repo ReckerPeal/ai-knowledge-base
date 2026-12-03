@@ -1,0 +1,35 @@
+{
+  "id": "20261204-github-45b453e349",
+  "title": "kajisho5/ffmpeg-skill",
+  "source": "github_trending",
+  "source_url": "https://github.com/kajisho5/ffmpeg-skill",
+  "summary": "kajisho5/ffmpeg-skill 是一个面向编码智能体的本地视频编辑工具，提供 41 个 FFmpeg 工具、机器可读契约和 MCP 服务器，支持 Claude Code、Cursor 和 Codex，可完成剪辑、字幕、重构图、响度调整和平台导出，无需云服务或 API 密钥。",
+  "content": "该仓库将 FFmpeg 的视频处理能力封装为编码智能体可直接调用的工具集，核心特点包括：1）41 个 FFmpeg 工具覆盖剪辑、字幕、画面重构图、响度标准化和平台适配导出等常见视频编辑任务；2）提供机器可读契约（machine-readable contract），使智能体能够可靠地发现和调用工具；3）内置 MCP 服务器，便于与 Claude Code、Cursor、Codex 等编码智能体集成；4）完全本地运行，不依赖云服务，也无需 API 密钥，有利于隐私和离线使用。项目使用 Python 实现，在 GitHub 上获得较高关注（约 1.39 万星标，周增约 2675 星），适合需要为编码智能体赋予视频编辑能力的开发者。",
+  "tags": [
+    "FFmpeg",
+    "视频编辑",
+    "MCP",
+    "编码智能体",
+    "Python",
+    "本地工具",
+    "Claude Code",
+    "Cursor",
+    "Codex"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-04T00:08:51+08:00",
+  "language": "Python",
+  "score": 8.5,
+  "metadata": {
+    "author": "kajisho5",
+    "stars": 13936,
+    "forks": 1095,
+    "daily_stars": null,
+    "weekly_stars": 2675,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Python"
+  }
+}
