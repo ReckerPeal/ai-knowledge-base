@@ -1,0 +1,33 @@
+{
+  "id": "20261205-github-f538e90acf",
+  "title": "CloakHQ/CloakBrowser",
+  "source": "github_trending",
+  "source_url": "https://github.com/CloakHQ/CloakBrowser",
+  "summary": "CloakBrowser 是一个基于 Chromium 的隐身浏览器项目，通过源码级指纹补丁绕过各类机器人检测，可作为 Playwright 的直接替代品，官方称已通过 50 多项检测测试。",
+  "content": "CloakHQ/CloakBrowser 是一个用 Python 开发的 GitHub 热点项目，定位为“能通过所有机器人检测测试的隐身 Chromium”。其核心特点包括：1）以源码级指纹补丁方式修改浏览器特征，而非简单注入脚本，从而提升反检测能力；2）提供与 Playwright 兼容的 API，可作为 drop-in 替代，降低迁移成本；3）宣称已通过 50 多项机器人检测测试。项目当前获得约 3.5 万星标、3000 余次 fork，周新增星标约 2356，热度较高。适用场景包括自动化测试、网页抓取、反爬对抗研究等，但需注意其用途可能涉及合规与伦理风险。",
+  "tags": [
+    "隐身浏览器",
+    "反机器人检测",
+    "Playwright",
+    "Chromium",
+    "Python",
+    "网页抓取",
+    "指纹伪装"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-05T05:43:31+08:00",
+  "language": "Python",
+  "score": 8.5,
+  "metadata": {
+    "author": "CloakHQ",
+    "stars": 35421,
+    "forks": 3031,
+    "daily_stars": null,
+    "weekly_stars": 2356,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Python"
+  }
+}

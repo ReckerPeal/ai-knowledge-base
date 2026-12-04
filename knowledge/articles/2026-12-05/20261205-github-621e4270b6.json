@@ -1,0 +1,34 @@
+{
+  "id": "20261205-github-621e4270b6",
+  "title": "netdata/netdata",
+  "source": "github_trending",
+  "source_url": "https://github.com/netdata/netdata",
+  "summary": "Netdata 是一个开源的全栈可观测性平台，以 Go 语言开发，提供指标、日志、追踪、流量、拓扑等统一监控能力，覆盖基础设施、APM、网络性能、数据库、真实用户监控与合成监测，并集成 OpenTelemetry、SNMP、NetFlow 等协议及 2000+ 数据源，同时引入 AI SRE 能力。",
+  "content": "Netdata 定位为全栈可观测性平台，核心特点包括：1）多信号统一采集，涵盖 Metrics、Logs、Traces、Flows、Topology；2）覆盖基础设施监控、APM、NPM（网络性能监控）、DBM（数据库监控）、RUM（真实用户监控）与 Synthetics（合成监测）；3）支持 OpenTelemetry、SNMP、NetFlow/IPFIX/sFlow、IPMI、Redfish 等标准与协议；4）提供 2000+ 开箱即用集成；5）引入 AI SRE 能力辅助运维分析。仓库在 GitHub 上拥有约 8.2 万星标、6752 个 fork，周新增星标约 143，属于 Go 语言生态中热度较高的可观测性项目，适合需要轻量级、全栈统一监控方案的个人与企业用户。",
+  "tags": [
+    "可观测性",
+    "监控",
+    "Go",
+    "OpenTelemetry",
+    "APM",
+    "基础设施监控",
+    "AI SRE",
+    "开源"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-05T05:43:38+08:00",
+  "language": "Go",
+  "score": 9.0,
+  "metadata": {
+    "author": "netdata",
+    "stars": 81778,
+    "forks": 6752,
+    "daily_stars": null,
+    "weekly_stars": 143,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

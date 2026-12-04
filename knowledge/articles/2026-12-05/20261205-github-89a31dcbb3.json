@@ -1,0 +1,32 @@
+{
+  "id": "20261205-github-89a31dcbb3",
+  "title": "NdoleStudio/httpsms",
+  "source": "github_trending",
+  "source_url": "https://github.com/NdoleStudio/httpsms",
+  "summary": "NdoleStudio/httpsms 是一个用 Go 语言开发的开源项目，允许开发者通过简单的 HTTP API 以编程方式使用 Android 手机发送和接收短信，并支持端到端加密。该项目在 GitHub 上拥有 7133 颗星和 1252 个分支，近期周增星约 752，属于 Go 语言热点项目。",
+  "content": "该项目核心价值在于将普通 Android 手机转化为可编程的短信网关。开发者无需依赖第三方短信服务商，即可通过 HTTP 接口调用手机短信能力，适用于验证码接收、通知发送、自动化工作流等场景。端到端加密特性保障了通信内容的安全，避免短信内容在传输过程中被窃取。项目使用 Go 语言编写，具备良好的性能和跨平台部署能力。从社区数据看，项目关注度较高，周增星约 752，说明近期活跃度良好。目标用户包括需要低成本短信通道的开发者、自动化工具构建者以及注重隐私的通信应用开发者。",
+  "tags": [
+    "Go",
+    "短信API",
+    "Android",
+    "端到端加密",
+    "HTTP API",
+    "开源工具"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-05T05:43:38+08:00",
+  "language": "Go",
+  "score": 8.5,
+  "metadata": {
+    "author": "NdoleStudio",
+    "stars": 7133,
+    "forks": 1252,
+    "daily_stars": null,
+    "weekly_stars": 752,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

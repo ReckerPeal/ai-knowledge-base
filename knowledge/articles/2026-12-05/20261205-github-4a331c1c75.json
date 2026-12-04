@@ -1,0 +1,31 @@
+{
+  "id": "20261205-github-4a331c1c75",
+  "title": "encode/httpx",
+  "source": "github_trending",
+  "source_url": "https://github.com/encode/httpx",
+  "summary": "httpx 是 encode 组织开发的下一代 Python HTTP 客户端，支持同步与异步请求，提供简洁现代的 API，在 GitHub 上拥有约 1.6 万星标，是 Python 生态中重要的 HTTP 请求库。",
+  "content": "httpx 定位为「下一代 Python HTTP 客户端」，由知名开源组织 encode（同时维护 Django REST framework、Uvicorn 等项目）开发。其核心特点包括：同时支持同步与异步（async/await）请求、兼容 requests 风格的简洁 API、支持 HTTP/2、连接池、超时控制、代理、重定向等完整功能，并可作为测试客户端使用。该仓库当前约 15,966 星标、2,020 分支，近一周新增约 110 星标，属于 GitHub Python 热点项目。语言为 Python，适合需要高性能、现代化 HTTP 请求能力的后端服务、爬虫与测试场景。",
+  "tags": [
+    "Python",
+    "HTTP客户端",
+    "异步编程",
+    "网络请求",
+    "开源库"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-05T05:43:31+08:00",
+  "language": "Python",
+  "score": 8.5,
+  "metadata": {
+    "author": "encode",
+    "stars": 15966,
+    "forks": 2020,
+    "daily_stars": null,
+    "weekly_stars": 110,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Python"
+  }
+}

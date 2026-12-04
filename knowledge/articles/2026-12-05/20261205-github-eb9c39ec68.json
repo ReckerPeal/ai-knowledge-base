@@ -1,0 +1,33 @@
+{
+  "id": "20261205-github-eb9c39ec68",
+  "title": "starship/starship",
+  "source": "github_trending",
+  "source_url": "https://github.com/starship/starship",
+  "summary": "Starship 是一个用 Rust 编写的极简、极速且高度可定制的跨 shell 命令行提示符工具，支持任意 shell，在 GitHub 上拥有超过 6.1 万星标，近期周增约 267 星，热度稳定。",
+  "content": "Starship 是一款面向所有 shell 的跨平台命令行提示符（prompt）工具，核心卖点是最小化、极速和无限可定制。它使用 Rust 编写，因此具备出色的运行性能与内存安全特性，同时通过配置文件即可灵活调整提示符的各个模块，无需编写复杂的 shell 脚本。项目支持 Bash、Zsh、Fish、PowerShell 等多种 shell，并能在不同操作系统上保持一致体验。从社区数据看，该仓库已获得约 61170 个星标和 2899 个 fork，周新增星标约 267，说明项目仍保持较高关注度和活跃的社区生态。对于追求终端效率、统一多 shell 配置以及个性化提示符的开发者而言，Starship 是一个成熟且值得采用的开源方案。",
+  "tags": [
+    "Rust",
+    "命令行提示符",
+    "Shell",
+    "开发者工具",
+    "开源",
+    "跨平台",
+    "终端美化"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-05T05:43:36+08:00",
+  "language": "Rust",
+  "score": 9.2,
+  "metadata": {
+    "author": "starship",
+    "stars": 61170,
+    "forks": 2899,
+    "daily_stars": null,
+    "weekly_stars": 267,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Rust"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "20261205-github-1c87544ec2",
+  "title": "kyverno/kyverno",
+  "source": "github_trending",
+  "source_url": "https://github.com/kyverno/kyverno",
+  "summary": "Kyverno 是一个面向 Kubernetes 的开源策略引擎，以“统一策略即代码”为核心理念，允许用户使用 YAML 声明式地定义、验证、修改和生成 Kubernetes 资源策略，无需学习新的编程语言。",
+  "content": "Kyverno（希腊语意为“治理”）是 CNCF 孵化项目，专为 Kubernetes 设计的策略引擎。其最大特点是使用 Kubernetes 原生 YAML 编写策略，而非依赖 Rego 等专用语言，降低了策略即代码的门槛。主要能力包括：验证资源是否符合安全与合规规则、自动修改资源（如注入标签、sidecar）、基于策略生成新资源、以及清理过期资源。它支持准入控制、后台扫描和 CLI 测试，可与 GitOps 流程集成。仓库使用 Go 语言开发，当前约 8400 星、1800 分支，日增约 5 星，属于稳定成熟的热点项目，适合平台工程、安全合规和 DevOps 团队采用。",
+  "tags": [
+    "Kubernetes",
+    "策略即代码",
+    "云原生安全",
+    "Go",
+    "CNCF",
+    "DevOps",
+    "合规"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-05T05:43:28+08:00",
+  "language": "Go",
+  "score": 8.5,
+  "metadata": {
+    "author": "kyverno",
+    "stars": 8413,
+    "forks": 1790,
+    "daily_stars": 5,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "20261205-github-6b935226cd",
+  "title": "go-chi/chi",
+  "source": "github_trending",
+  "source_url": "https://github.com/go-chi/chi",
+  "summary": "go-chi/chi 是一个轻量级、符合 Go 语言习惯且可组合的 HTTP 路由库，用于构建 Go HTTP 服务。它拥有约 2.3 万星标，周新增约 101 星，社区活跃度稳定，是 Go 生态中广受欢迎的路由方案之一。",
+  "content": "chi 基于 Go 标准库 net/http 构建，提供简洁的中间件机制和路由分组能力，支持 URL 参数、子路由和上下文传递，API 设计贴近标准库风格，学习成本低。其轻量、无外部依赖、可组合的特点使其适合从微服务到大型 API 网关的各类 HTTP 服务开发。该项目在 GitHub 上获得 23272 个星标和 1672 次 fork，周增星约 101，表明其持续受到 Go 开发者关注，生态成熟稳定。",
+  "tags": [
+    "Go",
+    "HTTP 路由",
+    "Web 框架",
+    "中间件",
+    "轻量级",
+    "开源项目"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-05T05:43:38+08:00",
+  "language": "Go",
+  "score": 8.5,
+  "metadata": {
+    "author": "go-chi",
+    "stars": 23272,
+    "forks": 1672,
+    "daily_stars": null,
+    "weekly_stars": 101,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "20261205-github-7ebc44d006",
+  "title": "charmbracelet/bubbletea",
+  "source": "github_trending",
+  "source_url": "https://github.com/charmbracelet/bubbletea",
+  "summary": "charmbracelet/bubbletea 是一个基于 Go 语言开发的轻量级终端用户界面（TUI）框架，以 Elm 架构为灵感，提供简洁的 API 和强大的状态管理能力，在 GitHub 上拥有超过 4.6 万星标，是 Go 生态中构建交互式命令行应用的热门选择。",
+  "content": "bubbletea 是 Charm 团队开发的一个 Go 语言 TUI 框架，其设计借鉴了 Elm 架构，采用 Model-Update-View 模式，将应用状态、更新逻辑和渲染视图清晰分离，使终端应用的开发更加可预测和易于维护。该框架支持键盘和鼠标事件处理、异步命令、窗口大小调整等特性，并内置了对 ANSI 转义序列和终端渲染的优化。bubbletea 的 API 简洁直观，开发者只需实现 Init、Update 和 View 三个核心方法即可构建功能丰富的终端界面。此外，它还可以与同团队的 Lip Gloss（样式库）和 Bubbles（组件库）无缝集成，形成完整的 TUI 开发生态。该项目在 GitHub 上已获得超过 46,000 颗星标，周新增星标约 157 颗，社区活跃度高，被广泛用于开发 CLI 工具、终端仪表盘和交互式命令行应用。其轻量级、高性能和跨平台特性使其成为 Go 语言终端应用开发的首选框架之一。",
+  "tags": [
+    "Go",
+    "TUI",
+    "终端界面",
+    "框架",
+    "Elm架构",
+    "CLI",
+    "开源"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-05T05:43:38+08:00",
+  "language": "Go",
+  "score": 9.2,
+  "metadata": {
+    "author": "charmbracelet",
+    "stars": 46035,
+    "forks": 1830,
+    "daily_stars": null,
+    "weekly_stars": 157,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

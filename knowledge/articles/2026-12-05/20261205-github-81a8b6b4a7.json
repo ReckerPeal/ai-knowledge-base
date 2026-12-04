@@ -1,0 +1,32 @@
+{
+  "id": "20261205-github-81a8b6b4a7",
+  "title": "trpc/trpc",
+  "source": "github_trending",
+  "source_url": "https://github.com/trpc/trpc",
+  "summary": "tRPC 是一个用于构建端到端类型安全 API 的 TypeScript 框架，核心理念是“快速迭代而不破坏现有功能”，让前后端共享类型定义，无需代码生成或模式文件即可获得完整的类型推断。",
+  "content": "tRPC（trpc/trpc）是 GitHub 上广受欢迎的 TypeScript 开源项目，当前约 4.1 万星标、1767 个 fork，周新增星标约 171，属于 TypeScript 生态中的热点项目。其核心价值在于消除传统 API 开发中的类型断层：开发者只需在服务端定义过程（procedure），客户端即可直接调用并获得完整的 TypeScript 类型提示与编译期检查，无需编写 OpenAPI/Swagger 规范、GraphQL schema 或进行代码生成。tRPC 深度依赖 TypeScript 的类型系统，通过类型推断在客户端与服务端之间自动传递输入输出类型，从而在重构时能快速发现不兼容变更，实现“Move Fast and Break Nothing”。它通常与 React、Next.js、Prisma 等现代前端/全栈技术栈配合使用，适合中小型全栈 TypeScript 项目快速构建类型安全的 API 层。需要注意的是，tRPC 主要面向 TypeScript 单体或同构代码库，跨语言或公开 API 场景仍需传统 REST/GraphQL 方案。",
+  "tags": [
+    "TypeScript",
+    "API",
+    "类型安全",
+    "全栈开发",
+    "RPC",
+    "开源框架"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-05T05:43:33+08:00",
+  "language": "TypeScript",
+  "score": 9.0,
+  "metadata": {
+    "author": "trpc",
+    "stars": 41022,
+    "forks": 1767,
+    "daily_stars": null,
+    "weekly_stars": 171,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · TypeScript"
+  }
+}

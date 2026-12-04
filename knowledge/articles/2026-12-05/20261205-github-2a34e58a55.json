@@ -1,0 +1,32 @@
+{
+  "id": "20261205-github-2a34e58a55",
+  "title": "weave-os/router",
+  "source": "github_trending",
+  "source_url": "https://github.com/weave-os/router",
+  "summary": "weave-os/router 是一个面向智能体系统的模型路由器，用 Go 语言编写。它能在 50 毫秒内将每个提示词路由到合适的模型，仅需更改端点即可降低 40% 至 70% 的成本。该仓库在 GitHub 上获得约 5700 颗星，日增约 15 星，属于 Go 语言热点项目。",
+  "content": "该仓库的核心价值在于为智能体（agentic）系统提供低延迟、低成本的模型路由层。其关键特性包括：1）极速路由：每个提示词的路由决策耗时低于 50 毫秒；2）显著降本：通过将请求分发到更合适的模型，可节省 40% 至 70% 的推理成本；3）接入简单：只需更改端点（endpoint）即可集成，无需大幅改动现有代码。项目使用 Go 语言开发，适合对性能和并发有较高要求的服务端场景。从社区数据看，仓库已获得约 5702 颗星和 197 个 fork，日增约 15 星，表明其受到一定关注但增长平稳。适用场景包括多模型智能体编排、成本敏感型 AI 应用以及需要动态模型选择的推理服务。",
+  "tags": [
+    "模型路由",
+    "智能体系统",
+    "Go",
+    "成本优化",
+    "低延迟",
+    "AI基础设施"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-05T05:43:28+08:00",
+  "language": "Go",
+  "score": 8.0,
+  "metadata": {
+    "author": "weave-os",
+    "stars": 5702,
+    "forks": 197,
+    "daily_stars": 15,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

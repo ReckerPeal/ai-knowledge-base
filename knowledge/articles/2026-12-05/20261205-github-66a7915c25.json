@@ -1,0 +1,31 @@
+{
+  "id": "20261205-github-66a7915c25",
+  "title": "sharkdp/bat",
+  "source": "github_trending",
+  "source_url": "https://github.com/sharkdp/bat",
+  "summary": "sharkdp/bat 是一个用 Rust 编写的 cat 命令替代工具，具备语法高亮、Git 集成和自动分页等增强功能，在 GitHub 上拥有超过 6 万星标。",
+  "content": "bat 是经典 Unix 工具 cat 的现代化替代品，用 Rust 语言实现。它在保留 cat 基本功能的同时，增加了语法高亮、行号显示、Git 差异标记、自动分页（通过 less）等特性，并支持多种主题和自定义配置。该项目由 sharkdp 开发，当前获得约 61,772 个星标和 2,340 个 fork，周新增星标约 324，显示出持续的社区关注度。bat 适用于开发者日常查看文件、代码审查和终端输出美化等场景，是 Rust 生态中广受欢迎的命令行工具之一。",
+  "tags": [
+    "Rust",
+    "命令行工具",
+    "cat替代",
+    "语法高亮",
+    "GitHub热点"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-05T05:43:36+08:00",
+  "language": "Rust",
+  "score": 9.2,
+  "metadata": {
+    "author": "sharkdp",
+    "stars": 61772,
+    "forks": 2340,
+    "daily_stars": null,
+    "weekly_stars": 324,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Rust"
+  }
+}

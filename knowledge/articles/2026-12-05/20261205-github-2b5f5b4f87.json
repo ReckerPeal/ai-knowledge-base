@@ -1,0 +1,35 @@
+{
+  "id": "20261205-github-2b5f5b4f87",
+  "title": "grafana/grafana",
+  "source": "github_trending",
+  "source_url": "https://github.com/grafana/grafana",
+  "summary": "Grafana 是一个开源、可组合的可观测性与数据可视化平台，支持从 Prometheus、Loki、Elasticsearch、InfluxDB、Postgres 等多种数据源可视化指标、日志和链路追踪数据。",
+  "content": "Grafana 是领先的开源可观测性与数据可视化平台，采用 Go 语言开发，在 GitHub 上拥有约 7.8 万星标和 1.5 万分支，社区活跃度高（周新增星标约 334）。其核心特点是“开放”与“可组合”：通过插件化数据源架构，可对接 Prometheus、Loki、Elasticsearch、InfluxDB、Postgres 等数十种存储与监控系统，统一呈现指标（metrics）、日志（logs）和链路追踪（traces）三类可观测性数据。平台提供丰富的可视化面板、告警、仪表盘共享与团队协作能力，广泛应用于运维监控、SRE、业务分析等场景。作为 CNCF 生态中的重要项目，Grafana 兼具企业级功能与开源灵活性，是构建统一可观测性体系的事实标准之一。",
+  "tags": [
+    "可观测性",
+    "数据可视化",
+    "监控",
+    "Go",
+    "开源",
+    "Grafana",
+    "指标",
+    "日志",
+    "链路追踪"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-05T05:43:38+08:00",
+  "language": "Go",
+  "score": 9.5,
+  "metadata": {
+    "author": "grafana",
+    "stars": 78465,
+    "forks": 15078,
+    "daily_stars": null,
+    "weekly_stars": 334,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "20261205-github-a1ba6f0896",
+  "title": "jaegertracing/jaeger",
+  "source": "github_trending",
+  "source_url": "https://github.com/jaegertracing/jaeger",
+  "summary": "Jaeger 是 CNCF 托管的开源分布式追踪平台，使用 Go 语言开发，在 GitHub 上拥有约 2.3 万星标，是云原生可观测性领域的重要基础设施项目。",
+  "content": "Jaeger 由 Uber 开源并捐赠给 CNCF，提供端到端的分布式追踪能力，支持 OpenTracing 与 OpenTelemetry 标准，包含客户端 SDK、Agent、Collector、查询服务与 UI 等组件，后端可对接 Cassandra、Elasticsearch 等存储。其核心价值在于帮助微服务架构下的开发者定位性能瓶颈、分析调用链路与排查故障。该项目语言为 Go，社区活跃、生态成熟，被大量云原生企业采用，是学习分布式追踪与可观测性体系的优质参考实现。",
+  "tags": [
+    "分布式追踪",
+    "可观测性",
+    "CNCF",
+    "Go",
+    "微服务",
+    "OpenTelemetry",
+    "云原生"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-05T05:43:38+08:00",
+  "language": "Go",
+  "score": 9.0,
+  "metadata": {
+    "author": "jaegertracing",
+    "stars": 23486,
+    "forks": 3309,
+    "daily_stars": null,
+    "weekly_stars": 49,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "20261205-github-256005002a",
+  "title": "tailscale/tailcat",
+  "source": "github_trending",
+  "source_url": "https://github.com/tailscale/tailcat",
+  "summary": "Tailscale 官方开源的 tailcat 项目，定位为类似 netcat 的网络工具，但运行在 Tailscale 数据平面之上，且不依赖其控制平面，使用 Go 语言实现，在 GitHub 上已获得近 1.2 万星标。",
+  "content": "tailcat 是 Tailscale 团队推出的一个网络调试与数据传输工具，其核心思路借鉴了经典工具 netcat 的用法，但将通信链路建立在 Tailscale 的数据平面（data plane）之上，同时刻意绕开 Tailscale 的控制平面（control plane）。这意味着用户可以在已建立的点对点加密网络通道中直接进行连接测试、端口探测或数据转发，而无需经过 Tailscale 的协调服务。项目采用 Go 语言编写，具备良好的跨平台性和部署便利性。从社区热度看，该仓库已积累约 11986 个星标和 569 个 fork，近一周新增约 1751 星，说明其在网络工具与 Tailscale 生态用户中关注度较高。对于需要在内网穿透、加密链路调试或零信任网络环境下进行快速连通性验证的开发者而言，tailcat 提供了一个轻量且贴合 Tailscale 架构的替代方案。",
+  "tags": [
+    "Tailscale",
+    "netcat",
+    "Go",
+    "网络工具",
+    "数据平面",
+    "点对点网络",
+    "开源"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-05T05:43:38+08:00",
+  "language": "Go",
+  "score": 8.2,
+  "metadata": {
+    "author": "tailscale",
+    "stars": 11986,
+    "forks": 569,
+    "daily_stars": null,
+    "weekly_stars": 1751,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "20261205-github-d8aa36326d",
+  "title": "hashicorp/terraform",
+  "source": "github_trending",
+  "source_url": "https://github.com/hashicorp/terraform",
+  "summary": "HashiCorp 开源的 Terraform 是一款基础设施即代码（IaC）工具，通过声明式配置文件将云 API 编码为可共享、可版本化、可评审的基础设施定义，实现安全可预测的基础设施创建、变更与改进。项目以 Go 语言实现，GitHub 星标约 5 万，周新增约 168 星，是 IaC 领域的事实标准之一。",
+  "content": "Terraform 的核心价值在于把基础设施管理纳入软件工程流程：用户以声明式配置描述期望状态，工具负责计算差异并生成执行计划，从而在变更前可预览、可评审、可版本控制。其多提供商架构使其能统一管理多云与混合云资源，团队可共享配置模块并像代码一样进行编辑、审查与版本化。该项目采用 source-available 许可，由 HashiCorp 维护，社区生态庞大，拥有丰富的 Provider 与 Module 体系。从热度看，约 5 万星标与 1 万余次 fork 表明其长期被广泛采用，周增 168 星显示仍保持稳定关注度。适用场景包括云资源编排、环境一致性保障、基础设施审计与合规、CI/CD 中的环境交付等。需要注意的是，其许可模式与 OpenTofu 等分支的差异，以及状态文件管理、Provider 版本锁定等工程实践，是落地时的关键考量点。",
+  "tags": [
+    "Terraform",
+    "基础设施即代码",
+    "IaC",
+    "Go",
+    "HashiCorp",
+    "声明式配置",
+    "云基础设施",
+    "DevOps",
+    "开源工具"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-05T05:43:38+08:00",
+  "language": "Go",
+  "score": 9.2,
+  "metadata": {
+    "author": "hashicorp",
+    "stars": 50496,
+    "forks": 10609,
+    "daily_stars": null,
+    "weekly_stars": 168,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

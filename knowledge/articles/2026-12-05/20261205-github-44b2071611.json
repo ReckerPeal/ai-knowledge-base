@@ -1,0 +1,32 @@
+{
+  "id": "20261205-github-44b2071611",
+  "title": "project-zot/zot",
+  "source": "github_trending",
+  "source_url": "https://github.com/project-zot/zot",
+  "summary": "Zot 是一个基于 OCI Distribution Specification 构建的、可横向扩展的生产级容器镜像与制品仓库，强调厂商中立和 OCI 原生支持，使用 Go 语言开发，在 GitHub 上获得约 3100 颗星。",
+  "content": "Zot（project-zot/zot）是一个开源的容器镜像与制品仓库（registry），完全遵循 OCI Distribution Specification 实现，定位为可横向扩展（scale-out）、生产就绪（production-ready）且厂商中立（vendor-neutral）的 OCI 原生解决方案。项目使用 Go 语言编写，当前在 GitHub 上拥有约 3129 颗星和 321 个 fork，日增星约 6 颗，属于 GitHub 热点中的 Go 语言项目。其核心价值在于提供标准化、轻量且可扩展的镜像/制品存储与分发能力，适用于需要自建容器仓库或管理 OCI 制品的云原生场景。",
+  "tags": [
+    "Go",
+    "OCI",
+    "容器镜像仓库",
+    "云原生",
+    "制品管理",
+    "开源"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-05T05:43:28+08:00",
+  "language": "Go",
+  "score": 8.0,
+  "metadata": {
+    "author": "project-zot",
+    "stars": 3129,
+    "forks": 321,
+    "daily_stars": 6,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

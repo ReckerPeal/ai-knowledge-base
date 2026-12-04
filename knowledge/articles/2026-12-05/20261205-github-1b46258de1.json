@@ -1,0 +1,31 @@
+{
+  "id": "20261205-github-1b46258de1",
+  "title": "pydantic/monty",
+  "source": "github_trending",
+  "source_url": "https://github.com/pydantic/monty",
+  "summary": "pydantic/monty 是一个用 Rust 编写的安全 Python 沙箱，专门用于运行 AI 生成的代码。该项目由 pydantic 团队开发，在 GitHub 上已获得超过 9200 颗星，周增约 233 星，显示出较高的社区关注度。",
+  "content": "该项目旨在解决 AI 生成代码执行时的安全风险，通过 Rust 实现的高性能沙箱隔离不可信代码。其核心价值在于为 AI 应用提供安全的代码执行环境，防止恶意或意外代码对系统造成破坏。技术栈选择 Rust 保证了内存安全和执行效率，同时与 Python 生态无缝集成。从数据看，项目短期内获得大量关注（9245 星、531 叉），周增星 233，表明其切中了 AI 代码执行安全这一痛点。适合需要运行 AI 生成代码的开发者、AI 平台构建者以及关注沙箱技术的安全研究人员。",
+  "tags": [
+    "Python沙箱",
+    "Rust",
+    "AI代码安全",
+    "代码执行隔离",
+    "pydantic"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-05T05:43:36+08:00",
+  "language": "Rust",
+  "score": 8.5,
+  "metadata": {
+    "author": "pydantic",
+    "stars": 9245,
+    "forks": 531,
+    "daily_stars": null,
+    "weekly_stars": 233,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Rust"
+  }
+}

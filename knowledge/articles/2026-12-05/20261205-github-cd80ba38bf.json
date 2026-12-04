@@ -1,0 +1,34 @@
+{
+  "id": "20261205-github-cd80ba38bf",
+  "title": "Tencent/WeKnora",
+  "source": "github_trending",
+  "source_url": "https://github.com/Tencent/WeKnora",
+  "summary": "腾讯开源的 LLM 知识平台 WeKnora，可将原始文档转化为可查询的 RAG 知识库、自主推理智能体与自维护 Wiki，基于 Go 语言实现，GitHub 星标约 3.9 万。",
+  "content": "WeKnora 是腾讯推出的开源大模型知识平台，核心能力围绕文档知识化展开：一是将原始文档解析、切分并向量化，构建可检索增强生成（RAG）的查询体系；二是提供自主推理智能体，支持多步推理与工具调用；三是具备自维护 Wiki 能力，可自动组织与更新知识条目。项目采用 Go 语言开发，兼顾高并发与部署效率，当前在 GitHub 上获得约 38859 星标、5503 次 fork，日增星约 99，属于 Go 语言方向的热门项目。适合企业知识管理、智能问答与文档自动化场景。",
+  "tags": [
+    "RAG",
+    "LLM",
+    "知识库",
+    "智能体",
+    "Go",
+    "腾讯",
+    "开源",
+    "Wiki"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-05T05:43:28+08:00",
+  "language": "Go",
+  "score": 8.8,
+  "metadata": {
+    "author": "Tencent",
+    "stars": 38859,
+    "forks": 5503,
+    "daily_stars": 99,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

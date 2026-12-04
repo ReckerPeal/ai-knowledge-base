@@ -1,0 +1,35 @@
+{
+  "id": "20261205-github-21d10bb7ad",
+  "title": "flyhero/antumi",
+  "source": "github_trending",
+  "source_url": "https://github.com/flyhero/antumi",
+  "summary": "antumi 是一个面向 Claude Code、Codex、Cursor 等 AI 编程工具的多 Agent 工作台，核心能力包括额度可视化、额度耗尽后持续工作、多任务并行开发以及 Agent 之间的任务委派协作。项目使用 TypeScript 开发，在 GitHub 上获得约 888 星标，单日新增约 190 星，热度较高。",
+  "content": "该项目定位为多 Agent 协作工作台，解决 AI 编程助手在实际使用中的几个痛点：一是额度管理，让用户能直观看到各 Agent 的剩余额度；二是额度耗尽后的连续性，避免工作中断；三是并行能力，支持多个任务同时推进；四是协作能力，允许 Agent 之间相互委派任务。从技术栈看，项目采用 TypeScript，适合构建跨平台或 Web 端工具。从社区数据看，888 星标、121 次 fork、单日 190 星的增长说明项目近期受到较多关注，可能处于快速迭代或推广阶段。目标用户主要是使用 Claude Code、Codex、Cursor 等 AI 编程工具的开发者，尤其是需要同时管理多个 Agent、关注额度消耗并希望提升并行开发效率的团队或个人。",
+  "tags": [
+    "多Agent",
+    "AI编程工具",
+    "TypeScript",
+    "工作台",
+    "额度管理",
+    "并行开发",
+    "Claude Code",
+    "Codex",
+    "Cursor"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-05T05:43:23+08:00",
+  "language": "TypeScript",
+  "score": 8.0,
+  "metadata": {
+    "author": "flyhero",
+    "stars": 888,
+    "forks": 121,
+    "daily_stars": 190,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · TypeScript"
+  }
+}
