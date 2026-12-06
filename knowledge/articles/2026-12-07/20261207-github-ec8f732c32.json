@@ -1,0 +1,33 @@
+{
+  "id": "20261207-github-ec8f732c32",
+  "title": "open-telemetry/opentelemetry-collector",
+  "source": "github_trending",
+  "source_url": "https://github.com/open-telemetry/opentelemetry-collector",
+  "summary": "OpenTelemetry Collector 是 OpenTelemetry 项目的核心组件，使用 Go 语言开发，用于接收、处理和导出遥测数据（指标、日志、追踪），支持多种数据源和目的地，是云原生可观测性领域的关键基础设施。",
+  "content": "OpenTelemetry Collector 由 open-telemetry 组织维护，是一个供应商中立的遥测数据收集器。它通过可插拔的接收器（receivers）、处理器（processors）和导出器（exporters）架构，统一收集、转换和转发指标、日志和追踪数据。该项目在 GitHub 上拥有 7837 个星标和 2392 个复刻，每日新增约 3 个星标，显示出稳定的社区关注度。作为云原生计算基金会（CNCF）的孵化项目，它被广泛用于构建可观测性管道，支持从多种来源（如 Prometheus、Jaeger、OTLP）采集数据并发送到后端（如 Prometheus、Jaeger、云服务商）。其 Go 语言实现保证了高性能和低资源占用，适合在容器化环境中部署。",
+  "tags": [
+    "OpenTelemetry",
+    "可观测性",
+    "遥测数据",
+    "Go",
+    "云原生",
+    "CNCF",
+    "监控"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-07T05:33:26+08:00",
+  "language": "Go",
+  "score": 9.0,
+  "metadata": {
+    "author": "open-telemetry",
+    "stars": 7837,
+    "forks": 2392,
+    "daily_stars": 3,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

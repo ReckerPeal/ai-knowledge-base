@@ -1,0 +1,32 @@
+{
+  "id": "20261207-github-b78651f945",
+  "title": "gotify/server",
+  "source": "github_trending",
+  "source_url": "https://github.com/gotify/server",
+  "summary": "Gotify 是一个基于 Go 语言开发的轻量级实时消息推送服务器，通过 WebSocket 实现消息的发送与接收，并内置简洁的 Web 管理界面。项目在 GitHub 上拥有超过 1.6 万星标，适合自建推送服务场景。",
+  "content": "Gotify 是一个用 Go 编写的简单消息服务器，核心功能是通过 WebSocket 实现实时消息的发送与接收，并附带一个精致的 Web UI 用于管理消息和客户端。项目定位为自托管的推送通知服务，可作为移动端或桌面端应用的后端，支持多客户端订阅与消息分发。其技术栈以 Go 为主，部署轻量，适合个人或小团队搭建私有推送通道。当前仓库获得 16264 星标、908 次 fork，日增约 4 星，社区关注度稳定。",
+  "tags": [
+    "Go",
+    "WebSocket",
+    "消息推送",
+    "自托管",
+    "实时通信",
+    "Web UI"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-07T05:33:26+08:00",
+  "language": "Go",
+  "score": 8.5,
+  "metadata": {
+    "author": "gotify",
+    "stars": 16264,
+    "forks": 908,
+    "daily_stars": 4,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

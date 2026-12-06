@@ -1,0 +1,32 @@
+{
+  "id": "20261207-github-ca98f6e1f7",
+  "title": "henrygd/beszel",
+  "source": "github_trending",
+  "source_url": "https://github.com/henrygd/beszel",
+  "summary": "henrygd/beszel 是一个基于 Go 语言开发的轻量级服务器监控工具，支持历史数据记录、Docker 统计和告警功能。该项目在 GitHub 上拥有近 2.8 万星标，日增约 21 星，热度较高，适合需要轻量监控方案的运维场景。",
+  "content": "该项目核心定位为轻量级服务器监控，主要特性包括：1) 历史数据存储与查询，便于回溯分析；2) Docker 容器资源统计，适配容器化部署环境；3) 告警机制，可及时通知异常。技术栈以 Go 为主，具备部署简单、资源占用低的优势。从社区数据看，27.9k 星标与 1.2k fork 表明项目已获广泛认可，日增 21 星显示持续关注度。适合中小团队或个人开发者用于服务器与容器监控，替代重量级监控方案。",
+  "tags": [
+    "服务器监控",
+    "Go",
+    "Docker",
+    "告警",
+    "轻量级",
+    "运维工具"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-07T05:33:26+08:00",
+  "language": "Go",
+  "score": 8.5,
+  "metadata": {
+    "author": "henrygd",
+    "stars": 27915,
+    "forks": 1241,
+    "daily_stars": 21,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

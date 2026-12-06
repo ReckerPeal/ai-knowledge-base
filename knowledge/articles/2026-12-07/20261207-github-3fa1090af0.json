@@ -1,0 +1,32 @@
+{
+  "id": "20261207-github-3fa1090af0",
+  "title": "JuliusBrussee/caveman",
+  "source": "github_trending",
+  "source_url": "https://github.com/JuliusBrussee/caveman",
+  "summary": "caveman 是一个用 Go 编写的本地代理与技能工具，面向编码智能体（coding agents），通过压缩回答长度和工具输出以减少 token 消耗，同时保证所有原始内容可恢复。项目在 GitHub 上热度极高，已获得约 12.5 万星标，周增约 1700 星。",
+  "content": "该项目核心思路是“少 token 办大事”：为编码智能体提供技能（Skill）和本地代理（local proxy），在模型交互链路中拦截并压缩回答与工具输出，从而降低 token 用量和调用成本；同时保留可恢复机制，使被压缩的原始内容能够还原，兼顾效率与信息完整性。技术栈为 Go，适合本地部署与低开销代理场景。从社区数据看，项目关注度极高（stars 约 125243，forks 约 7352，周增 stars 约 1694），说明 token 成本优化是当前 AI 编码工具链中的强需求。潜在关注点包括：压缩策略对答案准确性的影响、可恢复机制的实现方式、与主流编码智能体框架的兼容性，以及本地代理的部署与安全边界。",
+  "tags": [
+    "Go",
+    "编码智能体",
+    "token 优化",
+    "本地代理",
+    "AI 工具链",
+    "开源项目"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-07T05:33:36+08:00",
+  "language": "Go",
+  "score": 8.5,
+  "metadata": {
+    "author": "JuliusBrussee",
+    "stars": 125243,
+    "forks": 7352,
+    "daily_stars": null,
+    "weekly_stars": 1694,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

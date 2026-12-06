@@ -1,0 +1,35 @@
+{
+  "id": "20261207-github-7bc170b777",
+  "title": "nickrunning/wechat-selkies",
+  "source": "github_trending",
+  "source_url": "https://github.com/nickrunning/wechat-selkies",
+  "summary": "该项目基于 Selkies 技术实现 Linux 环境下的网页版微信和 QQ，支持通过 AI Agent Skills 操作微信，内置本地中文输入法，并兼容 AMD64 与 ARM64 架构。",
+  "content": "nickrunning/wechat-selkies 是一个用 Python 开发的开源项目，旨在将微信和 QQ 以网页形式运行在 Linux 系统上。其核心基于 Selkies 流式传输框架，用户可通过浏览器访问并使用微信/QQ 客户端。项目亮点包括：1) 支持 AI Agent Skills，允许自动化或智能体操作微信，拓展了聊天机器人与自动化工作流的可能性；2) 集成本地中文输入法，解决网页版输入中文的痛点；3) 同时支持 AMD64 和 ARM64 架构，覆盖主流服务器与树莓派等设备。仓库当前获得约 4946 颗星、618 次 fork，日增星约 54，属于近期 GitHub 热点项目。适合需要在 Linux 服务器、NAS 或容器环境中使用微信/QQ 的用户，以及希望探索 AI 操作即时通讯工具的开发者。",
+  "tags": [
+    "微信",
+    "QQ",
+    "Selkies",
+    "Linux",
+    "网页版",
+    "AI Agent",
+    "中文输入法",
+    "ARM64",
+    "Python"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-07T05:33:20+08:00",
+  "language": "Python",
+  "score": 8.5,
+  "metadata": {
+    "author": "nickrunning",
+    "stars": 4946,
+    "forks": 618,
+    "daily_stars": 54,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Python"
+  }
+}

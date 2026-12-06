@@ -1,0 +1,33 @@
+{
+  "id": "20261207-github-4a70cd57b4",
+  "title": "n8n-io/nod",
+  "source": "github_trending",
+  "source_url": "https://github.com/n8n-io/nod",
+  "summary": "n8n 团队开源的本地个人 AI 代理项目，拥有独立计算机环境，可在真实网站上执行催缴发票、准备通话、取消试用等任务，执行前会征求用户确认，支持自选模型并在本机运行。",
+  "content": "该仓库由知名自动化平台 n8n 推出，定位为“拥有自己电脑的开源个人代理”。其核心能力是代替用户在真实网站上完成具体事务，例如追缴发票、为通话做准备、取消订阅试用等，并在采取行动前主动请求用户确认，以平衡自动化与安全性。项目采用 TypeScript 开发，运行在用户本地机器上，允许用户自由选择底层大模型，强调隐私可控与可定制性。当前获得约 6987 星标、1016 次 fork，周新增星标约 2161，显示出较高的社区关注度。适合关注 AI Agent、浏览器自动化、个人效率工具及本地化部署的开发者与用户。",
+  "tags": [
+    "AI Agent",
+    "开源",
+    "TypeScript",
+    "本地部署",
+    "浏览器自动化",
+    "n8n",
+    "个人助理"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-07T05:33:31+08:00",
+  "language": "TypeScript",
+  "score": 8.5,
+  "metadata": {
+    "author": "n8n-io",
+    "stars": 6987,
+    "forks": 1016,
+    "daily_stars": null,
+    "weekly_stars": 2161,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · TypeScript"
+  }
+}

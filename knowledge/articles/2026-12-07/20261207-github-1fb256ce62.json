@@ -1,0 +1,32 @@
+{
+  "id": "20261207-github-1fb256ce62",
+  "title": "cursor/plugins",
+  "source": "github_trending",
+  "source_url": "https://github.com/cursor/plugins",
+  "summary": "Cursor 官方插件规范与官方插件集合仓库，使用 TypeScript 编写，在 GitHub 上获得约 2.2 万星标，日增约 250 星，属于 AI 编程工具生态中的高热度项目。",
+  "content": "该仓库由 Cursor 官方维护，核心内容是定义 Cursor 编辑器的插件规范（plugin specification）并提供官方插件实现。Cursor 是基于 AI 的代码编辑器，插件规范的确立意味着其正在构建可扩展的插件生态，允许第三方开发者为编辑器增加功能。仓库以 TypeScript 为主要语言，与 Cursor 基于 VS Code 的技术栈一致，便于前端与编辑器扩展开发者参与。从热度看，22,090 星标、2,777 分支、日增 250 星、周增 1,728 星，说明社区对 AI 编辑器插件化方向关注度很高，且项目处于快速增长期。对开发者而言，该仓库是了解 Cursor 插件开发接口、编写自定义插件、以及跟进 AI 编程工具生态演进的重要参考；对行业而言，它标志着 AI 编辑器从封闭产品向平台化、生态化方向发展。",
+  "tags": [
+    "Cursor",
+    "插件规范",
+    "TypeScript",
+    "AI 编程工具",
+    "编辑器扩展",
+    "开发者生态"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-07T05:33:23+08:00",
+  "language": "TypeScript",
+  "score": 8.5,
+  "metadata": {
+    "author": "cursor",
+    "stars": 22090,
+    "forks": 2777,
+    "daily_stars": 250,
+    "weekly_stars": 1728,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · TypeScript"
+  }
+}

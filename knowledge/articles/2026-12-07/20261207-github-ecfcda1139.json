@@ -1,0 +1,31 @@
+{
+  "id": "20261207-github-ecfcda1139",
+  "title": "gofiber/fiber",
+  "source": "github_trending",
+  "source_url": "https://github.com/gofiber/fiber",
+  "summary": "gofiber/fiber 是一个受 Express 启发的 Go 语言 Web 框架，以高性能和简洁 API 为特色，在 GitHub 上拥有超过 4 万星标，是 Go 生态中流行的 Web 开发选择。",
+  "content": "gofiber/fiber 是一个用 Go 编写的 Web 框架，其设计灵感来源于 Node.js 的 Express 框架，旨在为 Go 开发者提供类似 Express 的简洁、直观的 API，同时保持 Go 语言的高性能优势。该仓库目前获得约 40,437 个星标和 2,276 个复刻，近期每日新增约 16 星、每周约 89 星，显示出持续的关注度。Fiber 基于 Fasthttp 构建，专注于极低的延迟和高吞吐量，适合构建 REST API、微服务及 Web 应用。其特点包括路由、中间件、静态文件服务、模板渲染等常见 Web 功能，并拥有活跃的社区和丰富的文档。作为 GitHub 热点中的 Go 项目，Fiber 是 Go 生态中替代标准库 net/http 或 Gin 等框架的有力候选，尤其适合从 Node.js 迁移的开发者。",
+  "tags": [
+    "Go",
+    "Web框架",
+    "Express风格",
+    "高性能",
+    "GitHub热点"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-07T05:33:26+08:00",
+  "language": "Go",
+  "score": 9.0,
+  "metadata": {
+    "author": "gofiber",
+    "stars": 40437,
+    "forks": 2276,
+    "daily_stars": 16,
+    "weekly_stars": 89,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

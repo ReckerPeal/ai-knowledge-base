@@ -1,0 +1,34 @@
+{
+  "id": "20261207-github-e11d079985",
+  "title": "tinygo-org/tinygo",
+  "source": "github_trending",
+  "source_url": "https://github.com/tinygo-org/tinygo",
+  "summary": "TinyGo 是一个基于 LLVM 的 Go 编译器，专为微控制器、WebAssembly（WASM/WASI）和命令行工具等资源受限环境设计，旨在将 Go 语言引入嵌入式与边缘计算场景。",
+  "content": "TinyGo 是 Go 语言生态中的重要补充项目，其核心价值在于扩展 Go 的应用边界。传统 Go 编译器主要面向服务器和桌面环境，而 TinyGo 通过 LLVM 后端实现了对微控制器（如 Arduino、ESP32 等）和 WebAssembly 的支持，使开发者能够用 Go 编写嵌入式程序和 WASM 模块。该项目在 GitHub 上拥有约 1.8 万星标，周增星约 244，社区活跃度较高。其技术亮点包括：1）基于 LLVM 的代码生成，支持多种架构；2）提供 WASM/WASI 运行时支持，适用于云原生和边缘计算；3）兼容标准 Go 语法和部分标准库，降低学习成本；4）支持命令行工具开发。TinyGo 适合物联网开发者、嵌入式工程师以及希望用 Go 构建轻量级 WASM 应用的开发者。随着边缘计算和 WebAssembly 的兴起，TinyGo 的应用前景广阔，但需注意其对标准库的兼容性限制和特定硬件的适配成本。",
+  "tags": [
+    "TinyGo",
+    "Go编译器",
+    "LLVM",
+    "微控制器",
+    "WebAssembly",
+    "WASI",
+    "嵌入式开发",
+    "边缘计算"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-07T05:33:36+08:00",
+  "language": "Go",
+  "score": 8.5,
+  "metadata": {
+    "author": "tinygo-org",
+    "stars": 18193,
+    "forks": 1144,
+    "daily_stars": null,
+    "weekly_stars": 244,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

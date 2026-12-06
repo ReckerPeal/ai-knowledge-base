@@ -1,0 +1,32 @@
+{
+  "id": "20261207-github-79c8c62092",
+  "title": "traefik/traefik",
+  "source": "github_trending",
+  "source_url": "https://github.com/traefik/traefik",
+  "summary": "Traefik 是一个用 Go 语言编写的云原生应用代理，在 GitHub 上拥有超过 6.6 万星标，是云原生生态中广泛使用的反向代理与负载均衡器。",
+  "content": "Traefik（traefik/traefik）定位为“云原生应用代理”，使用 Go 语言开发，当前在 GitHub 上获得约 66,010 个星标和 6,348 个 fork，日增星标约 30 个，属于 GitHub 热点 Go 分类项目。其核心价值在于为容器化与动态编排环境（如 Kubernetes、Docker、Consul 等）提供自动化的路由发现与流量管理能力，常被用作入口网关、反向代理和负载均衡组件。该项目在云原生社区中成熟度高、生态完善，适合需要动态服务发现和统一流量入口的团队采用。",
+  "tags": [
+    "云原生",
+    "反向代理",
+    "负载均衡",
+    "Go",
+    "Kubernetes",
+    "API 网关"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-07T05:33:26+08:00",
+  "language": "Go",
+  "score": 9.0,
+  "metadata": {
+    "author": "traefik",
+    "stars": 66010,
+    "forks": 6348,
+    "daily_stars": 30,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

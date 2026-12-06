@@ -1,0 +1,32 @@
+{
+  "id": "20261207-github-4d86b9d789",
+  "title": "google/osv.dev",
+  "source": "github_trending",
+  "source_url": "https://github.com/google/osv.dev",
+  "summary": "Google 开源的漏洞数据库与分类服务 osv.dev，使用 Go 语言开发，提供开源软件漏洞的集中化查询与处理能力。",
+  "content": "google/osv.dev 是 Google 维护的开源漏洞数据库与分类（triage）服务，主要使用 Go 语言实现。该项目旨在为开源软件生态提供统一、开放的漏洞信息聚合与查询平台，帮助开发者和安全团队快速识别依赖组件中的已知漏洞。仓库当前获得约 3117 个 Star 和 404 个 Fork，日增约 3 个 Star，属于 GitHub Go 语言热点项目。其核心价值在于开放数据与自动化分类能力，可对接包管理生态与安全扫描工具，适合安全研究、供应链安全治理及 CI/CD 漏洞检测等场景。",
+  "tags": [
+    "漏洞数据库",
+    "开源安全",
+    "Go",
+    "供应链安全",
+    "Google",
+    "漏洞分类"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-07T05:33:26+08:00",
+  "language": "Go",
+  "score": 8.5,
+  "metadata": {
+    "author": "google",
+    "stars": 3117,
+    "forks": 404,
+    "daily_stars": 3,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

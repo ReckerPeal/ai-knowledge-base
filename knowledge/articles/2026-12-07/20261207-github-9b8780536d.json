@@ -1,0 +1,33 @@
+{
+  "id": "20261207-github-9b8780536d",
+  "title": "figma/mcp-server-guide",
+  "source": "github_trending",
+  "source_url": "https://github.com/figma/mcp-server-guide",
+  "summary": "Figma 官方发布的 MCP 服务器使用指南，介绍如何将 Figma 设计文件与 AI 工具通过 Model Context Protocol 集成，帮助开发者利用 AI 辅助设计到代码的转换。",
+  "content": "该仓库是 Figma 官方提供的 MCP（Model Context Protocol）服务器使用指南，旨在帮助开发者理解并配置 Figma MCP 服务器，从而让 AI 编程助手（如 Cursor、Claude 等）能够直接读取 Figma 设计文件中的布局、样式和组件信息。指南涵盖 MCP 协议的基本概念、服务器安装与配置步骤、与主流 AI 开发工具的对接方法，以及如何利用该集成实现设计稿到代码的自动化生成。仓库以 Python 为主要语言，当前获得约 2481 个 Star 和 309 个 Fork，日增约 203 Star，周增约 243 Star，显示出较高的社区关注度，属于 GitHub 热点 Python 分类。该工具适合前端开发者、UI 设计师以及希望提升设计-开发协作效率的团队使用。",
+  "tags": [
+    "Figma",
+    "MCP",
+    "AI 编程",
+    "设计到代码",
+    "Python",
+    "开发工具",
+    "官方指南"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-07T05:33:20+08:00",
+  "language": "Python",
+  "score": 8.5,
+  "metadata": {
+    "author": "figma",
+    "stars": 2481,
+    "forks": 309,
+    "daily_stars": 203,
+    "weekly_stars": 243,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Python"
+  }
+}

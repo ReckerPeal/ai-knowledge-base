@@ -1,0 +1,35 @@
+{
+  "id": "20261207-github-2c21e7b347",
+  "title": "skyhook-io/radar",
+  "source": "github_trending",
+  "source_url": "https://github.com/skyhook-io/radar",
+  "summary": "skyhook-io/radar 是一个用 Go 编写的开源 Kubernetes 可视化 UI，内置面向 AI 代理的 MCP 服务器，集问题诊断、拓扑视图、事件时间线、Helm、GitOps、实时服务流量和集群审计于一体，以单一二进制形式交付。",
+  "content": "该仓库定位为“缺失的开源 Kubernetes UI”，核心亮点是内置 MCP（Model Context Protocol）服务器，使 AI 代理能够直接查询和操作集群上下文。功能覆盖：故障定位（看到什么坏了、为什么坏、什么发生了变化）、资源拓扑、事件时间线、Helm 与 GitOps 集成、实时服务流量观测以及集群审计。技术栈为 Go，以单一二进制部署，降低运维复杂度。项目在 GitHub 上获得约 4363 星、289 个 fork，周新增约 113 星，属于近期 Go 语言热点项目，适合关注 Kubernetes 可观测性、AI 运维代理和平台工程的开发者。",
+  "tags": [
+    "Kubernetes",
+    "Go",
+    "MCP",
+    "AI Agent",
+    "可观测性",
+    "GitOps",
+    "Helm",
+    "集群审计",
+    "开源UI"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-07T05:33:36+08:00",
+  "language": "Go",
+  "score": 8.5,
+  "metadata": {
+    "author": "skyhook-io",
+    "stars": 4363,
+    "forks": 289,
+    "daily_stars": null,
+    "weekly_stars": 113,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

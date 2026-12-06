@@ -1,0 +1,33 @@
+{
+  "id": "20261207-github-e80c92601a",
+  "title": "cheaper-inference/OmniRoute",
+  "source": "github_trending",
+  "source_url": "https://github.com/cheaper-inference/OmniRoute",
+  "summary": "OmniRoute 是一个开源（MIT）的 OpenAI 兼容统一推理路由网关，聚合 412 家模型提供商（其中 59 家提供免费额度、278 个免费模型），宣称每月可提供约 117 亿免费 token。它通过智能路由、配额感知回退、缓存、token 压缩与密钥加密等机制降低 LLM 调用成本，并可直接对接 Claude Code、Codex、Cursor、Cline、Copilot 等主流 AI 编程工具，TypeScript 实现，GitHub 星标约 9.26 万。",
+  "content": "该仓库定位为“多提供商 LLM 统一接入与成本优化层”。核心能力包括：1）单一 OpenAI 兼容端点屏蔽 412 家提供商差异，降低多模型接入改造成本；2）智能路由与配额感知回退，在免费额度耗尽或限流时自动切换可用通道，提升可用性；3）缓存与 token 压缩减少重复与冗余请求，直接压低 token 消耗；4）密钥加密管理，兼顾多密钥托管安全；5）面向 Claude Code、Codex、Cursor、Cline、Copilot 等编码代理工具即插即用。其价值主张是“免费额度聚合 + 路由优化”，适合个人开发者与中小团队在原型验证、日常编码辅助等场景控制推理成本。风险与注意点：依赖各提供商免费策略与条款，存在额度变动、限流、合规与数据出境风险；聚合层引入额外延迟与单点故障可能；免费模型质量参差，需按任务分级路由。整体属于 AI 基础设施/成本优化方向的实用型工具，热度高但需评估长期可持续性与合规边界。",
+  "tags": [
+    "LLM 路由",
+    "OpenAI 兼容",
+    "推理成本优化",
+    "免费模型聚合",
+    "TypeScript",
+    "AI 编程工具",
+    "开源基础设施"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-07T05:33:23+08:00",
+  "language": "TypeScript",
+  "score": 8.2,
+  "metadata": {
+    "author": "cheaper-inference",
+    "stars": 92613,
+    "forks": 14600,
+    "daily_stars": 201,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · TypeScript"
+  }
+}

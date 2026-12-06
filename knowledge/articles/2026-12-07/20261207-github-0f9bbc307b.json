@@ -1,0 +1,35 @@
+{
+  "id": "20261207-github-0f9bbc307b",
+  "title": "ethanplusai/sellbird",
+  "source": "github_trending",
+  "source_url": "https://github.com/ethanplusai/sellbird",
+  "summary": "Sellbird（原 Harvey）是一个开源的外联营销平台，可运行在用户自己的 Claude 或 ChatGPT 订阅计划上，实现从寻找目标公司与决策人、验证邮箱、撰写个性化冷邮件、发送邮件到处理回复的完整自动化流程。项目使用 Python 开发，在 GitHub 上已获得约 8750 星标和 1847 次 fork，日增星标约 243，属于近期热门的 Python 开源项目。",
+  "content": "该仓库定位为开源外联（outreach）平台，核心卖点是不依赖额外付费的 AI API，而是复用用户已有的 Claude 或 ChatGPT 订阅额度来驱动智能体流程。功能链路覆盖销售外联的主要环节：1）线索发现：自动查找目标公司和关键决策人；2）邮箱验证：对获取的邮箱进行有效性校验；3）内容生成：基于线索信息撰写个性化冷邮件；4）发送与跟进：自动发送邮件并处理收件人回复。技术栈为 Python，适合希望自托管、可定制外联自动化流程的开发者或销售团队。项目热度较高，日增星标约 243，说明社区关注度持续上升；但作为自动化外联工具，使用时需注意邮件合规、反垃圾策略及目标平台服务条款。",
+  "tags": [
+    "开源外联平台",
+    "冷邮件自动化",
+    "销售线索挖掘",
+    "AI 智能体",
+    "Python",
+    "Claude",
+    "ChatGPT",
+    "邮件验证",
+    "GitHub 热点"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-07T05:33:20+08:00",
+  "language": "Python",
+  "score": 8.2,
+  "metadata": {
+    "author": "ethanplusai",
+    "stars": 8750,
+    "forks": 1847,
+    "daily_stars": 243,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Python"
+  }
+}

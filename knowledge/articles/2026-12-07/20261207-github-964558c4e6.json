@@ -1,0 +1,34 @@
+{
+  "id": "20261207-github-964558c4e6",
+  "title": "Armur-Ai/Pentest-Swarm-AI",
+  "source": "github_trending",
+  "source_url": "https://github.com/Armur-Ai/Pentest-Swarm-AI",
+  "summary": "Armur-Ai/Pentest-Swarm-AI 是一个用 Go 编写的开源自主 AI 渗透测试工具，定位为 XBOW 的开源替代方案。它通过侦察、利用和报告三类智能体组成的群体协作，对 Web 应用及 REST/GraphQL API 进行安全测试，并使用非 LLM 的验证预言机来确认发现结果，支持 Claude、Gemini、OpenAI 兼容接口及本地 Ollama 模型。项目采用 AGPL-3.0 协议，目前处于 alpha 阶段，GitHub 星标约 3438，日增约 34 星。",
+  "content": "该仓库的核心思路是将渗透测试流程拆分为多个专职 AI 智能体：侦察智能体负责信息收集与攻击面梳理，利用智能体负责尝试漏洞利用，报告智能体负责整理输出。为避免 LLM 幻觉导致的误报，项目引入非 LLM 的验证预言机对发现结果进行二次确认，这是其区别于纯 LLM 驱动方案的关键设计。模型层保持开放，可接入 Claude、Gemini、OpenAI 兼容服务或本地 Ollama，兼顾云端能力与本地隐私需求。技术栈为 Go，适合构建高并发的智能体调度与网络探测。项目当前为 alpha 版本，采用 AGPL-3.0 许可证，社区关注度较高（约 3.4k stars、654 forks），适合安全研究人员、DevSecOps 团队以及希望自托管 AI 渗透测试能力的组织评估使用。",
+  "tags": [
+    "AI 渗透测试",
+    "多智能体",
+    "Go",
+    "安全工具",
+    "开源",
+    "LLM",
+    "Web 安全",
+    "API 安全"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-07T05:33:26+08:00",
+  "language": "Go",
+  "score": 8.2,
+  "metadata": {
+    "author": "Armur-Ai",
+    "stars": 3438,
+    "forks": 654,
+    "daily_stars": 34,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

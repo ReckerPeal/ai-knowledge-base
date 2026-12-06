@@ -1,0 +1,33 @@
+{
+  "id": "20261207-github-a67bb8d2a6",
+  "title": "ChromeDevTools/chrome-devtools-mcp",
+  "source": "github_trending",
+  "source_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+  "summary": "ChromeDevTools/chrome-devtools-mcp 是 Chrome DevTools 团队推出的 TypeScript 项目，旨在为编码智能体（coding agents）提供 Chrome 开发者工具能力，使 AI 编码助手能够直接调用浏览器调试、性能分析等能力。项目在 GitHub 上热度极高，已获 6.1 万+ Star，日增约 405 Star。",
+  "content": "该项目由 Chrome DevTools 官方团队维护，核心定位是“Chrome DevTools for coding agents”，即把 Chrome 开发者工具的能力封装为可供 AI 编码智能体调用的接口（MCP 即 Model Context Protocol，模型上下文协议）。通过该协议，编码智能体可以访问浏览器调试、网络请求分析、性能追踪、DOM 检查等开发者工具功能，从而在自动化编码、网页调试和前端问题排查场景中形成闭环。项目使用 TypeScript 实现，当前 Star 数约 61,306，Fork 数约 5,092，日增 Star 约 405，属于 GitHub 热点中的高关注度项目。其价值在于打通 AI 编码工具与浏览器调试生态，为智能体提供真实浏览器环境下的可观测性与操作能力，适合前端开发自动化、AI 辅助调试、浏览器自动化测试等方向。",
+  "tags": [
+    "Chrome DevTools",
+    "MCP",
+    "编码智能体",
+    "TypeScript",
+    "浏览器调试",
+    "AI 开发工具",
+    "前端自动化"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-07T05:33:23+08:00",
+  "language": "TypeScript",
+  "score": 9.0,
+  "metadata": {
+    "author": "ChromeDevTools",
+    "stars": 61306,
+    "forks": 5092,
+    "daily_stars": 405,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · TypeScript"
+  }
+}
