@@ -1,0 +1,32 @@
+{
+  "id": "20261208-github-7fc6cd6543",
+  "title": "TecharoHQ/anubis",
+  "source": "github_trending",
+  "source_url": "https://github.com/TecharoHQ/anubis",
+  "summary": "TecharoHQ/anubis 是一个用 Go 语言开发的开源项目，通过分析传入 HTTP 请求的特征来识别并阻止 AI 爬虫，旨在保护网站内容免受未经授权的自动化抓取。项目在 GitHub 上获得近 2.5 万星标，热度较高。",
+  "content": "该项目名为 anubis，核心机制是“称量传入 HTTP 请求的灵魂”，即对请求进行多维度特征分析（如请求头、行为模式、指纹等），以区分正常用户与 AI 爬虫，从而实施拦截。项目使用 Go 语言编写，具备高性能和易部署的特点。当前在 GitHub 上拥有 24,688 个星标和 856 个复刻，日增星标约 38 个，属于 GitHub 热点 Go 分类下的活跃项目。其目标场景包括内容保护、反爬虫策略实施以及减轻 AI 训练数据抓取对网站资源的消耗。",
+  "tags": [
+    "反爬虫",
+    "AI 爬虫拦截",
+    "Go",
+    "HTTP 请求分析",
+    "网站安全",
+    "开源项目"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-08T11:15:02+08:00",
+  "language": "Go",
+  "score": 8.5,
+  "metadata": {
+    "author": "TecharoHQ",
+    "stars": 24688,
+    "forks": 856,
+    "daily_stars": 38,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

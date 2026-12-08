@@ -1,0 +1,34 @@
+{
+  "id": "20261208-github-ba121cf23e",
+  "title": "microsoft/graphrag",
+  "source": "github_trending",
+  "source_url": "https://github.com/microsoft/graphrag",
+  "summary": "microsoft/graphrag 是微软开源的一个模块化、基于图的检索增强生成（RAG）系统，使用 Python 编写，在 GitHub 上拥有约 3.7 万星标，近期日增约 84 星，属于高热度 AI 基础设施项目。",
+  "content": "该仓库由微软维护，定位为模块化的图基 RAG 系统，核心思路是将知识以图结构组织，从而提升检索增强生成在复杂关系推理与多跳问答场景下的效果。项目语言为 Python，当前星标数约 36,957，复刻数约 3,920，日增星标约 84，表明社区关注度持续较高。作为 GitHub 热点 Python 类项目，它适合作为构建企业级知识图谱增强问答、文档理解与智能检索系统的参考实现。模块化设计意味着其检索、图构建、生成等环节可独立替换与扩展，便于二次开发与集成。",
+  "tags": [
+    "GraphRAG",
+    "RAG",
+    "知识图谱",
+    "检索增强生成",
+    "Python",
+    "微软",
+    "开源项目",
+    "LLM应用"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-08T11:14:54+08:00",
+  "language": "Python",
+  "score": 9.0,
+  "metadata": {
+    "author": "microsoft",
+    "stars": 36957,
+    "forks": 3920,
+    "daily_stars": 84,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Python"
+  }
+}

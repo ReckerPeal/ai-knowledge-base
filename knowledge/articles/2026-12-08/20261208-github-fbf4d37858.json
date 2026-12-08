@@ -1,0 +1,34 @@
+{
+  "id": "20261208-github-fbf4d37858",
+  "title": "bettercap/bettercap",
+  "source": "github_trending",
+  "source_url": "https://github.com/bettercap/bettercap",
+  "summary": "bettercap 是一个用 Go 语言编写的多功能网络侦察与中间人攻击（MITM）框架，支持 802.11、BLE、HID、CAN-bus、IPv4 和 IPv6 等多种网络协议，被誉为网络安全的“瑞士军刀”。",
+  "content": "bettercap 是一个开源的网络攻击与侦察框架，主要面向安全研究人员和渗透测试人员。它提供了一套模块化的工具集，能够对 Wi-Fi（802.11）、蓝牙低功耗（BLE）、HID 设备、CAN 总线以及 IPv4/IPv6 网络进行侦察和中间人攻击。该项目在 GitHub 上拥有超过 2 万颗星标，社区活跃，采用 Go 语言开发，具备跨平台、高性能的特点。其功能包括网络扫描、流量嗅探、ARP 欺骗、DNS 欺骗、SSL 剥离等，并支持通过交互式命令行或 Web UI 进行操作。",
+  "tags": [
+    "网络安全",
+    "渗透测试",
+    "MITM",
+    "Go",
+    "网络侦察",
+    "802.11",
+    "BLE",
+    "CAN-bus"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-08T11:15:02+08:00",
+  "language": "Go",
+  "score": 9.2,
+  "metadata": {
+    "author": "bettercap",
+    "stars": 20430,
+    "forks": 1763,
+    "daily_stars": 10,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

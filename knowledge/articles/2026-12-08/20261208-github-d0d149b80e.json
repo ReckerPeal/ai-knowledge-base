@@ -1,0 +1,32 @@
+{
+  "id": "20261208-github-d0d149b80e",
+  "title": "FiloSottile/age",
+  "source": "github_trending",
+  "source_url": "https://github.com/FiloSottile/age",
+  "summary": "FiloSottile/age 是一个简单、现代且安全的加密工具，同时提供 Go 语言库。其特点是使用小型显式密钥、无配置选项，并遵循 UNIX 风格的可组合性。",
+  "content": "age 由 FiloSottile 开发，是一个用 Go 语言编写的加密工具与库。它强调简洁与安全：密钥短小且显式，无需配置文件，支持通过管道与其他 UNIX 工具组合使用。该项目在 GitHub 上拥有约 2.5 万星标和 700 余次 fork，近期每周新增约 275 星，属于 GitHub 热点 Go 项目。其设计目标是为现代加密需求提供易用、可审计的替代方案，适用于文件加密、密钥管理等场景。",
+  "tags": [
+    "加密工具",
+    "Go",
+    "安全",
+    "UNIX 可组合性",
+    "命令行工具",
+    "开源"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-08T11:15:13+08:00",
+  "language": "Go",
+  "score": 9.0,
+  "metadata": {
+    "author": "FiloSottile",
+    "stars": 24843,
+    "forks": 709,
+    "daily_stars": null,
+    "weekly_stars": 275,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

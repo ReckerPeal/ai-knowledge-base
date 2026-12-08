@@ -1,0 +1,33 @@
+{
+  "id": "20261208-github-01e478ba12",
+  "title": "mvanhorn/last30days-skill",
+  "source": "github_trending",
+  "source_url": "https://github.com/mvanhorn/last30days-skill",
+  "summary": "mvanhorn/last30days-skill 是一个基于 Python 的 AI Agent 技能，定位为「排名第一的智能体社交搜索引擎」，可跨 Reddit、X、YouTube、TikTok、Hacker News、Polymarket 等 15+ 来源对任意主题进行调研。仓库热度极高，累计约 8.2 万 Star、7500+ Fork，周增约 3959 Star。",
+  "content": "该仓库以「AI Agent Skill」形态提供社交与舆情研究能力：用户给定任意主题后，Agent 会自动在 Reddit、X、YouTube、TikTok、HN、Polymarket 等 15 个以上平台检索、聚合与归纳信息，适合趋势追踪、市场情绪分析、竞品调研和内容选题等场景。技术栈为 Python，采用技能（skill）式集成方式，便于挂载到支持工具调用的 Agent 框架中。从社区数据看，项目处于高速增长期（周增约 3959 Star，累计约 8.2 万 Star、7532 Fork），说明多源社交搜索这一需求旺盛、生态接受度高。潜在关注点包括：各平台数据获取的合规性与稳定性、API 限流与成本、结果去重与可信度排序，以及多源信息汇总时的偏见与噪声控制。",
+  "tags": [
+    "AI Agent",
+    "社交搜索",
+    "多源聚合",
+    "舆情分析",
+    "Python",
+    "开源项目",
+    "趋势研究"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-08T11:15:05+08:00",
+  "language": "Python",
+  "score": 8.6,
+  "metadata": {
+    "author": "mvanhorn",
+    "stars": 81989,
+    "forks": 7532,
+    "daily_stars": null,
+    "weekly_stars": 3959,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Python"
+  }
+}

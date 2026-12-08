@@ -1,0 +1,33 @@
+{
+  "id": "20261208-github-e451ed8dae",
+  "title": "kubeflow/trainer",
+  "source": "github_trending",
+  "source_url": "https://github.com/kubeflow/trainer",
+  "summary": "Kubeflow Trainer 是一个基于 Kubernetes 的分布式 AI 模型训练与 LLM 微调平台，使用 Go 语言开发，由 Kubeflow 社区维护。该仓库当前获得约 2300 颗星标和 1150 次分叉，周新增星标约 10 颗，属于 Kubernetes 生态中面向机器学习工作负载的基础设施项目。",
+  "content": "Kubeflow Trainer 旨在简化在 Kubernetes 上运行分布式训练任务和大型语言模型（LLM）微调的流程。它提供 Kubernetes 原生 API 和控制器，支持 PyTorch、TensorFlow、XGBoost 等主流训练框架，并集成 MPI、Horovod 等分布式通信方案。项目采用 Go 语言实现核心控制器与调度逻辑，具备声明式配置、任务编排、弹性伸缩和与 Kubeflow 生态（如 Katib、Pipelines）协同的能力。该仓库适合需要在云原生环境中管理大规模训练作业的团队，尤其关注 LLM 微调场景下的资源调度与多节点训练支持。",
+  "tags": [
+    "Kubeflow",
+    "Kubernetes",
+    "分布式训练",
+    "LLM微调",
+    "Go",
+    "机器学习基础设施",
+    "云原生"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-08T11:15:13+08:00",
+  "language": "Go",
+  "score": 8.0,
+  "metadata": {
+    "author": "kubeflow",
+    "stars": 2302,
+    "forks": 1154,
+    "daily_stars": null,
+    "weekly_stars": 10,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

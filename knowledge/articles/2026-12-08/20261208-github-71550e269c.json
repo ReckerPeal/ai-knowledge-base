@@ -1,0 +1,33 @@
+{
+  "id": "20261208-github-71550e269c",
+  "title": "googleapis/mcp-toolbox",
+  "source": "github_trending",
+  "source_url": "https://github.com/googleapis/mcp-toolbox",
+  "summary": "googleapis/mcp-toolbox 是 Google 官方开源、用 Go 编写的数据库 MCP 服务器，为数据库提供 Model Context Protocol 接入能力，当前获得约 1.7 万 Star，属于 GitHub Go 语言热点项目。",
+  "content": "该项目由 googleapis 组织维护，定位为面向数据库的开源 MCP 服务器（MCP Toolbox for Databases）。MCP（Model Context Protocol）用于让 AI 模型或智能体以标准化方式连接外部工具与数据源，因此该工具箱的核心价值在于把各类数据库封装为 MCP 工具，使 LLM 应用能够安全、规范地查询和操作数据库。项目使用 Go 语言实现，具备较好的性能与部署便利性。从社区数据看，仓库已积累 17158 个 Star 和 1842 个 Fork，近一周新增约 147 个 Star，说明项目仍保持一定热度，且背靠 Google 官方生态，可信度与长期维护预期较高。适用场景包括：为 AI Agent 构建数据库访问层、在 MCP 生态中快速接入多种数据库、以及作为企业内部 AI 数据工具网关的基础组件。",
+  "tags": [
+    "MCP",
+    "数据库",
+    "Go",
+    "AI Agent",
+    "Google",
+    "开源工具",
+    "Model Context Protocol"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-08T11:15:13+08:00",
+  "language": "Go",
+  "score": 8.5,
+  "metadata": {
+    "author": "googleapis",
+    "stars": 17158,
+    "forks": 1842,
+    "daily_stars": null,
+    "weekly_stars": 147,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

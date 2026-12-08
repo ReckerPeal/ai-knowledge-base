@@ -1,0 +1,36 @@
+{
+  "id": "20261208-github-b01295803d",
+  "title": "unslothai/unsloth",
+  "source": "github_trending",
+  "source_url": "https://github.com/unslothai/unsloth",
+  "summary": "unslothai/unsloth 是一个提供本地 UI 的 Python 开源项目，用于运行和训练大语言模型及扩散模型，支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等多种模型格式与架构。项目在 GitHub 上热度极高，已获得超过 8.2 万星标，日增约 483 星，属于 GitHub 热点 Python 分类。",
+  "content": "该仓库的核心定位是降低大模型与扩散模型的本地使用门槛：通过图形化界面，用户可以在本地完成模型的推理运行与微调训练，而无需深入命令行或复杂脚本。\n\n在模型兼容性方面，摘要显示其支持 GGUF（常见量化格式）、MLX（苹果芯片优化框架），以及 Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4 等前沿大语言模型，同时覆盖 FLUX 等扩散模型，说明项目同时面向文本生成与图像生成两类工作负载。\n\n从社区数据看，仓库拥有 82,167 星标和 7,869 次 fork，日增星标约 483，表明项目处于快速增长期，受到开发者和研究者的广泛关注。语言为 Python，便于与主流深度学习生态集成。\n\n综合来看，该项目适合希望以低代码方式在本地实验、训练和部署多模态模型的个人开发者、研究团队及教育场景，其高热度也侧面反映了本地化 AI 工具链的旺盛需求。",
+  "tags": [
+    "本地UI",
+    "大语言模型",
+    "扩散模型",
+    "模型训练",
+    "模型推理",
+    "GGUF",
+    "MLX",
+    "Python",
+    "开源工具",
+    "GitHub热点"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-08T11:14:54+08:00",
+  "language": "Python",
+  "score": 9.2,
+  "metadata": {
+    "author": "unslothai",
+    "stars": 82167,
+    "forks": 7869,
+    "daily_stars": 483,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Python"
+  }
+}

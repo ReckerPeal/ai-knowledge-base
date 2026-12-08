@@ -1,0 +1,36 @@
+{
+  "id": "20261208-github-621e4270b6",
+  "title": "netdata/netdata",
+  "source": "github_trending",
+  "source_url": "https://github.com/netdata/netdata",
+  "summary": "Netdata 是一个全栈可观测性平台，覆盖指标、日志、追踪、流量、拓扑、基础设施、APM、NPM、DBM、RUM、合成监控、云监控、AI SRE 等能力，支持 OpenTelemetry、SNMP、NetFlow/IPFIX/sFlow、IPMI、Redfish 等协议，并提供 2000+ 集成。该仓库以 Go 语言实现，在 GitHub 上拥有约 8.2 万星标，属于高热度基础设施监控项目。",
+  "content": "netdata/netdata 定位为“全栈可观测性”平台，其能力范围从传统的指标采集扩展到日志、分布式追踪、网络流量（NetFlow/IPFIX/sFlow）、拓扑发现、基础设施监控、应用性能监控（APM）、网络性能监控（NPM）、数据库监控（DBM）、真实用户监控（RUM）以及合成监控。项目还强调云环境监控、AI SRE 和 OpenTelemetry 支持，并内置 SNMP、IPMI、Redfish 等硬件与网络协议集成，宣称提供 2000+ 集成。\n\n从仓库元数据看，该项目使用 Go 语言开发，累计获得约 81,816 星标和 6,760 次 fork，近期周新增星标约 132，说明社区关注度持续较高。其摘要信息以能力关键词堆叠为主，突出“一站式、全栈、多协议、多集成”的产品特征，适合需要统一可观测性数据采集与关联分析的基础设施、云原生和 SRE 场景。\n\n分析判断：该项目属于成熟度较高、生态集成广泛的开源可观测性工具，适合作为监控与可观测性体系的核心组件候选。但摘要未提供具体架构细节、部署模式、性能基准和许可证信息，实际选型时需进一步核查文档与社区活跃度。",
+  "tags": [
+    "可观测性",
+    "监控",
+    "Go",
+    "APM",
+    "OpenTelemetry",
+    "基础设施监控",
+    "SRE",
+    "网络流量分析",
+    "日志",
+    "分布式追踪"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-08T11:15:13+08:00",
+  "language": "Go",
+  "score": 8.8,
+  "metadata": {
+    "author": "netdata",
+    "stars": 81816,
+    "forks": 6760,
+    "daily_stars": null,
+    "weekly_stars": 132,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}
