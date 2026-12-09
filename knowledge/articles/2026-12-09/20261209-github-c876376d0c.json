@@ -1,0 +1,32 @@
+{
+  "id": "20261209-github-c876376d0c",
+  "title": "k3s-io/k3s",
+  "source": "github_trending",
+  "source_url": "https://github.com/k3s-io/k3s",
+  "summary": "k3s 是 Rancher 推出的轻量级 Kubernetes 发行版，使用 Go 语言开发，在 GitHub 上拥有约 3.5 万星标，近期日增约 26 星，热度稳定。",
+  "content": "k3s 是一个轻量级 Kubernetes 发行版，由 Rancher 团队（现属 SUSE）主导开发，使用 Go 语言编写。它通过打包为单一二进制文件、减少外部依赖、内置常用组件等方式，显著降低了 Kubernetes 的安装与运行门槛，适用于边缘计算、IoT、CI/CD 和资源受限环境。仓库当前星标数约 34,726，fork 数约 2,807，日增星约 26，周增星约 144，表明项目仍保持较高关注度。作为 CNCF 沙箱项目，k3s 在轻量级 K8s 领域具有代表性，适合需要简化集群部署与运维的团队评估采用。",
+  "tags": [
+    "Kubernetes",
+    "轻量级",
+    "容器编排",
+    "边缘计算",
+    "Go",
+    "CNCF"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-09T08:24:53+08:00",
+  "language": "Go",
+  "score": 8.5,
+  "metadata": {
+    "author": "k3s-io",
+    "stars": 34726,
+    "forks": 2807,
+    "daily_stars": 26,
+    "weekly_stars": 144,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "20261209-github-3f623b5a83",
+  "title": "mikefarah/yq",
+  "source": "github_trending",
+  "source_url": "https://github.com/mikefarah/yq",
+  "summary": "mikefarah/yq 是一个用 Go 编写的便携式命令行处理器，支持 YAML、JSON、XML、CSV、TOML、HCL 和 properties 等多种数据格式的解析与转换，在 GitHub 上拥有约 1.65 万星标，属于热门的 Go 语言工具项目。",
+  "content": "yq 由 mikefarah 开发，定位为轻量、可移植的命令行数据处理器，核心能力是统一处理 YAML、JSON、XML、CSV、TOML、HCL 和 properties 等格式。它采用 Go 语言实现，便于跨平台分发和单文件部署。项目当前获得约 16,500 星标和 1,786 次 fork，日增星约 19，说明社区关注度持续稳定。作为 GitHub 热点中的 Go 项目，yq 适合在脚本、CI/CD 和配置管理场景中替代或补充 jq 等工具，完成多格式数据的查询、过滤与格式转换。",
+  "tags": [
+    "Go",
+    "命令行工具",
+    "YAML",
+    "JSON",
+    "数据格式转换",
+    "配置管理",
+    "GitHub 热点"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-09T08:24:53+08:00",
+  "language": "Go",
+  "score": 8.5,
+  "metadata": {
+    "author": "mikefarah",
+    "stars": 16500,
+    "forks": 1786,
+    "daily_stars": 19,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

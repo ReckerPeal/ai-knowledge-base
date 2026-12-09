@@ -1,0 +1,34 @@
+{
+  "id": "20261209-github-63f20f4d83",
+  "title": "istio/istio",
+  "source": "github_trending",
+  "source_url": "https://github.com/istio/istio",
+  "summary": "Istio 是开源服务网格平台，提供连接、安全、控制和观测微服务的能力，使用 Go 语言开发，在 GitHub 上拥有约 3.86 万星标。",
+  "content": "Istio 是由 Google、IBM 等联合发起的开源服务网格（Service Mesh）项目，核心定位是“连接、保护、控制和观测服务”。它通过在应用旁路部署 Envoy 代理（sidecar）实现流量管理、mTLS 加密、策略控制与遥测采集，对业务代码零侵入。主要能力包括：流量路由与灰度发布、故障注入与超时重试、服务间身份认证与授权、可观测性（指标、日志、分布式追踪）。项目使用 Go 语言编写，当前星标约 38,572，fork 约 8,478，近期日增约 6 星、周增约 28 星，属于成熟且持续维护的云原生基础设施项目。适合 Kubernetes 环境下的微服务治理场景，学习曲线较陡，建议结合官方文档与渐进式部署实践。",
+  "tags": [
+    "服务网格",
+    "Istio",
+    "Go",
+    "云原生",
+    "Kubernetes",
+    "微服务",
+    "流量管理",
+    "可观测性"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-09T08:24:53+08:00",
+  "language": "Go",
+  "score": 9.0,
+  "metadata": {
+    "author": "istio",
+    "stars": 38572,
+    "forks": 8478,
+    "daily_stars": 6,
+    "weekly_stars": 28,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

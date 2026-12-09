@@ -1,0 +1,33 @@
+{
+  "id": "20261209-github-687ce576e9",
+  "title": "BurntSushi/ripgrep",
+  "source": "github_trending",
+  "source_url": "https://github.com/BurntSushi/ripgrep",
+  "summary": "ripgrep 是一个用 Rust 编写的递归正则搜索工具，在遍历目录时自动遵循 .gitignore 规则，兼顾速度与易用性。",
+  "content": "ripgrep（命令 rg）是 BurntSushi 开发的高性能命令行搜索工具，核心功能是递归地在目录中搜索正则表达式匹配项，并默认尊重 .gitignore、.ignore 等忽略文件，避免搜索无关文件。它基于 Rust 的 regex 引擎和并行目录遍历实现，在大型代码库中速度显著优于 grep 等传统工具。该项目在 GitHub 上拥有约 7.1 万星标，每日新增约 68 星，是 Rust 生态中广受欢迎的基础工具之一，适用于代码检索、日志过滤和日常文本搜索场景。",
+  "tags": [
+    "ripgrep",
+    "Rust",
+    "命令行工具",
+    "正则搜索",
+    "gitignore",
+    "代码搜索",
+    "开源"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-09T08:24:52+08:00",
+  "language": "Rust",
+  "score": 9.5,
+  "metadata": {
+    "author": "BurntSushi",
+    "stars": 70971,
+    "forks": 3430,
+    "daily_stars": 68,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Rust"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "20261209-github-77921b76e0",
+  "title": "actions/setup-node",
+  "source": "github_trending",
+  "source_url": "https://github.com/actions/setup-node",
+  "summary": "actions/setup-node 是 GitHub 官方提供的 GitHub Actions 官方 Action，用于在 CI/CD 工作流中安装并配置指定版本的 Node.js，支持版本号、语义化版本范围、缓存依赖等能力，是 Node.js 项目自动化构建与测试的基础设施组件。",
+  "content": "该仓库由 GitHub 官方 actions 组织维护，使用 TypeScript 编写，核心功能是在 GitHub Actions 工作流中快速设置 Node.js 环境。用户可通过 with.node-version 指定精确版本或版本范围，并可选用 cache 参数缓存 npm/yarn/pnpm 依赖以加速流水线。项目拥有约 5039 星标和 1735 次 fork，生态采用度极高，是 Node.js 项目 CI 的标准前置步骤。其价值在于降低环境配置成本、保证构建可复现性，并随 Node.js 版本发布持续更新。适合所有使用 GitHub Actions 的 JavaScript/TypeScript 项目集成。",
+  "tags": [
+    "GitHub Actions",
+    "Node.js",
+    "CI/CD",
+    "TypeScript",
+    "官方Action",
+    "自动化构建"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-09T08:24:50+08:00",
+  "language": "TypeScript",
+  "score": 8.5,
+  "metadata": {
+    "author": "actions",
+    "stars": 5039,
+    "forks": 1735,
+    "daily_stars": 0,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · TypeScript"
+  }
+}

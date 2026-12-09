@@ -1,0 +1,32 @@
+{
+  "id": "20261209-github-0bfe06accf",
+  "title": "charmbracelet/glow",
+  "source": "github_trending",
+  "source_url": "https://github.com/charmbracelet/glow",
+  "summary": "charmbracelet/glow 是一个用 Go 编写的命令行 Markdown 渲染工具，能在终端中美观地展示 Markdown 文件，支持语法高亮、分页浏览和主题定制，拥有 2.8 万+ Star，是终端场景下阅读 Markdown 的流行选择。",
+  "content": "glow 由 charmbracelet 团队开发，核心功能是在 CLI 中渲染 Markdown 并呈现精美样式。它支持本地文件、标准输入和远程 URL 的 Markdown 内容，提供交互式 TUI 浏览、分页器输出、自定义主题和语法高亮，适合开发者快速预览 README、笔记和文档。项目采用 Go 语言实现，单二进制分发，安装便捷，跨平台支持良好。凭借 28k+ Star 和活跃的社区维护，glow 已成为终端 Markdown 渲染领域的代表性工具，体现了 charmbracelet 在终端 UI 和开发者体验方面的设计能力。",
+  "tags": [
+    "Go",
+    "CLI",
+    "Markdown",
+    "终端渲染",
+    "开发者工具",
+    "TUI"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-09T08:25:03+08:00",
+  "language": "Go",
+  "score": 8.5,
+  "metadata": {
+    "author": "charmbracelet",
+    "stars": 28433,
+    "forks": 855,
+    "daily_stars": null,
+    "weekly_stars": 172,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

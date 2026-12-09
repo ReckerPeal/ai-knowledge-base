@@ -1,0 +1,33 @@
+{
+  "id": "20261209-github-4747a804fd",
+  "title": "stablyai/orca",
+  "source": "github_trending",
+  "source_url": "https://github.com/stablyai/orca",
+  "summary": "Orca 是 stablyai 开源的 TypeScript 项目，支持用户使用自有订阅批量运行多种 AI 编码机器人（如 Claude Code、Grok、Agy、Codex），并提供桌面端、移动端与远程运行时三种部署形态。",
+  "content": "Orca 的核心定位是“AI 机器人舰队管理器”：用户无需额外购买 API 额度，而是复用自己已有的订阅（例如 Claude Code、Grok、Agy、Codex 等）来批量调度多个编码智能体。项目以 TypeScript 实现，覆盖桌面端、移动端和远程运行时，意味着可以在本地开发机、手机或云端统一管理机器人集群。仓库热度极高，累计约 16.6 万 stars、1.07 万 forks，近一周新增约 1.7 万 stars，属于 GitHub 热点中的头部项目。其价值在于降低多智能体并行使用的门槛，适合需要同时运行多个编码助手、进行任务分发与集中监控的开发者与团队。",
+  "tags": [
+    "TypeScript",
+    "AI 编码智能体",
+    "多机器人调度",
+    "Claude Code",
+    "Codex",
+    "跨平台",
+    "开源工具"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-09T08:24:58+08:00",
+  "language": "TypeScript",
+  "score": 8.5,
+  "metadata": {
+    "author": "stablyai",
+    "stars": 166416,
+    "forks": 10700,
+    "daily_stars": null,
+    "weekly_stars": 17137,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · TypeScript"
+  }
+}

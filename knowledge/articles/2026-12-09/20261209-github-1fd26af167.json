@@ -1,0 +1,32 @@
+{
+  "id": "20261209-github-1fd26af167",
+  "title": "cockroachdb/cockroach",
+  "source": "github_trending",
+  "source_url": "https://github.com/cockroachdb/cockroach",
+  "summary": "CockroachDB 是一个云原生分布式 SQL 数据库，主打高可用性、弹性扩展和数据放置控制，由 cockroachdb 组织使用 Go 语言开发，在 GitHub 上拥有约 3.27 万星标和 4188 个复刻。",
+  "content": "CockroachDB 定位为云原生分布式 SQL 数据库，核心设计目标包括高可用、轻松扩展以及对数据放置位置的控制。项目采用 Go 语言实现，在 GitHub 上累计获得 32670 个星标和 4188 个复刻，近期周新增星标约 31 个，属于 GitHub 热点中的 Go 语言项目。其分布式架构适合需要强一致性与容灾能力的在线事务处理场景，云原生特性使其便于在容器化与多云环境中部署运维。",
+  "tags": [
+    "分布式数据库",
+    "SQL",
+    "云原生",
+    "高可用",
+    "Go",
+    "CockroachDB"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-09T08:25:03+08:00",
+  "language": "Go",
+  "score": 9.0,
+  "metadata": {
+    "author": "cockroachdb",
+    "stars": 32670,
+    "forks": 4188,
+    "daily_stars": null,
+    "weekly_stars": 31,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

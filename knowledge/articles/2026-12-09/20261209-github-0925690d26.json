@@ -1,0 +1,36 @@
+{
+  "id": "20261209-github-0925690d26",
+  "title": "logto-io/logto",
+  "source": "github_trending",
+  "source_url": "https://github.com/logto-io/logto",
+  "summary": "Logto 是一个面向 SaaS 与 AI 应用的开源认证与授权基础设施，基于 OIDC 和 OAuth 2.1 构建，支持多租户、SSO 与 RBAC，使用 TypeScript 开发，在 GitHub 上拥有约 1.5 万星标。",
+  "content": "Logto 定位为 SaaS 和 AI 应用提供开箱即用的身份认证与授权基础设施。其技术核心基于 OIDC 与 OAuth 2.1 标准协议，并在此基础上提供多租户隔离、单点登录（SSO）以及基于角色的访问控制（RBAC）等企业级能力，帮助开发者快速集成登录、权限管理和组织架构等功能，减少自研认证系统的成本与安全风险。项目使用 TypeScript 编写，适合与主流前端和后端技术栈集成。从社区数据看，仓库累计获得约 15039 个星标和 1233 次 fork，近期日增星标约 2 个，属于 TypeScript 生态中关注度较高的认证类开源项目，适合需要多租户与细粒度权限控制的 SaaS 产品及 AI 应用参考或直接采用。",
+  "tags": [
+    "认证授权",
+    "OIDC",
+    "OAuth 2.1",
+    "多租户",
+    "SSO",
+    "RBAC",
+    "TypeScript",
+    "SaaS",
+    "AI 应用",
+    "开源"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-09T08:24:50+08:00",
+  "language": "TypeScript",
+  "score": 8.5,
+  "metadata": {
+    "author": "logto-io",
+    "stars": 15039,
+    "forks": 1233,
+    "daily_stars": 2,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · TypeScript"
+  }
+}

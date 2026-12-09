@@ -1,0 +1,32 @@
+{
+  "id": "20261209-github-cb25ea6133",
+  "title": "hyperium/hyper",
+  "source": "github_trending",
+  "source_url": "https://github.com/hyperium/hyper",
+  "summary": "hyper 是 Rust 生态中核心的 HTTP 库，提供底层 HTTP/1 和 HTTP/2 协议实现，被广泛用作构建高性能 Web 服务与客户端的基础组件。",
+  "content": "hyper 是 Rust 语言中一个成熟且广泛使用的 HTTP 库，专注于提供高效、可靠的 HTTP/1 和 HTTP/2 协议实现。它采用异步 I/O 模型，支持服务端与客户端开发，并作为许多上层框架（如 Axum、Warp）的底层依赖。该仓库拥有约 1.66 万星标和 1871 个 fork，日增约 22 星，社区活跃度高，是 Rust 网络编程领域的关键基础设施项目。",
+  "tags": [
+    "Rust",
+    "HTTP",
+    "网络库",
+    "异步",
+    "Web 开发",
+    "开源"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-09T08:24:52+08:00",
+  "language": "Rust",
+  "score": 9.0,
+  "metadata": {
+    "author": "hyperium",
+    "stars": 16615,
+    "forks": 1871,
+    "daily_stars": 22,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Rust"
+  }
+}

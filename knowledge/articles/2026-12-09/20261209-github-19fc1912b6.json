@@ -1,0 +1,33 @@
+{
+  "id": "20261209-github-19fc1912b6",
+  "title": "microsoft/TypeScript",
+  "source": "github_trending",
+  "source_url": "https://github.com/microsoft/TypeScript",
+  "summary": "微软开源的 TypeScript 是 JavaScript 的超集，可编译为干净、可读的 JavaScript 代码，为大型前端与 Node.js 项目提供静态类型检查。仓库累计获得约 11.2 万 Star、1.45 万 Fork，周新增约 117 Star，属于长期高热度的基础工具类项目。",
+  "content": "TypeScript 由微软主导开发，核心定位是在 JavaScript 之上增加可选的静态类型系统，并通过编译器将带类型的源码转换为标准 JavaScript 输出，从而兼容所有现有 JS 运行环境与生态。其价值主要体现在：1）类型检查可在编译期发现大量潜在错误，提升大型项目的可维护性；2）类型声明同时充当接口文档，改善团队协作与 IDE 智能提示体验；3）渐进式采用策略允许存量 JS 项目逐步迁移，降低接入成本。从仓库数据看，11.2 万 Star 与 1.45 万 Fork 说明其社区基础极为庞大，周增约 117 Star 表明热度稳定而非短期爆发，适合作为长期技术选型。需要注意的是，摘要中标注语言为 Go，与 TypeScript 项目本身以 TypeScript/JavaScript 为主的技术栈不符，可能是数据采集或分类口径问题，分析时应以项目实际内容为准。总体而言，该项目适合前端工程化、Node.js 后端、跨端应用及需要强类型约束的中大型团队采用。",
+  "tags": [
+    "TypeScript",
+    "JavaScript",
+    "静态类型",
+    "编译器",
+    "前端工程化",
+    "微软",
+    "编程语言"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-09T08:25:03+08:00",
+  "language": "TypeScript",
+  "score": 9.5,
+  "metadata": {
+    "author": "microsoft",
+    "stars": 112040,
+    "forks": 14536,
+    "daily_stars": null,
+    "weekly_stars": 117,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}
