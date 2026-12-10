@@ -1,0 +1,36 @@
+{
+  "id": "20261210-github-c289dc3d99",
+  "title": "ruvnet/ruflo",
+  "source": "github_trending",
+  "source_url": "https://github.com/ruvnet/ruflo",
+  "summary": "ruvnet/ruflo 是一个用 TypeScript 编写的多智能体编排框架，支持部署多玩家智能体集群、协调自主工作流并构建对话式 AI 系统，具备自适应记忆、自学习智能、联邦协作、向量 RAG 集成以及对 Claude Code、Codex、Hermes 等多种 AI 编码工具的原生集成能力。",
+  "content": "ruvnet/ruflo 定位为“原始智能体运行框架（agent harness）”，核心目标是让开发者能够部署和协调多个智能体组成的集群（swarm），以完成复杂的自主工作流。其主要特性包括：1）多玩家智能体集群部署，支持多个智能体并行协作；2）自主工作流协调，可编排长链路任务；3）对话式 AI 系统构建；4）自适应记忆机制，使智能体能够根据上下文动态调整记忆内容；5）自学习智能，支持智能体在运行中持续优化行为；6）联邦能力，支持跨实例或跨组织的智能体协作；7）向量 RAG 集成，便于接入外部知识库进行检索增强生成；8）原生集成 Claude Code、Codex、Hermes 等多种 AI 编码工具，降低与现有开发环境的对接成本。该仓库使用 TypeScript 开发，在 GitHub 上拥有约 8.4 万星标和近 1 万次 fork，日增星标约 465，属于 TypeScript 类别的 GitHub 热点项目，社区关注度较高。",
+  "tags": [
+    "多智能体",
+    "智能体编排",
+    "TypeScript",
+    "RAG",
+    "对话式AI",
+    "自主工作流",
+    "联邦学习",
+    "Claude Code",
+    "Codex",
+    "GitHub热点"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-10T12:46:20+08:00",
+  "language": "TypeScript",
+  "score": 8.5,
+  "metadata": {
+    "author": "ruvnet",
+    "stars": 83876,
+    "forks": 9890,
+    "daily_stars": 465,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · TypeScript"
+  }
+}

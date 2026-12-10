@@ -1,0 +1,33 @@
+{
+  "id": "20261210-github-7123499f88",
+  "title": "grafana/loki",
+  "source": "github_trending",
+  "source_url": "https://github.com/grafana/loki",
+  "summary": "Grafana Loki 是一个受 Prometheus 启发的日志聚合系统，采用 Go 语言开发，在 GitHub 上拥有近 3 万星标，日增约 182 星，热度较高。",
+  "content": "Grafana Loki 由 Grafana 实验室开源，定位为“日志领域的 Prometheus”。它采用与 Prometheus 类似的标签索引机制，但仅对日志的元数据进行索引，而非全文索引，从而大幅降低存储成本和运维复杂度。Loki 支持与 Prometheus 兼容的标签查询语言 LogQL，并可与 Grafana 无缝集成进行可视化。该项目使用 Go 语言编写，具备高可扩展性和云原生特性，适合 Kubernetes 等动态环境下的日志收集与查询。当前仓库星标数约 29632，复刻数 4270，日增星标 182，表明社区关注度持续上升。",
+  "tags": [
+    "日志聚合",
+    "可观测性",
+    "Prometheus",
+    "Grafana",
+    "Go",
+    "云原生",
+    "LogQL"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-10T12:46:25+08:00",
+  "language": "Go",
+  "score": 9.2,
+  "metadata": {
+    "author": "grafana",
+    "stars": 29632,
+    "forks": 4270,
+    "daily_stars": 182,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

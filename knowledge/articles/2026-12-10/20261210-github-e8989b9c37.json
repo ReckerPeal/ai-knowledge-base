@@ -1,0 +1,36 @@
+{
+  "id": "20261210-github-e8989b9c37",
+  "title": "maximhq/bifrost",
+  "source": "github_trending",
+  "source_url": "https://github.com/maximhq/bifrost",
+  "summary": "Bifrost 是 MaximHQ 开源的高性能 AI 网关，统一提供 LLM 网关、MCP 网关与 Agent 网关能力，通过一个 OpenAI 兼容 API 接入 10,000+ 模型，并内置故障转移、负载均衡、语义缓存、虚拟密钥、预算控制与 MCP Code Mode；兼容任意 SDK 或 Agent，在 5k RPS 下额外开销低于 200µs。",
+  "content": "Bifrost 是一个用 Go 编写的高性能 AI 网关项目，定位为 LLM 网关、MCP 网关和 Agent 网关三合一。其核心价值在于用单一 OpenAI 兼容 API 统一访问 10,000+ 模型，降低多模型接入与切换成本。功能层面提供故障转移、负载均衡、语义缓存、虚拟密钥、预算控制以及 MCP Code Mode，覆盖生产环境常见的可靠性、成本与权限治理需求。性能方面，官方称在 5k RPS 下仅增加不到 200µs 开销，适合对延迟敏感的高并发场景。项目兼容任意 SDK 或 Agent，接入门槛低。仓库当前约 1.03 万 stars、1741 forks，日增约 18 stars，属于 GitHub Go 语言热点项目，具备较好的社区关注度与工程实用性。",
+  "tags": [
+    "AI 网关",
+    "LLM 网关",
+    "MCP",
+    "Agent",
+    "Go",
+    "OpenAI 兼容",
+    "负载均衡",
+    "语义缓存",
+    "故障转移",
+    "高性能"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-10T12:46:25+08:00",
+  "language": "Go",
+  "score": 8.5,
+  "metadata": {
+    "author": "maximhq",
+    "stars": 10325,
+    "forks": 1741,
+    "daily_stars": 18,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

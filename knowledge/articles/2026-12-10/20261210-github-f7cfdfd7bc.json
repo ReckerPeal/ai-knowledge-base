@@ -1,0 +1,34 @@
+{
+  "id": "20261210-github-f7cfdfd7bc",
+  "title": "alibaba/open-code-review",
+  "source": "github_trending",
+  "source_url": "https://github.com/alibaba/open-code-review",
+  "summary": "阿里巴巴开源的企业级代码审查工具，采用确定性流水线加 LLM Agent 的混合架构，支持行级精确评论，内置多语言安全规则集（NPE、线程安全、XSS、SQL 注入），兼容 OpenAI 与 Anthropic，已在阿里大规模验证。",
+  "content": "该仓库为阿里巴巴开源的代码审查工具，主打安全、快速、高效且经过阿里内部大规模实战检验。其核心创新在于混合架构：将确定性的静态分析流水线与 LLM Agent 相结合，既能保证规则检查的稳定性和可解释性，又能利用大模型进行语义级审查。工具支持精确到行级的评论输出，便于开发者定位问题；内置多语言规则集，覆盖空指针异常（NPE）、线程安全、XSS、SQL 注入等常见安全与质量缺陷。同时兼容 OpenAI 和 Anthropic 的模型接口，便于企业灵活接入现有 LLM 服务。项目使用 Go 语言开发，当前获得约 5.9 万星标、4671 次 fork，日增星约 156，热度较高，适合需要自动化代码审查与安全左移的研发团队。",
+  "tags": [
+    "代码审查",
+    "LLM Agent",
+    "静态分析",
+    "安全扫描",
+    "Go",
+    "阿里巴巴",
+    "开源工具",
+    "DevSecOps"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-10T12:46:25+08:00",
+  "language": "Go",
+  "score": 9.2,
+  "metadata": {
+    "author": "alibaba",
+    "stars": 59114,
+    "forks": 4671,
+    "daily_stars": 156,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

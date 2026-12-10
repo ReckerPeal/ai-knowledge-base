@@ -1,0 +1,32 @@
+{
+  "id": "20261210-github-65e32dabe8",
+  "title": "vllm-project/vllm",
+  "source": "github_trending",
+  "source_url": "https://github.com/vllm-project/vllm",
+  "summary": "vLLM 是一个面向大语言模型的高吞吐、内存高效的推理与服务引擎，由 vllm-project 维护，采用 Python 编写，在 GitHub 上拥有近 10 万星标，是当前 LLM 推理部署领域的热门开源项目。",
+  "content": "vLLM 的核心价值在于解决大语言模型推理过程中的吞吐量与显存效率问题。它通过创新的内存管理技术（如 PagedAttention）显著降低显存碎片，支持连续批处理（continuous batching），从而在相同硬件上实现更高的并发请求处理能力。该项目提供兼容 OpenAI API 的服务器接口，便于快速集成到现有应用；同时支持多种主流模型架构与量化方案，适用于生产环境的模型服务部署。其活跃的社区和持续的高星标增长表明它在 LLM 推理基础设施领域具有广泛认可度。",
+  "tags": [
+    "LLM推理",
+    "模型服务",
+    "高吞吐",
+    "内存优化",
+    "Python",
+    "开源项目"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-10T12:46:17+08:00",
+  "language": "Python",
+  "score": 9.2,
+  "metadata": {
+    "author": "vllm-project",
+    "stars": 98576,
+    "forks": 25975,
+    "daily_stars": 88,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Python"
+  }
+}

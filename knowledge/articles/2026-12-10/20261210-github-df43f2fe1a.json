@@ -1,0 +1,33 @@
+{
+  "id": "20261210-github-df43f2fe1a",
+  "title": "macro-inc/macro",
+  "source": "github_trending",
+  "source_url": "https://github.com/macro-inc/macro",
+  "summary": "Macro 是 Macro Inc. 推出的团队统一工作空间，将邮件、聊天、文档、任务、AI 代理、通话和 CRM 整合于一体，并通过 @ 链接与共享 AI 记忆实现跨模块互联。项目以 Rust 语言开发，在 GitHub 上获得约 6932 星标和 680 次复刻，周增约 220 星，属于 GitHub 热点 Rust 分类。",
+  "content": "Macro 定位为面向团队的一体化协作平台，核心特点是将日常办公中分散的多种工具——电子邮件、即时聊天、文档编辑、任务管理、AI 代理、语音通话以及客户关系管理（CRM）——统一到单一工作空间中。其关键差异化在于“@ 链接”机制和“共享 AI 记忆”：不同模块之间可以通过 @ 提及建立关联，而共享的 AI 记忆层让 AI 代理能够跨邮件、聊天、文档等上下文理解团队信息，从而提供更连贯的智能辅助。\n\n从技术角度看，项目使用 Rust 语言构建，这通常意味着对性能、内存安全和并发处理有较高要求，适合需要处理大量实时协作与数据同步的场景。仓库当前约有 6932 个星标、680 个复刻，周新增约 220 星，表明社区关注度较高且处于活跃增长阶段。来源为 GitHub Trending 的 Rust 热点分类，采集时间为 2026 年 12 月 10 日。\n\n综合来看，Macro 试图解决团队工具碎片化与 AI 上下文割裂的问题，通过统一工作空间和共享记忆提升协作效率。其 Rust 技术栈和 AI 原生设计是主要亮点，但作为较新的项目，生态成熟度和实际落地效果仍需观察。",
+  "tags": [
+    "Rust",
+    "团队协作",
+    "统一工作空间",
+    "AI 代理",
+    "共享记忆",
+    "CRM",
+    "GitHub 热点"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-10T12:46:32+08:00",
+  "language": "Rust",
+  "score": 8.0,
+  "metadata": {
+    "author": "macro-inc",
+    "stars": 6932,
+    "forks": 680,
+    "daily_stars": null,
+    "weekly_stars": 220,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Rust"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "20261210-github-6af93ea43b",
+  "title": "ollama/ollama",
+  "source": "github_trending",
+  "source_url": "https://github.com/ollama/ollama",
+  "summary": "Ollama 是一个用 Go 语言开发的开源项目，旨在让用户轻松在本地运行和管理多种大型语言模型，如 Inkling、Kimi、GLM、MiniMax、DeepSeek、gpt-oss、Qwen、Gemma 等。该项目在 GitHub 上拥有近 19 万星标，周增星约 1040，是当前最热门的本地 LLM 运行工具之一。",
+  "content": "Ollama 提供简洁的命令行接口和 API，支持一键下载、运行和交互各类开源模型，极大降低了本地部署 LLM 的门槛。其核心优势包括：跨平台支持（macOS、Linux、Windows）、模型库丰富、自动处理依赖和硬件加速（如 GPU 推理），并兼容 OpenAI API 规范。该项目采用 Go 语言编写，性能高效且易于分发。凭借极高的社区活跃度和持续更新，Ollama 已成为开发者、研究者和 AI 爱好者在本地实验和部署大模型的首选工具之一。",
+  "tags": [
+    "Ollama",
+    "本地LLM",
+    "Go",
+    "开源",
+    "模型运行",
+    "AI工具",
+    "GitHub热点"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-10T12:46:35+08:00",
+  "language": "Go",
+  "score": 9.5,
+  "metadata": {
+    "author": "ollama",
+    "stars": 189779,
+    "forks": 19497,
+    "daily_stars": null,
+    "weekly_stars": 1040,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

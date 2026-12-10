@@ -1,0 +1,32 @@
+{
+  "id": "20261210-github-338c5bbdf5",
+  "title": "helm/helm",
+  "source": "github_trending",
+  "source_url": "https://github.com/helm/helm",
+  "summary": "Helm 是 Kubernetes 的包管理器，使用 Go 语言开发，在 GitHub 上拥有超过 3 万星标，是云原生生态中的核心工具。",
+  "content": "Helm 作为 Kubernetes 的包管理器，通过 Chart 机制简化了应用的定义、安装和升级流程，是云原生计算基金会（CNCF）的毕业项目。该仓库使用 Go 语言实现，当前星标数达 30822，复刻数 7998，日增星标 151，周增 289，显示出持续活跃的社区关注度。Helm 提供了模板化部署、版本管理、依赖管理等功能，极大提升了 Kubernetes 应用的交付效率，被广泛应用于生产环境。其生态包含丰富的官方和社区 Chart 仓库，并与 CI/CD 工具链深度集成。",
+  "tags": [
+    "Kubernetes",
+    "包管理器",
+    "Go",
+    "云原生",
+    "CNCF",
+    "DevOps"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-10T12:46:25+08:00",
+  "language": "Go",
+  "score": 9.5,
+  "metadata": {
+    "author": "helm",
+    "stars": 30822,
+    "forks": 7998,
+    "daily_stars": 151,
+    "weekly_stars": 289,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "20261210-github-c43f2ce999",
+  "title": "udaysharmadev/Gravitas",
+  "source": "github_trending",
+  "source_url": "https://github.com/udaysharmadev/Gravitas",
+  "summary": "Gravitas 是一个 Python 工具，旨在让 Gemini 模型模仿 Claude 模型的编码行为，强制其在编辑前检查文件、规划变更、测试工作，并为每个“完成”提供实际证据。",
+  "content": "Gravitas 是一个开源项目，通过强制 Gemini 模型遵循更严谨的编码流程来提升其代码生成质量。具体而言，它要求模型在修改代码前先检查相关文件，制定变更计划，对所做修改进行测试，并且为每个声称“完成”的任务提供实际证据（如测试结果或日志）。该项目在 GitHub 上获得 1213 个星标和 102 个复刻，近期每周新增 153 个星标，属于 Python 热点项目。",
+  "tags": [
+    "Gemini",
+    "Claude",
+    "代码生成",
+    "AI 编码助手",
+    "Python",
+    "GitHub 热点"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-10T12:46:27+08:00",
+  "language": "Python",
+  "score": 8.0,
+  "metadata": {
+    "author": "udaysharmadev",
+    "stars": 1213,
+    "forks": 102,
+    "daily_stars": null,
+    "weekly_stars": 153,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Python"
+  }
+}

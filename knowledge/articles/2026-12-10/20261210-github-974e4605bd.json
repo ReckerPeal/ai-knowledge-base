@@ -1,0 +1,34 @@
+{
+  "id": "20261210-github-974e4605bd",
+  "title": "aimod-cc/Agent2API",
+  "source": "github_trending",
+  "source_url": "https://github.com/aimod-cc/Agent2API",
+  "summary": "Agent2API 是一个用 Rust 编写的本地 AI 路由网关，通过接管 Agent 客户端登录态，让用户用一个 base_url 即可调用 50+ 家 AI 模型额度，并统一提供 OpenAI、Anthropic 和生图接口，同时集成多账号选路、签到、余额与请求报表管理。",
+  "content": "该项目定位为本地 AI 路由网关与 Agent 客户端接管工具，核心能力是复用各家 AI 客户端已有的登录态，从而在不额外申请 API Key 的情况下调用 50 多家模型服务。它对外提供统一的 OpenAI、Anthropic 和图像生成接口，用户只需配置一个 base_url 即可切换和调用不同后端。功能上还包含多账号路由选择、自动签到、余额查询以及请求报表统计，形成一体化的额度管理方案。技术栈为 Rust，当前在 GitHub 上获得约 3540 星和 971 次 fork，周新增星标约 497，属于近期较受关注的 Rust 热点项目。",
+  "tags": [
+    "AI 路由网关",
+    "Rust",
+    "OpenAI API",
+    "Anthropic API",
+    "多账号管理",
+    "客户端接管",
+    "模型聚合",
+    "GitHub 热点"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-10T12:46:32+08:00",
+  "language": "Rust",
+  "score": 8.2,
+  "metadata": {
+    "author": "aimod-cc",
+    "stars": 3540,
+    "forks": 971,
+    "daily_stars": null,
+    "weekly_stars": 497,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Rust"
+  }
+}

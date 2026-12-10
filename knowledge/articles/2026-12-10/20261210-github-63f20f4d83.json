@@ -1,0 +1,35 @@
+{
+  "id": "20261210-github-63f20f4d83",
+  "title": "istio/istio",
+  "source": "github_trending",
+  "source_url": "https://github.com/istio/istio",
+  "summary": "Istio 是一个开源服务网格平台，提供连接、安全、控制和观测微服务的能力，使用 Go 语言开发，在 GitHub 上拥有约 3.8 万星标。",
+  "content": "Istio 是 CNCF 旗下的主流服务网格项目，核心功能包括：服务间连接与流量管理（如路由、负载均衡、熔断）、零信任安全（mTLS 加密、细粒度访问控制）、策略控制以及可观测性（指标、日志、分布式追踪）。它通过 sidecar 代理或 ambient 模式透明地接管服务通信，适用于 Kubernetes 等云原生环境。仓库语言为 Go，星标数约 38572，fork 数约 8478，近期周新增星标约 33，表明项目成熟且社区活跃度稳定。",
+  "tags": [
+    "服务网格",
+    "Istio",
+    "微服务",
+    "云原生",
+    "Go",
+    "Kubernetes",
+    "流量管理",
+    "安全",
+    "可观测性"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-10T12:46:35+08:00",
+  "language": "Go",
+  "score": 9.0,
+  "metadata": {
+    "author": "istio",
+    "stars": 38572,
+    "forks": 8478,
+    "daily_stars": null,
+    "weekly_stars": 33,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

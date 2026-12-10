@@ -1,0 +1,33 @@
+{
+  "id": "20261210-github-52adf762d4",
+  "title": "google-labs-code/stitch-skills",
+  "source": "github_trending",
+  "source_url": "https://github.com/google-labs-code/stitch-skills",
+  "summary": "google-labs-code/stitch-skills 是 Google Labs 推出的 Agent Skills 技能库，专为 Stitch MCP 服务器设计，遵循 Agent Skills 开放标准，可与 Antigravity、Gemini CLI、Claude Code、Cursor 等编码智能体兼容，目前获得约 1.76 万星标。",
+  "content": "该仓库由 google-labs-code 维护，定位为面向编码智能体的可复用技能集合。每个技能均遵循 Agent Skills 开放标准，并通过 Stitch MCP 服务器与智能体交互，从而在 Antigravity、Gemini CLI、Claude Code、Cursor 等主流编码工具之间保持兼容性。项目使用 TypeScript 实现，属于 GitHub 热点中的 TypeScript 类别。截至采集时，仓库累计约 17,602 个星标和 1,816 个 fork，近一周新增约 1,984 个星标，显示出较高的社区关注度。其核心价值在于以标准化方式封装智能体技能，降低跨工具适配成本，便于开发者复用和扩展。",
+  "tags": [
+    "Agent Skills",
+    "MCP",
+    "TypeScript",
+    "编码智能体",
+    "Google Labs",
+    "开放标准",
+    "开发者工具"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-10T12:46:30+08:00",
+  "language": "TypeScript",
+  "score": 8.5,
+  "metadata": {
+    "author": "google-labs-code",
+    "stars": 17602,
+    "forks": 1816,
+    "daily_stars": null,
+    "weekly_stars": 1984,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · TypeScript"
+  }
+}

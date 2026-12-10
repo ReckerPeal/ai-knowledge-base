@@ -1,0 +1,34 @@
+{
+  "id": "20261210-github-315b1944e6",
+  "title": "BaaRai/ARTEX",
+  "source": "github_trending",
+  "source_url": "https://github.com/BaaRai/ARTEX",
+  "summary": "ARTEX 是一个基于 Go 语言开发的开源 AI 自主渗透测试系统，支持自托管和模型无关架构，能够提供有证据支撑的漏洞发现结果。该项目是 Autumn-27/ARTEX 的社区延续版本，采用 AGPL-3.0 许可证，在 GitHub 上拥有约 3.6 万星标和 1.3 万分支，周新增星标超过 6000，热度极高。",
+  "content": "ARTEX 定位为 AI 驱动的自主渗透测试系统，核心特点包括：1）自托管部署，用户可在自有环境中运行，保障数据隐私与可控性；2）模型无关（model-agnostic），不绑定特定大语言模型，便于灵活集成不同 AI 后端；3）证据支撑的发现（evidence-backed findings），强调漏洞结论附带可验证证据，提升安全测试的可信度。项目由 BaaRai 维护，是 Autumn-27/ARTEX 的社区延续，采用 AGPL-3.0 开源协议。技术栈为 Go 语言，适合构建高性能、易分发的安全工具。从社区指标看，仓库累计星标约 35,823，分支约 12,952，周新增星标 6,044，表明项目近期关注度快速上升，属于 GitHub Go 语言热点项目。目标用户为安全研究人员、渗透测试人员及 DevSecOps 团队，可用于自动化漏洞发现与安全评估。",
+  "tags": [
+    "AI 渗透测试",
+    "自主安全测试",
+    "Go",
+    "自托管",
+    "模型无关",
+    "开源安全工具",
+    "AGPL-3.0",
+    "GitHub 热点"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-10T12:46:35+08:00",
+  "language": "Go",
+  "score": 8.8,
+  "metadata": {
+    "author": "BaaRai",
+    "stars": 35823,
+    "forks": 12952,
+    "daily_stars": null,
+    "weekly_stars": 6044,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "20261210-github-33d92cf70c",
+  "title": "rust-lang/rust-analyzer",
+  "source": "github_trending",
+  "source_url": "https://github.com/rust-lang/rust-analyzer",
+  "summary": "rust-analyzer 是 Rust 官方维护的编译器前端，专为 IDE 提供语言服务，是 Rust 生态中最重要的开发者工具之一。",
+  "content": "rust-lang/rust-analyzer 是 Rust 官方组织维护的编译器前端项目，定位为面向 IDE 的语言服务器实现。它通过实现 LSP（Language Server Protocol）为各类编辑器提供代码补全、跳转定义、类型提示、重构等智能功能，是 Rust 开发者日常编码体验的核心支撑。项目采用 Rust 语言编写，当前在 GitHub 上拥有约 1.7 万星标和 2300 余次 fork，社区活跃度高。作为官方项目，它与 Rust 编译器团队紧密协作，持续跟进语言特性演进，并逐步成为 Rust 官方 IDE 支持的标准方案。该项目适合 Rust 开发者、编辑器/IDE 插件开发者以及语言工具链研究者关注，具有很高的技术价值和生态影响力。",
+  "tags": [
+    "Rust",
+    "IDE",
+    "语言服务器",
+    "编译器前端",
+    "开发者工具",
+    "LSP"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-10T12:46:22+08:00",
+  "language": "Rust",
+  "score": 9.5,
+  "metadata": {
+    "author": "rust-lang",
+    "stars": 17059,
+    "forks": 2328,
+    "daily_stars": 7,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Rust"
+  }
+}
