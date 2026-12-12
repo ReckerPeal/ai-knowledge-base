@@ -1,0 +1,34 @@
+{
+  "id": "20261212-github-04f10361ec",
+  "title": "opentofu/opentofu",
+  "source": "github_trending",
+  "source_url": "https://github.com/opentofu/opentofu",
+  "summary": "OpenTofu 是一个用 Go 语言开发的开源基础设施即代码（IaC）工具，支持以声明式方式管理云基础设施，是 Terraform 的开源分支，当前在 GitHub 上拥有约 3.1 万星标。",
+  "content": "OpenTofu（opentofu/opentofu）是一个基于 Go 语言构建的开源基础设施即代码工具，定位为 Terraform 的开源替代方案。其核心能力是让用户通过声明式配置描述并管理云基础设施，实现基础设施的版本化、可重复部署与自动化管理。该项目在 GitHub 上热度较高，累计获得约 31178 个星标和 1470 次 fork，近期日增约 15 星，属于 GitHub 热点中的 Go 语言项目。OpenTofu 由社区驱动，强调开放治理与开源许可，适合需要避免供应商锁定、关注基础设施自动化与云资源编排的 DevOps 团队和平台工程团队使用。",
+  "tags": [
+    "OpenTofu",
+    "基础设施即代码",
+    "IaC",
+    "Terraform",
+    "Go",
+    "云基础设施",
+    "DevOps",
+    "开源"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-12T14:49:34+08:00",
+  "language": "Go",
+  "score": 8.5,
+  "metadata": {
+    "author": "opentofu",
+    "stars": 31178,
+    "forks": 1470,
+    "daily_stars": 15,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

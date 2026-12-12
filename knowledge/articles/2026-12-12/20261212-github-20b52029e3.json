@@ -1,0 +1,35 @@
+{
+  "id": "20261212-github-20b52029e3",
+  "title": "magnitudedev/magnitude",
+  "source": "github_trending",
+  "source_url": "https://github.com/magnitudedev/magnitude",
+  "summary": "magnitudedev/magnitude 是一个用 Rust 编写的开源推理引擎，通过将模型分布到 GPU、内存和 SSD 上，使大模型能够在普通 Mac 和 PC 上运行，支持 Apple Silicon、NVIDIA、AMD、Intel 及纯 CPU 环境。",
+  "content": "该项目旨在降低大模型本地部署的硬件门槛，核心思路是跨 GPU、RAM 和 SSD 进行模型分层与卸载，从而在消费级设备上实现推理。其兼容性覆盖 Apple Silicon、NVIDIA、AMD、Intel 以及纯 CPU 场景，语言为 Rust，具备高性能与内存安全优势。仓库当前获得约 17.8k stars、1.5k forks，日增约 1.4k stars、周增约 7.6k stars，热度极高，属于 GitHub 热点 Rust 类别。适合关注本地推理、边缘 AI、异构硬件加速和低成本部署的开发者与研究者。",
+  "tags": [
+    "Rust",
+    "推理引擎",
+    "本地部署",
+    "大模型",
+    "异构计算",
+    "GPU",
+    "SSD卸载",
+    "Apple Silicon",
+    "开源"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-12T14:49:31+08:00",
+  "language": "Rust",
+  "score": 9.0,
+  "metadata": {
+    "author": "magnitudedev",
+    "stars": 17778,
+    "forks": 1530,
+    "daily_stars": 1422,
+    "weekly_stars": 7587,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Rust"
+  }
+}

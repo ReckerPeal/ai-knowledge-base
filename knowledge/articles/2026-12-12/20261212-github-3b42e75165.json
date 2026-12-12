@@ -1,0 +1,32 @@
+{
+  "id": "20261212-github-3b42e75165",
+  "title": "derailed/k9s",
+  "source": "github_trending",
+  "source_url": "https://github.com/derailed/k9s",
+  "summary": "k9s 是一个用 Go 语言编写的 Kubernetes CLI 工具，提供终端界面以风格化方式管理 Kubernetes 集群，拥有超过 3.5 万星标，是 GitHub 上的热门项目。",
+  "content": "k9s 由 derailed 开发，是一个基于终端的 Kubernetes 集群管理工具，旨在通过直观的 UI 和快捷键提升运维效率。它支持资源浏览、日志查看、Pod 执行等常用操作，并具备实时监控和自定义主题能力。项目使用 Go 语言实现，当前星标数约 35277，fork 数 2410，周新增星标 129，显示出持续的社区关注度。该工具适合开发者和运维人员日常使用，能显著简化 Kubernetes 集群的交互管理。",
+  "tags": [
+    "Kubernetes",
+    "CLI",
+    "Go",
+    "集群管理",
+    "终端UI",
+    "DevOps"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-12T14:49:42+08:00",
+  "language": "Go",
+  "score": 9.2,
+  "metadata": {
+    "author": "derailed",
+    "stars": 35277,
+    "forks": 2410,
+    "daily_stars": null,
+    "weekly_stars": 129,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

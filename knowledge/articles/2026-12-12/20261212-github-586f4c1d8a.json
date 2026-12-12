@@ -1,0 +1,36 @@
+{
+  "id": "20261212-github-586f4c1d8a",
+  "title": "GopeedLab/gopeed",
+  "source": "github_trending",
+  "source_url": "https://github.com/GopeedLab/gopeed",
+  "summary": "Gopeed 是一个基于 Golang 和 Flutter 构建的快速、现代下载管理器，支持 HTTP、BitTorrent、磁力链接、HLS(m3u8)、FTP 和 ed2k 等多种协议，具备跨平台特性，在 GitHub 上拥有近 3 万星标，周增约 959 星，热度较高。",
+  "content": "Gopeed 由 GopeedLab 开发，定位为快速且现代的跨平台下载管理器。其核心采用 Go 语言实现下载引擎，前端界面使用 Flutter 构建，从而覆盖 Windows、macOS、Linux、Android、iOS 等多个平台。功能上支持 HTTP/HTTPS 常规下载、BitTorrent 与磁力链接、HLS(m3u8) 流媒体下载、FTP 以及 ed2k 协议，满足多样化的下载需求。项目在 GitHub 上已获得 29691 个星标和 1953 个 fork，近一周新增约 959 星，显示出较强的社区关注度和活跃度。作为 Go 语言生态中的热点项目，Gopeed 适合需要统一、高效下载工具的用户，也适合开发者参考其跨平台架构与多协议支持实现。",
+  "tags": [
+    "下载管理器",
+    "Go",
+    "Flutter",
+    "跨平台",
+    "BitTorrent",
+    "HTTP",
+    "HLS",
+    "FTP",
+    "ed2k",
+    "开源工具"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-12T14:49:42+08:00",
+  "language": "Go",
+  "score": 8.5,
+  "metadata": {
+    "author": "GopeedLab",
+    "stars": 29691,
+    "forks": 1953,
+    "daily_stars": null,
+    "weekly_stars": 959,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

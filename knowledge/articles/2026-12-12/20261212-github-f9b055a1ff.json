@@ -1,0 +1,33 @@
+{
+  "id": "20261212-github-f9b055a1ff",
+  "title": "karpathy/autoresearch",
+  "source": "github_trending",
+  "source_url": "https://github.com/karpathy/autoresearch",
+  "summary": "karpathy/autoresearch 是一个由 Andrej Karpathy 发起的 Python 开源项目，旨在利用 AI 智能体在单 GPU 环境下自动执行 nanochat 训练相关的研究任务，实现研究流程的自动化。该项目在 GitHub 上热度极高，已获得超过 10 万星标。",
+  "content": "该项目聚焦于 AI 驱动的自动化研究（AI for Research），核心思路是让 AI 智能体自主完成 nanochat 模型在单 GPU 上的训练实验与研究迭代。nanochat 是 Karpathy 提出的轻量级对话模型训练方案，而 autoresearch 则在此基础上引入智能体编排能力，使模型训练、参数调整、结果分析等环节无需人工干预即可自动运行。项目语言为 Python，适合个人开发者或小型团队在有限算力（单卡 GPU）条件下开展大模型训练实验与研究探索。凭借作者影响力和自动化研究的前沿定位，仓库已积累约 10.2 万星标和 1.4 万分支，周新增星标约 903，属于 GitHub Python 热点项目。",
+  "tags": [
+    "AI Agent",
+    "自动化研究",
+    "nanochat",
+    "单GPU训练",
+    "Python",
+    "Karpathy",
+    "开源项目"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-12T14:49:36+08:00",
+  "language": "Python",
+  "score": 9.0,
+  "metadata": {
+    "author": "karpathy",
+    "stars": 102052,
+    "forks": 13949,
+    "daily_stars": null,
+    "weekly_stars": 903,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Python"
+  }
+}

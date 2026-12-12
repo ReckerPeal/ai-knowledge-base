@@ -1,0 +1,36 @@
+{
+  "id": "20261212-github-4c719445a2",
+  "title": "Gentleman-Programming/engram",
+  "source": "github_trending",
+  "source_url": "https://github.com/Gentleman-Programming/engram",
+  "summary": "engram 是一个面向 AI 编程代理的持久化记忆系统，以 Go 语言实现为与具体代理无关的二进制程序，底层使用 SQLite + FTS5 提供全文检索，并同时提供 MCP 服务器、HTTP API、CLI 和 TUI 多种接入方式。",
+  "content": "该项目由 Gentleman-Programming 开发，当前在 GitHub 上获得约 8532 颗星、845 次 fork，日增星约 18，属于 GitHub 热点 Go 分类。其核心定位是为 AI 编程代理提供跨会话的持久记忆能力，使代理能够记住历史上下文、代码片段或任务信息。技术栈上采用 Go 编写单一二进制，便于部署；存储层使用 SQLite 并启用 FTS5 全文索引，兼顾轻量与检索效率。对外接口覆盖 MCP 服务器（便于与支持 MCP 的 AI 工具集成）、HTTP API（便于远程或跨语言调用）、CLI（便于脚本化操作）以及 TUI（便于交互式浏览与管理）。由于“agent-agnostic”的设计，它不绑定特定 AI 代理框架，适用面较广。整体来看，项目在 AI 代理记忆基础设施方向具有较高的实用价值和社区关注度。",
+  "tags": [
+    "AI 编程代理",
+    "持久化记忆",
+    "Go",
+    "SQLite",
+    "FTS5",
+    "MCP",
+    "HTTP API",
+    "CLI",
+    "TUI",
+    "开发者工具"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-12T14:49:34+08:00",
+  "language": "Go",
+  "score": 8.2,
+  "metadata": {
+    "author": "Gentleman-Programming",
+    "stars": 8532,
+    "forks": 845,
+    "daily_stars": 18,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "20261212-github-35f5f2f971",
+  "title": "juicedata/juicefs",
+  "source": "github_trending",
+  "source_url": "https://github.com/juicedata/juicefs",
+  "summary": "JuiceFS 是一个基于 Redis 和 S3 构建的分布式 POSIX 文件系统，使用 Go 语言开发，在 GitHub 上拥有约 1.48 万星标。",
+  "content": "JuiceFS 由 juicedata 开源，采用 Go 语言实现，核心设计是将数据存储在对象存储（如 S3）中，而元数据则由 Redis 等引擎管理，从而提供兼容 POSIX 的分布式文件系统接口。该项目在 GitHub 上获得 14833 个星标和 1397 个复刻，日增约 5 星，属于 GitHub 热点 Go 语言类别。其架构适合云原生环境，支持海量文件存储与高并发访问，常用于大数据分析、机器学习、容器持久化存储等场景。",
+  "tags": [
+    "分布式文件系统",
+    "POSIX",
+    "对象存储",
+    "Redis",
+    "S3",
+    "Go",
+    "云原生"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-12T14:49:34+08:00",
+  "language": "Go",
+  "score": 8.5,
+  "metadata": {
+    "author": "juicedata",
+    "stars": 14833,
+    "forks": 1397,
+    "daily_stars": 5,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

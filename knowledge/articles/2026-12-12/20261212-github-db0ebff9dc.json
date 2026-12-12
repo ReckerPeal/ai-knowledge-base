@@ -1,0 +1,32 @@
+{
+  "id": "20261212-github-db0ebff9dc",
+  "title": "vectordotdev/vector",
+  "source": "github_trending",
+  "source_url": "https://github.com/vectordotdev/vector",
+  "summary": "Vector 是一个用 Rust 编写的高性能可观测性数据管道，用于统一采集、转换和路由日志、指标与追踪数据。该项目在 GitHub 上拥有约 2.3 万星标，近期周增约 117 星，社区活跃度较高，适合作为可观测性数据基础设施的核心组件。",
+  "content": "Vector 由 vectordotdev 开源，定位为高性能可观测性数据管道（observability data pipeline），主要解决日志、指标和追踪等遥测数据在采集、处理与输出环节的碎片化问题。其核心特点包括：1）基于 Rust 实现，具备低内存占用与高吞吐能力，适合在边缘节点或高负载环境中部署；2）提供统一的配置模型，支持从多种数据源采集、进行字段解析与转换、再路由到多种目标端，减少多工具拼接带来的运维复杂度；3）强调可靠性与可观测性，内置缓冲、背压与指标自监控能力。从仓库数据看，项目累计星标约 23141、复刻约 2459，周新增星标约 117，说明其仍保持稳定的社区关注度。该仓库适合关注可观测性基础设施、日志管道、Rust 工程实践以及数据采集与转换场景的开发者与运维团队参考和采用。",
+  "tags": [
+    "Rust",
+    "可观测性",
+    "数据管道",
+    "日志采集",
+    "指标",
+    "开源项目"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-12T14:49:40+08:00",
+  "language": "Rust",
+  "score": 8.5,
+  "metadata": {
+    "author": "vectordotdev",
+    "stars": 23141,
+    "forks": 2459,
+    "daily_stars": null,
+    "weekly_stars": 117,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Rust"
+  }
+}

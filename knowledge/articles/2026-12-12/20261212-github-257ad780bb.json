@@ -1,0 +1,32 @@
+{
+  "id": "20261212-github-257ad780bb",
+  "title": "turboderp-org/exllamav3",
+  "source": "github_trending",
+  "source_url": "https://github.com/turboderp-org/exllamav3",
+  "summary": "exllamav3 是一个面向现代消费级 GPU 的优化量化与推理库，专注于在本地高效运行大语言模型。该项目由 turboderp-org 开发，使用 Python 编写，在 GitHub 上获得约 1981 个星标和 355 个复刻，近期周增星标约 65，属于 GitHub 热点 Python 项目。",
+  "content": "exllamav3 是 ExLlama 系列的最新版本，旨在为本地 LLM 推理提供高性能的量化与推理支持。其核心特点包括：针对现代消费级 GPU（如 NVIDIA RTX 系列）进行深度优化，支持多种量化精度以降低显存占用，同时保持推理速度与生成质量。该库通常与 Hugging Face 模型格式兼容，提供简洁的 Python API，便于开发者集成到本地推理工作流中。项目在 GitHub 上活跃度较高，拥有近 2000 星标和 355 个复刻，周增星标约 65，表明社区关注度持续增长。作为 GitHub 热点 Python 项目，exllamav3 适合需要本地部署 LLM 的开发者、研究人员及爱好者使用。",
+  "tags": [
+    "LLM推理",
+    "量化",
+    "GPU加速",
+    "本地部署",
+    "Python",
+    "开源库"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-12T14:49:36+08:00",
+  "language": "Python",
+  "score": 8.5,
+  "metadata": {
+    "author": "turboderp-org",
+    "stars": 1981,
+    "forks": 355,
+    "daily_stars": null,
+    "weekly_stars": 65,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Python"
+  }
+}

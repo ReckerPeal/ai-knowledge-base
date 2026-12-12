@@ -1,0 +1,33 @@
+{
+  "id": "20261212-github-0365ec89c7",
+  "title": "yetone/magpie",
+  "source": "github_trending",
+  "source_url": "https://github.com/yetone/magpie",
+  "summary": "yetone/magpie 是一个用 Go 编写的开源工具，旨在将用户付费订阅的多个 AI 服务（如 Claude、ChatGPT、Copilot、GLM Coding Plan、Kimi Code 等）汇聚成一个统一的资源池，并支持在任意代理客户端（如 Claude Code、Codex、Claude Desktop）中调用。当某个服务额度耗尽时，自动切换到下一个可用服务，实现无缝的 AI 能力调度。",
+  "content": "该仓库由 yetone 开发，采用 Go 语言实现，当前在 GitHub 上拥有约 4.8 万星标和 4492 个 fork，日增星标约 341，属于 GitHub 热点 Go 分类项目。其核心功能是聚合用户已付费的多个 AI 订阅计划，形成一个可统一调度的资源池，并允许在各类 AI 代理工具中透明使用。关键特性包括：多服务聚合（Claude、ChatGPT、Copilot、GLM Coding Plan、Kimi Code 等）、跨代理兼容（Claude Code、Codex、Claude Desktop 等）、自动故障转移（当某个服务额度耗尽时自动切换至下一个可用服务）。该项目解决了用户在多 AI 订阅场景下需要手动切换、额度管理分散的痛点，提升了 AI 工具使用的连续性和效率。",
+  "tags": [
+    "AI 聚合",
+    "多模型调度",
+    "Go",
+    "开发者工具",
+    "订阅管理",
+    "故障转移",
+    "代理客户端"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-12T14:49:34+08:00",
+  "language": "Go",
+  "score": 8.5,
+  "metadata": {
+    "author": "yetone",
+    "stars": 47980,
+    "forks": 4492,
+    "daily_stars": 341,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "20261212-github-4e2207eccf",
+  "title": "rancher/rancher",
+  "source": "github_trending",
+  "source_url": "https://github.com/rancher/rancher",
+  "summary": "Rancher 是一个完整的容器管理平台，使用 Go 语言开发，在 GitHub 上拥有超过 2.6 万星标，近期周增星约 353，是容器编排与 Kubernetes 管理领域的热门开源项目。",
+  "content": "Rancher 由 Rancher Labs 开源，定位为“完整的容器管理平台”。它主要面向需要统一管理多个 Kubernetes 集群的企业与团队，提供集群部署、多集群纳管、应用目录、权限控制、监控告警、CI/CD 集成等能力，并支持在本地数据中心、公有云和边缘环境运行。项目采用 Go 语言编写，在 GitHub 上累计获得约 26436 个星标和 3278 个复刻，近期一周新增约 353 个星标，说明社区关注度持续较高。作为 GitHub 热点 Go 分类下的项目，Rancher 适合云原生平台工程师、DevOps 团队以及需要构建容器基础设施的组织参考和使用。",
+  "tags": [
+    "Rancher",
+    "容器管理",
+    "Kubernetes",
+    "云原生",
+    "Go",
+    "DevOps",
+    "开源"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-12T14:49:42+08:00",
+  "language": "Go",
+  "score": 8.5,
+  "metadata": {
+    "author": "rancher",
+    "stars": 26436,
+    "forks": 3278,
+    "daily_stars": null,
+    "weekly_stars": 353,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

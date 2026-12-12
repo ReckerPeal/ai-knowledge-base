@@ -1,0 +1,35 @@
+{
+  "id": "20261212-github-9846d6d6f7",
+  "title": "google-gemini/gemini-skills",
+  "source": "github_trending",
+  "source_url": "https://github.com/google-gemini/gemini-skills",
+  "summary": "Google Gemini 官方推出的 Gemini API、SDK 及模型/智能体交互技能库，以 Python 实现，提供可复用的技能模块，帮助开发者更便捷地构建基于 Gemini 的智能体应用。",
+  "content": "该仓库由 google-gemini 官方维护，聚焦于为 Gemini API、SDK 以及模型与智能体之间的交互提供标准化、可复用的“技能”（Skills）。项目以 Python 为主要语言，当前获得约 5276 颗星和 589 次 fork，近一周新增约 218 颗星，属于 GitHub 热点 Python 分类。其核心价值在于将常见的模型调用、工具使用、智能体编排等能力封装为技能模块，降低开发者接入 Gemini 生态的门槛，适合构建对话助手、自动化工作流和多步骤智能体等场景。官方背景保证了与 Gemini API 的兼容性和持续更新，对关注大模型应用开发的团队具有较高参考价值。",
+  "tags": [
+    "Gemini",
+    "Google",
+    "Python",
+    "AI Agent",
+    "LLM",
+    "SDK",
+    "API",
+    "智能体",
+    "官方库"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-12T14:49:36+08:00",
+  "language": "Python",
+  "score": 8.5,
+  "metadata": {
+    "author": "google-gemini",
+    "stars": 5276,
+    "forks": 589,
+    "daily_stars": null,
+    "weekly_stars": 218,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Python"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "20261212-github-0e6c6ecdec",
+  "title": "modelcontextprotocol/registry",
+  "source": "github_trending",
+  "source_url": "https://github.com/modelcontextprotocol/registry",
+  "summary": "modelcontextprotocol/registry 是一个由社区驱动的 Model Context Protocol (MCP) 服务器注册服务，使用 Go 语言开发，旨在为 MCP 服务器提供集中式的发现与注册机制。",
+  "content": "该仓库是 Model Context Protocol 生态中的重要基础设施项目，定位为社区驱动的 MCP 服务器注册中心。MCP 是一种用于连接 AI 模型与外部工具/数据源的开放协议，而该注册服务则充当 MCP 服务器的目录，帮助开发者发现、发布和管理可用的 MCP 服务器。项目采用 Go 语言实现，具备高并发和易部署的特性。当前获得约 7560 个 Star 和 1078 个 Fork，日增约 6 个 Star，显示出稳定的社区关注度。作为官方组织 modelcontextprotocol 下的项目，其权威性和生态整合潜力较高，适合关注 AI 工具链、协议标准化和开发者基础设施的技术人员参考。",
+  "tags": [
+    "MCP",
+    "注册服务",
+    "Go",
+    "AI 工具链",
+    "开发者基础设施",
+    "开源社区"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-12T14:49:34+08:00",
+  "language": "Go",
+  "score": 8.0,
+  "metadata": {
+    "author": "modelcontextprotocol",
+    "stars": 7560,
+    "forks": 1078,
+    "daily_stars": 6,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

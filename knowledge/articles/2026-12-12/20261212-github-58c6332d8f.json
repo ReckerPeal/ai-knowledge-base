@@ -1,0 +1,36 @@
+{
+  "id": "20261212-github-58c6332d8f",
+  "title": "netease-youdao/LobsterAI",
+  "source": "github_trending",
+  "source_url": "https://github.com/netease-youdao/LobsterAI",
+  "summary": "网易有道开源的本地优先桌面 AI Agent，基于 DeepSeek Harness（DSH）驱动，支持原生 Office 编辑、浏览器与计算机操作、多智能体协作、MCP 协议、插件与定时任务，并可通过微信、企业微信、飞书、钉钉、QQ、Telegram 和 Discord 等即时通讯工具进行控制。",
+  "content": "LobsterAI 是网易有道推出的开源桌面级 AI 智能体项目，采用 TypeScript 开发，主打“本地优先”架构，强调数据与计算在本地完成。其核心能力由 DeepSeek Harness（DSH）提供，具备原生 Office 文档编辑、浏览器自动化与计算机操作、多智能体协同、MCP（Model Context Protocol）集成、插件扩展以及定时任务调度等功能。用户可通过微信、企业微信、飞书、钉钉、QQ、Telegram、Discord 等主流 IM 工具远程控制该智能体，实现跨平台交互。项目在 GitHub 上热度较高，当前获得约 6585 颗星、1043 次 fork，日增星约 112，属于 TypeScript 类热点项目，适合关注桌面 AI 助手、本地化智能体与多平台集成的开发者研究。",
+  "tags": [
+    "AI Agent",
+    "桌面应用",
+    "本地优先",
+    "TypeScript",
+    "DeepSeek",
+    "多智能体",
+    "MCP",
+    "Office 自动化",
+    "浏览器自动化",
+    "开源"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-12T14:49:30+08:00",
+  "language": "TypeScript",
+  "score": 8.5,
+  "metadata": {
+    "author": "netease-youdao",
+    "stars": 6585,
+    "forks": 1043,
+    "daily_stars": 112,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · TypeScript"
+  }
+}

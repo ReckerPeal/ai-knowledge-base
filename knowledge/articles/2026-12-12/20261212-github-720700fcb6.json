@@ -1,0 +1,32 @@
+{
+  "id": "20261212-github-720700fcb6",
+  "title": "psf/black",
+  "source": "github_trending",
+  "source_url": "https://github.com/psf/black",
+  "summary": "psf/black 是 Python 官方软件基金会维护的“不妥协的 Python 代码格式化工具”，以固定风格自动格式化 Python 代码，消除团队风格争议。仓库拥有约 4.2 万星标，是 Python 生态中最主流的格式化工具之一。",
+  "content": "Black 的核心设计理念是“不妥协”：它只提供极少的配置选项，强制采用统一的代码风格，从而让开发者不再为格式问题争论。它能够自动重写 Python 文件，使其符合 Black 的代码风格，支持 Python 3.6+，并可通过命令行、编辑器插件或 CI 集成使用。该项目由 Python 软件基金会（PSF）维护，社区活跃，星标数超过 42,000，每日新增约 12 星，是 Python 开发工作流中的基础设施级工具。",
+  "tags": [
+    "Python",
+    "代码格式化",
+    "开发工具",
+    "PSF",
+    "Black",
+    "代码风格"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-12T14:49:27+08:00",
+  "language": "Python",
+  "score": 9.2,
+  "metadata": {
+    "author": "psf",
+    "stars": 42286,
+    "forks": 3144,
+    "daily_stars": 12,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Python"
+  }
+}

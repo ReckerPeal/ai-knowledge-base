@@ -1,0 +1,32 @@
+{
+  "id": "20261212-github-0cfb3123c1",
+  "title": "tradingview/lightweight-charts",
+  "source": "github_trending",
+  "source_url": "https://github.com/tradingview/lightweight-charts",
+  "summary": "TradingView 开源的轻量级金融图表库，基于 HTML5 Canvas 实现高性能渲染，使用 TypeScript 编写，在 GitHub 上拥有 1.8 万以上 Star，适合需要快速、流畅展示金融数据的 Web 应用。",
+  "content": "该仓库为 TradingView 官方开源的 lightweight-charts 项目，核心定位是提供高性能的金融图表解决方案。技术层面采用 HTML5 Canvas 进行绘制，相比 SVG 方案在大量数据点场景下具有更优的渲染性能；语言为 TypeScript，提供完善的类型定义，便于前端工程集成。项目当前获得约 18,263 个 Star、2,796 个 Fork，日增约 27 个 Star，属于 GitHub TypeScript 分类下的热点项目。其典型应用场景包括股票、加密货币、外汇等金融行情的 K 线图、折线图、面积图展示，支持交互缩放与平移。对于需要轻量、无重型依赖且追求流畅体验的金融数据可视化项目，该库是成熟且活跃的选择。",
+  "tags": [
+    "金融图表",
+    "数据可视化",
+    "TypeScript",
+    "HTML5 Canvas",
+    "TradingView",
+    "开源库"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-12T14:49:30+08:00",
+  "language": "TypeScript",
+  "score": 8.5,
+  "metadata": {
+    "author": "tradingview",
+    "stars": 18263,
+    "forks": 2796,
+    "daily_stars": 27,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · TypeScript"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "20261212-github-dd09a96a58",
+  "title": "google/ax",
+  "source": "github_trending",
+  "source_url": "https://github.com/google/ax",
+  "summary": "Google 开源的 Agent Executor (AX) 是一个基于 Go 语言的智能体编排运行时，旨在为 AI 智能体提供可扩展、可观测的执行环境，当前在 GitHub 上获得超过 1.5 万星标，属于高热度项目。",
+  "content": "该仓库由 Google 官方发布，定位为开放式的智能体编排运行时（agentic orchestration runtime），核心价值在于为多智能体系统提供统一的执行、调度与生命周期管理能力。采用 Go 语言实现，具备高并发与低延迟的工程优势，适合构建生产级 AI 智能体应用。项目当前星标数达 15251，日增约 39 星，社区关注度持续上升，但摘要未披露具体功能模块、架构设计或文档细节，建议进一步查阅仓库 README 与示例代码以评估其实际能力与集成成本。",
+  "tags": [
+    "AI Agent",
+    "编排运行时",
+    "Go",
+    "Google",
+    "开源",
+    "智能体框架"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-12T14:49:34+08:00",
+  "language": "Go",
+  "score": 8.5,
+  "metadata": {
+    "author": "google",
+    "stars": 15251,
+    "forks": 855,
+    "daily_stars": 39,
+    "weekly_stars": null,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Go"
+  }
+}

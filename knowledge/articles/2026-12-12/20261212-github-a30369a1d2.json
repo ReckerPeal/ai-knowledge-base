@@ -1,0 +1,32 @@
+{
+  "id": "20261212-github-a30369a1d2",
+  "title": "jundot/omlx",
+  "source": "github_trending",
+  "source_url": "https://github.com/jundot/omlx",
+  "summary": "jundot/omlx 是一个面向 Apple Silicon 的 LLM 推理服务器，支持连续批处理与 SSD 缓存，并可通过 macOS 菜单栏进行管理。",
+  "content": "该仓库实现了一个针对 Apple Silicon 优化的 LLM 推理服务，核心特性包括连续批处理（continuous batching）以提升吞吐量，以及利用 SSD 缓存来扩展内存容量、降低重复加载开销。项目还提供 macOS 菜单栏管理界面，方便用户启停服务、查看状态。语言为 Python，在 GitHub 上获得约 2.55 万星标和 2641 个 fork，周新增星标约 1236，属于近期热门的 Python 项目。",
+  "tags": [
+    "LLM 推理",
+    "Apple Silicon",
+    "连续批处理",
+    "SSD 缓存",
+    "macOS 菜单栏",
+    "Python"
+  ],
+  "status": "draft",
+  "published_at": null,
+  "collected_at": "2026-12-12T14:49:36+08:00",
+  "language": "Python",
+  "score": 8.5,
+  "metadata": {
+    "author": "jundot",
+    "stars": 25510,
+    "forks": 2641,
+    "daily_stars": null,
+    "weekly_stars": 1236,
+    "monthly_stars": null,
+    "stars_baseline_date": null,
+    "feed_name": null,
+    "category": "GitHub 热点 · Python"
+  }
+}
